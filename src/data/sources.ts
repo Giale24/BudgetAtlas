@@ -41,12 +41,12 @@ export const PRIMARY_SOURCES: PrimarySourceMeta[] = [
   },
   {
     id: 'natural-earth-nasa',
-    name: 'Natural Earth & NASA Black Marble',
-    url: 'https://earthobservatory.nasa.gov/features/NightLights',
-    category: { it: 'Cartografia & Globo 3D', en: '3D Cartography & Imagery' },
+    name: 'Natural Earth, NASA & Wikimedia',
+    url: 'https://commons.wikimedia.org/',
+    category: { it: 'Cartografia 3D & Foto', en: '3D Cartography & Photos' },
     description: {
-      it: 'Confini nazionali vettoriali (Natural Earth 110m via world-atlas) e texture satellitare notturna / rilievo topografico della Terra.',
-      en: 'Vector country boundaries (Natural Earth 110m via world-atlas) and satellite night-lights & topography Earth textures.',
+      it: 'Confini vettoriali Natural Earth 110m (world-atlas), texture satellitare NASA Black Marble e miniature fotografiche delle città da Wikimedia Commons / Wikipedia.',
+      en: 'Natural Earth 110m country polygons (world-atlas), NASA Black Marble night-lights textures, and city photographs from Wikimedia Commons / Wikipedia.',
     },
   },
 ];
