@@ -20,3 +20,6 @@ npm-debug.log*
 .env
 .env.*
 !.env.example
+
+# Local Impeccable overrides
+.impeccable/config.local.json
