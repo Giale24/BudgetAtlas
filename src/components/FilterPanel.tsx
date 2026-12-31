@@ -133,7 +133,7 @@ export function FilterPanel({
       </div>
 
       {/* Scrollable Body */}
-      <div className="atlas-scroll flex-1 space-y-5 overflow-y-auto px-4 py-4">
+      <div className="atlas-scroll flex-1 space-y-5 overflow-y-auto px-4 pt-4 pb-16 md:pb-4">
         {/* Globe Coloring Mode */}
         <section>
           <p className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-slate-400">

@@ -269,7 +269,7 @@ export function CityDrawer({
       </div>
 
       {/* Tab Content */}
-      <div className="atlas-scroll flex-1 overflow-y-auto px-5 py-4">
+      <div className="atlas-scroll flex-1 overflow-y-auto px-5 pt-4 pb-16 md:pb-5">
         <AnimatePresence mode="wait">
           {activeTab === 'overview' && (
             <motion.div

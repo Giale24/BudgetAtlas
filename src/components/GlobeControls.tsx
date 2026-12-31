@@ -199,8 +199,8 @@ export function GlobeControls({
         </div>
       </div>
 
-      {/* Mobile Bottom Ergonomic Dock */}
-      <div className="fixed right-3 bottom-3 left-3 z-30 md:hidden">
+      {/* Mobile Bottom Ergonomic Dock (cleared above host badges & iOS home indicator) */}
+      <div className="fixed right-3 left-3 z-30 md:hidden bottom-[calc(3.75rem+env(safe-area-inset-bottom))]">
         <div className="glass-pill mx-auto flex max-w-md items-center justify-between gap-1 rounded-2xl p-1.5">
           <button
             type="button"
