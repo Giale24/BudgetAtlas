@@ -8,9 +8,10 @@ import {
 } from 'react';
 import Globe from 'globe.gl';
 import type { GlobeInstance } from 'globe.gl';
+import * as THREE from 'three';
 import { feature } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
-import countriesAtlas from 'world-atlas/countries-110m.json';
+import countriesAtlas from 'world-atlas/countries-50m.json';
 import { resolveIsoA3 } from '../data/countryIsoMap';
 import { COUNTRY_TO_ZONE, ZONE_MAP } from '../data/zones';
 import type {
@@ -282,11 +283,11 @@ export const Globe3D = forwardRef<GlobeHandle, Globe3DProps>(function Globe3D(
       .width(width)
       .height(height)
       .backgroundColor('rgba(0,0,0,0)')
-      .globeImageUrl('/textures/earth-night.jpg')
+      .globeImageUrl('/textures/earth-blue-marble.jpg')
       .bumpImageUrl('/textures/earth-topology.png')
       .showAtmosphere(true)
-      .atmosphereColor('#38bdf8')
-      .atmosphereAltitude(0.22)
+      .atmosphereColor('#60a5fa')
+      .atmosphereAltitude(0.18)
       .polygonsData(countries)
       .polygonsTransitionDuration(420)
       .onPolygonHover((poly) => {
@@ -369,9 +370,49 @@ export const Globe3D = forwardRef<GlobeHandle, Globe3DProps>(function Globe3D(
         setZoomTier((prev) => (prev === nextTier ? prev : nextTier));
       });
 
+    // Configure Physical HD Earth material: sculpted mountain relief + realistic specular water reflection
+    const globeMaterial = globe.globeMaterial() as THREE.MeshPhongMaterial;
+    globeMaterial.bumpScale = 18;
+    globeMaterial.specular = new THREE.Color('#2563eb');
+    globeMaterial.shininess = 38;
+    globeMaterial.emissive = new THREE.Color('#07142b');
+    globeMaterial.emissiveIntensity = 0.14;
+
+    const textureLoader = new THREE.TextureLoader();
+    textureLoader.load('/textures/earth-water.png', (waterTex) => {
+      globeMaterial.specularMap = waterTex;
+      globeMaterial.needsUpdate = true;
+    });
+
+    // Dynamic oblique directional sunlight that tracks camera azimuth so mountain ranges
+    // (Alps, Himalayas, Andes, Rockies) always cast crisp 3D relief shadows from every hemisphere
+    const ambientLight = new THREE.AmbientLight(0xdbeafe, 1.35);
+    const sunLight = new THREE.DirectionalLight(0xfffbeb, 2.05);
+    sunLight.position.set(160, 110, 180);
+    const rimLight = new THREE.DirectionalLight(0x60a5fa, 0.75);
+    rimLight.position.set(-180, -60, -140);
+    globe.lights([ambientLight, sunLight, rimLight]);
+
+    const updateObliqueSun = () => {
+      const camPos = globe.camera().position;
+      const forward = camPos.clone().normalize();
+      const up = new THREE.Vector3(0, 1, 0);
+      const right = new THREE.Vector3().crossVectors(up, forward).normalize();
+      if (right.lengthSq() < 0.001) right.set(1, 0, 0);
+      // Offset sun ~32° to the upper-right of the viewer for dramatic mountain shading & sea glint
+      const sunDir = forward
+        .clone()
+        .multiplyScalar(0.85)
+        .add(right.multiplyScalar(0.62))
+        .add(up.clone().multiplyScalar(0.42))
+        .normalize();
+      sunLight.position.copy(sunDir.multiplyScalar(320));
+      rimLight.position.copy(forward.clone().multiplyScalar(-260));
+    };
+
     const controls = globe.controls();
     controls.autoRotate = autoRotate;
-    controls.autoRotateSpeed = 0.42;
+    controls.autoRotateSpeed = 0.38;
     controls.enableDamping = true;
     controls.dampingFactor = 0.08;
     controls.minDistance = 135;
@@ -381,12 +422,14 @@ export const Globe3D = forwardRef<GlobeHandle, Globe3DProps>(function Globe3D(
       onUserInteractRef.current?.();
     };
     controls.addEventListener('start', handleControlStart);
+    controls.addEventListener('change', updateObliqueSun);
 
-    // Set initial camera looking across Europe, Africa & Asia
+    // Set initial camera looking across Europe, Mediterranean, Africa & Asia
     globe.pointOfView(
-      { lat: 25, lng: 16, altitude: isMobile ? 2.85 : 2.25 },
+      { lat: 26, lng: 18, altitude: isMobile ? 2.85 : 2.25 },
       900
     );
+    updateObliqueSun();
 
     // Keep canvas crisp on resize / mobile orientation changes
     const observer = new ResizeObserver((entries) => {
@@ -402,6 +445,7 @@ export const Globe3D = forwardRef<GlobeHandle, Globe3DProps>(function Globe3D(
     return () => {
       observer.disconnect();
       controls.removeEventListener('start', handleControlStart);
+      controls.removeEventListener('change', updateObliqueSun);
       globe._destructor();
       globeRef.current = null;
     };
@@ -438,53 +482,50 @@ export const Globe3D = forwardRef<GlobeHandle, Globe3DProps>(function Globe3D(
         : false;
 
       if (isSelectedCountry) {
-        return 'rgba(56, 189, 248, 0.56)';
+        return 'rgba(56, 189, 248, 0.34)';
       }
 
       if (colorMode === 'heatmap') {
         const countryCost = geoLookup.avgCostByIso.get(iso);
         if (countryCost !== undefined) {
           const dimmed = filtersActive && !hasMatchedCities;
-          return getCostHeatmapColor(countryCost, tier, dimmed ? 0.14 : 0.62);
+          return getCostHeatmapColor(countryCost, tier, dimmed ? 0.12 : 0.48);
         }
         if (zoneId && geoLookup.avgCostByZone.has(zoneId)) {
           const zCost = geoLookup.avgCostByZone.get(zoneId)!;
-          return getCostHeatmapColor(zCost, tier, filtersActive && !zoneHasMatches ? 0.06 : 0.2);
+          return getCostHeatmapColor(zCost, tier, filtersActive && !zoneHasMatches ? 0.05 : 0.18);
         }
-        return 'rgba(15, 23, 42, 0.16)';
+        return 'rgba(8, 15, 32, 0.14)';
       }
 
       if (colorMode === 'zones') {
-        if (!zoneId) return 'rgba(15, 23, 42, 0.16)';
+        if (!zoneId) return 'rgba(8, 15, 32, 0.16)';
         const zColor = ZONE_MAP[zoneId].color;
         if (activeZoneFilter !== 'all') {
           return zoneId === activeZoneFilter
-            ? hexToRgba(zColor, hasMatchedCities ? 0.56 : 0.34)
-            : 'rgba(15, 23, 42, 0.12)';
+            ? hexToRgba(zColor, hasMatchedCities ? 0.46 : 0.28)
+            : 'rgba(6, 12, 28, 0.48)';
         }
-        return hexToRgba(zColor, hasAnyCities ? 0.44 : 0.22);
+        return hexToRgba(zColor, hasAnyCities ? 0.36 : 0.2);
       }
 
-      // Default: 'match' mode ("Idea di Viaggio")
+      // Default: 'match' mode ("Idea di Viaggio") on Physical HD Earth
       if (filtersActive) {
         if (hasMatchedCities) {
-          return 'rgba(16, 185, 129, 0.58)';
+          return 'rgba(16, 185, 129, 0.44)';
         }
         if (
           zoneId &&
           zoneHasMatches &&
           (activeZoneFilter === 'all' || activeZoneFilter === zoneId)
         ) {
-          return hexToRgba(ZONE_MAP[zoneId].color, 0.22);
+          return hexToRgba(ZONE_MAP[zoneId].color, 0.18);
         }
-        return 'rgba(10, 16, 34, 0.22)';
+        return 'rgba(6, 12, 28, 0.54)';
       }
 
-      // Idle showcase state: subtle glow on countries with atlas destinations
-      if (hasAnyCities) {
-        return 'rgba(56, 189, 248, 0.18)';
-      }
-      return 'rgba(15, 23, 42, 0.08)';
+      // Idle Physical HD state: nearly crystal-clear so Blue Marble terrain, bathymetry & mountains shine
+      return 'rgba(15, 23, 42, 0.01)';
     };
 
     const getStrokeColor = (obj: object) => {
@@ -492,29 +533,29 @@ export const Globe3D = forwardRef<GlobeHandle, Globe3DProps>(function Globe3D(
       const iso = feat.properties.isoA3;
       const zoneId = feat.properties.zoneId;
       if (selectedCity?.countryIsoA3 === iso) {
-        return 'rgba(125, 211, 252, 0.95)';
+        return 'rgba(125, 211, 252, 0.98)';
       }
       const hasMatchedCities = (geoLookup.matchingByIso.get(iso)?.length ?? 0) > 0;
       if (colorMode === 'match' && filtersActive) {
-        if (hasMatchedCities) return 'rgba(110, 231, 183, 0.9)';
+        if (hasMatchedCities) return 'rgba(110, 231, 183, 0.95)';
         if (zoneId && (geoLookup.matchingByZone.get(zoneId)?.length ?? 0) > 0) {
           return hexToRgba(ZONE_MAP[zoneId].color, 0.45);
         }
-        return 'rgba(51, 65, 85, 0.22)';
+        return 'rgba(15, 23, 42, 0.28)';
       }
       if (colorMode === 'zones' && zoneId) {
-        return hexToRgba(ZONE_MAP[zoneId].color, 0.65);
+        return hexToRgba(ZONE_MAP[zoneId].color, 0.72);
       }
       return hasMatchedCities
-        ? 'rgba(148, 163, 184, 0.36)'
-        : 'rgba(71, 85, 105, 0.2)';
+        ? 'rgba(241, 245, 249, 0.34)'
+        : 'rgba(226, 232, 240, 0.16)';
     };
 
     const getAltitude = (obj: object) => {
       const feat = obj as CountryFeature;
       const iso = feat.properties.isoA3;
       const zoneId = feat.properties.zoneId;
-      if (selectedCity?.countryIsoA3 === iso) return 0.028;
+      if (selectedCity?.countryIsoA3 === iso) return 0.02;
 
       const hasMatchedCities = (geoLookup.matchingByIso.get(iso)?.length ?? 0) > 0;
       const zoneHasMatches = zoneId
@@ -522,18 +563,19 @@ export const Globe3D = forwardRef<GlobeHandle, Globe3DProps>(function Globe3D(
         : false;
 
       if (colorMode === 'match' && filtersActive) {
-        if (hasMatchedCities) return 0.024;
-        if (zoneHasMatches) return 0.011;
-        return 0.004;
+        if (hasMatchedCities) return 0.018;
+        if (zoneHasMatches) return 0.008;
+        return 0.003;
       }
       if (colorMode === 'heatmap') {
-        return geoLookup.avgCostByIso.has(iso) ? 0.02 : 0.008;
+        return geoLookup.avgCostByIso.has(iso) ? 0.014 : 0.005;
       }
       if (colorMode === 'zones') {
-        if (activeZoneFilter !== 'all' && zoneId === activeZoneFilter) return 0.022;
-        return geoLookup.citiesByIso.has(iso) ? 0.016 : 0.009;
+        if (activeZoneFilter !== 'all' && zoneId === activeZoneFilter) return 0.018;
+        return geoLookup.citiesByIso.has(iso) ? 0.012 : 0.005;
       }
-      return geoLookup.citiesByIso.has(iso) ? 0.011 : 0.005;
+      // Keep polygons flush when idle so 3D mountain relief & coastlines stay sharp
+      return 0.003;
     };
 
     globe

@@ -41,12 +41,12 @@ export const PRIMARY_SOURCES: PrimarySourceMeta[] = [
   },
   {
     id: 'natural-earth-nasa',
-    name: 'Natural Earth, NASA & Wikimedia',
-    url: 'https://commons.wikimedia.org/',
+    name: 'Natural Earth, NASA Blue Marble & Wikimedia',
+    url: 'https://visibleearth.nasa.gov/collection/1484/blue-marble',
     category: { it: 'Cartografia 3D & Foto', en: '3D Cartography & Photos' },
     description: {
-      it: 'Confini vettoriali Natural Earth 110m (world-atlas), texture satellitare NASA Black Marble e miniature fotografiche delle città da Wikimedia Commons / Wikipedia.',
-      en: 'Natural Earth 110m country polygons (world-atlas), NASA Black Marble night-lights textures, and city photographs from Wikimedia Commons / Wikipedia.',
+      it: 'Confini vettoriali Natural Earth 50m (world-atlas), texture fisica NASA Blue Marble con batimetria, rilievo topografico 3D, maschera speculare degli oceani e foto città da Wikimedia Commons.',
+      en: 'Natural Earth 50m country polygons (world-atlas), NASA Blue Marble physical terrain & bathymetry, 3D elevation relief, specular ocean water mask, and Wikimedia Commons city photos.',
     },
   },
 ];
