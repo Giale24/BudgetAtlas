@@ -22,6 +22,7 @@ import {
   getCityTripCostEur,
 } from '../utils/costs';
 import { AnimatedNumber } from './AnimatedNumber';
+import { CityPhoto } from './CityPhoto';
 
 interface TripDrawerProps {
   open: boolean;
@@ -143,17 +144,25 @@ export function TripDrawer({
                         onSelectCity(city);
                         if (isMobile) onClose();
                       }}
-                      className="flex items-start gap-2.5 text-left cursor-pointer group"
+                      className="flex items-center gap-3 text-left cursor-pointer group min-w-0"
                     >
-                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-amber-400/20 font-mono text-xs font-bold text-amber-300">
-                        {idx + 1}
-                      </span>
-                      <div>
-                        <p className="font-display text-sm font-bold text-white group-hover:text-cyan-300 transition">
+                      <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-xl ring-1 ring-white/15">
+                        <CityPhoto
+                          city={city}
+                          lang={lang}
+                          variant="thumb"
+                          className="h-full w-full"
+                        />
+                        <span className="absolute top-0.5 left-0.5 flex h-4.5 w-4.5 items-center justify-center rounded-md bg-slate-950/85 font-mono text-[10px] font-bold text-amber-300 ring-1 ring-amber-400/40">
+                          {idx + 1}
+                        </span>
+                      </div>
+                      <div className="min-w-0">
+                        <p className="truncate font-display text-sm font-bold text-white group-hover:text-cyan-300 transition">
                           {city.name[lang]}
                         </p>
-                        <p className="flex items-center gap-1 text-[11px] text-slate-400">
-                          <MapPin className="h-3 w-3" />
+                        <p className="flex items-center gap-1 truncate text-[11px] text-slate-400">
+                          <MapPin className="h-3 w-3 shrink-0 text-cyan-300" />
                           {city.country[lang]} · {formatMoney(daily, currency)}/d
                         </p>
                       </div>

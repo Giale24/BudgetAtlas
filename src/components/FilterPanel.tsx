@@ -201,14 +201,14 @@ export function FilterPanel({
 
         {/* Max Ideal Trip Budget Slider */}
         <section>
-          <div className="mb-2 flex items-center justify-between">
+          <div className="mb-2 flex items-center justify-between gap-2">
             <label
               htmlFor="budget-slider"
               className="text-[11px] font-semibold uppercase tracking-wider text-slate-400"
             >
               {t.maxBudget}
             </label>
-            <span className="font-mono text-xs font-bold text-emerald-300">
+            <span className="rounded-lg bg-emerald-400/12 px-2 py-0.5 font-mono text-xs font-bold text-emerald-300 ring-1 ring-emerald-400/30">
               {filters.maxTripBudgetEur >= 5000
                 ? t.unlimited
                 : `≤ ${formatMoney(filters.maxTripBudgetEur, currency)}`}

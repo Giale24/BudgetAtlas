@@ -23,6 +23,7 @@ import type {
   ZoneMeta,
 } from '../types/atlas';
 import { formatMoney, getCityTripCostEur } from '../utils/costs';
+import { CityPhoto } from './CityPhoto';
 
 interface TopBarProps {
   cities: City[];
@@ -267,19 +268,25 @@ export function TopBar({
                               className="flex w-full items-center justify-between rounded-xl px-2.5 py-2 text-left transition hover:bg-white/8 cursor-pointer"
                             >
                               <div className="flex items-center gap-2.5 min-w-0">
-                                <span
-                                  className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg ${
-                                    city.isCapital
-                                      ? 'bg-amber-400/15 text-amber-300'
-                                      : 'bg-cyan-400/15 text-cyan-300'
-                                  }`}
-                                >
-                                  {city.isCapital ? (
-                                    <Crown className="h-3.5 w-3.5" />
-                                  ) : (
-                                    <Sparkles className="h-3.5 w-3.5" />
-                                  )}
-                                </span>
+                                <div className="relative h-9 w-9 shrink-0 overflow-hidden rounded-xl ring-1 ring-white/15">
+                                  <CityPhoto
+                                    city={city}
+                                    lang={lang}
+                                    variant="thumb"
+                                    className="h-full w-full"
+                                  />
+                                  <span
+                                    className={`absolute right-0.5 bottom-0.5 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-slate-950/85 ${
+                                      city.isCapital ? 'text-amber-300' : 'text-cyan-300'
+                                    }`}
+                                  >
+                                    {city.isCapital ? (
+                                      <Crown className="h-2 w-2" />
+                                    ) : (
+                                      <Sparkles className="h-2 w-2" />
+                                    )}
+                                  </span>
+                                </div>
                                 <div className="min-w-0">
                                   <p className="truncate text-xs font-semibold text-white">
                                     {city.name[lang]}

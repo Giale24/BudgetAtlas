@@ -27,6 +27,7 @@ import {
   getCityDailyCostEur,
   getCityTripCostEur,
 } from '../utils/costs';
+import { CityPhoto } from './CityPhoto';
 
 type CompareTab = 'zones' | 'cities';
 
@@ -464,35 +465,42 @@ export function CompareModal({
                       return (
                         <div
                           key={city.id}
-                          className={`relative rounded-2xl p-4 ring-1 ${
+                          className={`relative overflow-hidden rounded-2xl p-4 ring-1 ${
                             isBest
-                              ? 'bg-emerald-500/8 ring-emerald-400/45'
+                              ? 'bg-emerald-500/8 ring-emerald-400/45 shadow-[0_0_28px_rgba(16,185,129,0.12)]'
                               : 'bg-white/4 ring-white/10'
                           }`}
                         >
-                          <div className="flex items-start justify-between gap-2">
-                            <div>
-                              {isBest && (
-                                <span className="mb-1 inline-flex items-center gap-1 rounded-full bg-emerald-400/20 px-2 py-0.5 text-[10px] font-bold text-emerald-300">
-                                  <Award className="h-3 w-3" />
-                                  {t.bestValue}
-                                </span>
-                              )}
-                              <h3 className="font-display text-base font-bold text-white">
+                          {/* Mini city photo banner */}
+                          <div className="relative mb-3 h-24 w-full overflow-hidden rounded-xl ring-1 ring-white/12">
+                            <CityPhoto
+                              city={city}
+                              lang={lang}
+                              variant="card"
+                              className="h-full w-full"
+                            />
+                            {isBest && (
+                              <span className="absolute top-2 left-2 inline-flex items-center gap-1 rounded-full bg-emerald-950/80 px-2 py-0.5 text-[10px] font-bold text-emerald-300 backdrop-blur-md ring-1 ring-emerald-400/50">
+                                <Award className="h-3 w-3" />
+                                {t.bestValue}
+                              </span>
+                            )}
+                            <button
+                              type="button"
+                              onClick={() => onRemoveCompareCity(city.id)}
+                              className="absolute top-2 right-2 rounded-lg bg-slate-950/70 p-1 text-slate-200 backdrop-blur-md ring-1 ring-white/15 hover:bg-slate-900 hover:text-white cursor-pointer"
+                            >
+                              <X className="h-3.5 w-3.5" />
+                            </button>
+                            <div className="pointer-events-none absolute inset-x-2.5 bottom-2">
+                              <h3 className="font-display text-base font-bold leading-tight text-white drop-shadow">
                                 {city.name[lang]}
                               </h3>
-                              <p className="flex items-center gap-1 text-[11px] text-slate-400">
+                              <p className="flex items-center gap-1 text-[11px] text-slate-200 drop-shadow">
                                 <MapPin className="h-3 w-3 text-cyan-300" />
                                 {city.country[lang]}
                               </p>
                             </div>
-                            <button
-                              type="button"
-                              onClick={() => onRemoveCompareCity(city.id)}
-                              className="rounded-lg p-1 text-slate-400 hover:bg-white/10 hover:text-white cursor-pointer"
-                            >
-                              <X className="h-3.5 w-3.5" />
-                            </button>
                           </div>
 
                           <div className="mt-3 rounded-xl bg-black/30 p-3">
