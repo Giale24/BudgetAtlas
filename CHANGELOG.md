@@ -1,0 +1,22 @@
+# Changelog
+
+All notable changes to **BudgetAtlas** are documented in this file.
+
+## [1.2.0] — 2026-12-31
+### Added
+- **Verified City Photos (60/60):** Added real Wikimedia Commons photographs (`src/data/cityImages.ts`) and reusable `CityPhoto` component with smooth shimmer loading, gradient scrim, attribution link, and graceful fallback.
+- **Visual UI Upgrade:**
+  - Compact hero city photo header inside the City Detail Drawer with overlaid badges, title, and coordinates.
+  - Mini city thumbnails inside Spotlight Search results, Compare Cities cards, and My Trip multi-stop itinerary cards.
+  - Refined glassmorphism surfaces, hairline highlights, and budget pill polish.
+
+## [1.1.0] — 2026-12-31
+### Added
+- **60 Verified Global Destinations:** Expanded from 35 to 60 destinations across all 8 macro-zones with 2026 Budget Your Trip, Numbeo, and official portal benchmarks.
+- **Zoom-Aware & Collision-Aware Pin Visibility:** Secondary cities automatically hide on global view when screen space is tight and bloom smoothly when zooming in, filtering narrowly, or searching; added interactive *"Zoom in for +N more"* discovery pill.
+- **Private Dev-Only Admin Mode:** Gated the Add City Studio behind `IS_ADMIN_ENABLED` (local dev only, hidden and lazy-excluded in public production builds).
+- **Mobile Spacing & Anti-Indexing:** Raised mobile dock & sheet padding above host badges/iOS safe area; added 3-layer search engine `noindex` configuration (`robots.txt`, meta tags, `X-Robots-Tag`).
+
+## [1.0.0] — 2026-12-31
+### Added
+- Initial release of **BudgetAtlas**: interactive 3D Dark Space & Night Lights globe, dynamic country/zone coloring (`Trip Match`, `Cost Heatmap`, `Macro-Zones`), proportional cost calculator (`Budget` / `Comfort` / `Luxury`, `EUR`/`USD`/`GBP`), bilingual `IT` / `EN` interface, Zone & City Comparison Studio, Multi-Stop Trip Planner with 3D flight arcs, and Data Sources & Methodology modal.
