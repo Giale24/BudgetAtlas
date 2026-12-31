@@ -2,6 +2,12 @@
 
 All notable changes to **BudgetAtlas** are documented in this file.
 
+## [1.3.0] — 2026-12-31
+### Changed
+- **Physical HD 3D Atlas:** Upgraded the 3D globe from dark night lights to high-definition **NASA Blue Marble** terrain & ocean bathymetry (`earth-blue-marble.jpg`), real specular ocean water reflection (`earth-water.png`), sculpted 3D mountain relief (`earth-topology.png`, `bumpScale: 16`), camera-tracking oblique directional sunlight, and sharper **Natural Earth 50m** country coastlines (`world-atlas/countries-50m.json`).
+- **Translucent Filter & Heatmap Overlays:** Tuned country overlay opacities so mountain topography and coastlines stay visible under active Trip Match, Cost Heatmap, and Macro-Zone highlights.
+- **Documentation:** Added `PRODUCT.md` and `.impeccable/config.json` via Impeccable project initialization.
+
 ## [1.2.0] — 2026-12-31
 ### Added
 - **Verified City Photos (60/60):** Added real Wikimedia Commons photographs (`src/data/cityImages.ts`) and reusable `CityPhoto` component with smooth shimmer loading, gradient scrim, attribution link, and graceful fallback.
