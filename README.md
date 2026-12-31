@@ -1,6 +1,6 @@
 # BudgetAtlas — 3D Interactive Travel Cost Atlas
 
-An interactive 3D travel-cost globe web app featuring **35 world capitals & iconic destinations** across 8 macro-zones, with verified 2026 travel benchmarks, dynamic zone highlighting on the 3D globe, proportional stay-length budget calculators, bilingual **IT / EN** support, and a scalable city registry.
+An interactive 3D travel-cost globe web app featuring **60 world capitals & iconic destinations** across 8 macro-zones, with verified 2026 travel benchmarks, zoom-aware pin decluttering, dynamic zone highlighting on the 3D globe, proportional stay-length budget calculators, and bilingual **IT / EN** support.
 
 ## Features
 
@@ -12,7 +12,7 @@ An interactive 3D travel-cost globe web app featuring **35 world capitals & icon
 - **Proportional Cost Calculator**: 3 travel tiers (`Budget` / `Comfort` / `Luxury`), `EUR` / `USD` / `GBP` switcher, and a stay-length slider initialized to each city's recommended ideal days.
 - **Verified Benchmarks & Sources**: every built-in city includes clickable benchmark links (**Budget Your Trip**, **Numbeo**, and official tourism/museum portals) plus a full Sources & Methodology modal.
 - **Zone & City Comparison Studio**: compare 2 macro-zones head-to-head or up to 3 destinations side-by-side.
-- **Scalable Architecture**: modular per-continent data files in `src/data/regions/` + in-app **Add City** studio (with click-on-globe coordinate picker, `localStorage` persistence, JSON import/export, and TypeScript snippet export).
+- **Scalable Architecture & Private Admin Studio**: modular per-continent data files in `src/data/regions/` + private local-only **Add City** studio (enabled in `npm run dev` / `VITE_ENABLE_ADMIN=true` and completely hidden in production builds).
 
 ## Run Locally
 

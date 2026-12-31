@@ -9,6 +9,7 @@ export const ASIA_CITIES: City[] = [
     continent: 'asia',
     zoneId: 'east-asia',
     isCapital: true,
+    prominence: 'major',
     coordinates: { lat: 35.6762, lng: 139.6503 },
     idealDays: 6,
     minDays: 4,
@@ -240,6 +241,7 @@ export const ASIA_CITIES: City[] = [
     continent: 'asia',
     zoneId: 'east-asia',
     isCapital: false,
+    prominence: 'secondary',
     coordinates: { lat: 35.0116, lng: 135.7681 },
     idealDays: 4,
     minDays: 3,
@@ -471,6 +473,7 @@ export const ASIA_CITIES: City[] = [
     continent: 'asia',
     zoneId: 'east-asia',
     isCapital: true,
+    prominence: 'major',
     coordinates: { lat: 37.5665, lng: 126.9780 },
     idealDays: 5,
     minDays: 3,
@@ -702,6 +705,7 @@ export const ASIA_CITIES: City[] = [
     continent: 'asia',
     zoneId: 'east-asia',
     isCapital: true,
+    prominence: 'secondary',
     coordinates: { lat: 25.0330, lng: 121.5654 },
     idealDays: 4,
     minDays: 3,
@@ -933,6 +937,7 @@ export const ASIA_CITIES: City[] = [
     continent: 'asia',
     zoneId: 'southeast-asia',
     isCapital: true,
+    prominence: 'major',
     coordinates: { lat: 13.7563, lng: 100.5018 },
     idealDays: 4,
     minDays: 3,
@@ -1164,6 +1169,7 @@ export const ASIA_CITIES: City[] = [
     continent: 'asia',
     zoneId: 'southeast-asia',
     isCapital: true,
+    prominence: 'secondary',
     coordinates: { lat: 21.0278, lng: 105.8342 },
     idealDays: 3,
     minDays: 2,
@@ -1395,6 +1401,7 @@ export const ASIA_CITIES: City[] = [
     continent: 'asia',
     zoneId: 'southeast-asia',
     isCapital: false,
+    prominence: 'major',
     coordinates: { lat: -8.5069, lng: 115.2625 },
     idealDays: 6,
     minDays: 4,
@@ -1626,6 +1633,7 @@ export const ASIA_CITIES: City[] = [
     continent: 'asia',
     zoneId: 'southeast-asia',
     isCapital: true,
+    prominence: 'major',
     coordinates: { lat: 1.3521, lng: 103.8198 },
     idealDays: 3,
     minDays: 2,
@@ -1857,6 +1865,7 @@ export const ASIA_CITIES: City[] = [
     continent: 'asia',
     zoneId: 'southeast-asia',
     isCapital: false,
+    prominence: 'secondary',
     coordinates: { lat: 13.3633, lng: 103.8564 },
     idealDays: 3,
     minDays: 2,
@@ -2076,6 +2085,1398 @@ export const ASIA_CITIES: City[] = [
         note: {
           it: 'Portale ufficiale per i pass del Parco Archeologico di Angkor',
           en: 'Official ticketing portal for the Angkor Archaeological Park',
+        },
+      },
+    ],
+  },
+  {
+    id: 'osaka',
+    name: { it: 'Osaka', en: 'Osaka' },
+    country: { it: 'Giappone', en: 'Japan' },
+    countryIsoA3: 'JPN',
+    continent: 'asia',
+    zoneId: 'east-asia',
+    isCapital: false,
+    prominence: 'secondary',
+    coordinates: { lat: 34.6937, lng: 135.5023 },
+    idealDays: 3,
+    minDays: 2,
+    maxDays: 5,
+    bestMonths: [3, 4, 5, 10, 11],
+    bestSeasonNote: {
+      it: 'Primavera per i ciliegi nei giardini del Castello di Osaka e autunno per temperature miti e serate limpide lungo i canali.',
+      en: 'Spring brings cherry blossoms around Osaka Castle, while autumn offers crisp evenings ideal for street-food strolls.',
+    },
+    vibes: ['food', 'nightlife', 'culture', 'architecture'],
+    tagline: {
+      it: 'La “cucina del Giappone” tra canali al neon, street food leggendario e calore del Kansai.',
+      en: '“Japan’s Kitchen” of neon-lit canals, sizzling street food, and unmistakable Kansai warmth.',
+    },
+    overview: {
+      it: 'Estroversa, ironica e golosa, Osaka è l’anima più esuberante del Giappone. Celebre per il motto kuidaore (“mangiare fino allo sfinimento”), conquista con i vicoli fumanti di Dotonbori e Shinsekai, un maestoso castello feudale e una base logisticamente impeccabile per esplorare l’intero Kansai.',
+      en: 'Warm, witty, and unapologetically food-obsessed, Osaka is Japan’s most exuberant metropolis. Living by the motto kuidaore (“eat till you drop”), it pairs glowing Dotonbori canals and retro Shinsekai alleys with feudal heritage and effortless rail links across Kansai.',
+    },
+    accentColor: '#f97316',
+    dailyCostsEur: {
+      budget: {
+        accommodation: 15,
+        food: 12,
+        transport: 5,
+        activities: 5,
+        extras: 2,
+      },
+      comfort: {
+        accommodation: 46,
+        food: 24,
+        transport: 8,
+        activities: 10,
+        extras: 6,
+      },
+      luxury: {
+        accommodation: 112,
+        food: 50,
+        transport: 14,
+        activities: 19,
+        extras: 13,
+      },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Dotonbori e Vicolo Hozenji Yokocho', en: 'Dotonbori & Hozenji Yokocho' },
+        description: {
+          it: 'Il canale iconico delle insegne giganti al neon (tra cui il Glico Running Man) a pochi passi dal vicolo lastricato e muschioso del tempio Hozenji.',
+          en: 'The iconic neon canal of giant mechanical signs and the Glico Running Man, tucked steps from lantern-lit, moss-draped Hozenji Alley.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 0,
+        category: { it: 'Street Food & Neon', en: 'Street Food & Nightlife' },
+      },
+      {
+        name: { it: 'Castello di Osaka e Parco Nishinomaru', en: 'Osaka Castle & Nishinomaru Park' },
+        description: {
+          it: 'Imponente fortezza del XVI secolo circondata da fossati monumentali e da un vasto parco celebre per ciliegi e prugni.',
+          en: 'Monumental 16th-century castle framed by stone moats and sprawling parkland celebrated for spring blossoms.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 4,
+        category: { it: 'Storia & Parco', en: 'History & Park' },
+      },
+      {
+        name: { it: 'Shinsekai e Torre Tsutenkaku', en: 'Shinsekai & Tsutenkaku Tower' },
+        description: {
+          it: 'Quartiere retrò dall’estetica anni ’50 progettato originariamente ispirandosi a Parigi e Coney Island, tempio degli spiedini kushikatsu.',
+          en: 'A nostalgic Showa-era entertainment quarter crowned by Tsutenkaku Tower and lined with lively kushikatsu taverns.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 6,
+        category: { it: 'Quartiere Retrò', en: 'Retro District' },
+      },
+      {
+        name: { it: 'Mercato Kuromon e Umeda Sky Building', en: 'Kuromon Market & Umeda Sky Building' },
+        description: {
+          it: 'Storico mercato coperto di frutti di mare e specialità locali, seguito dall’osservatorio sospeso del grattacielo futuristico di Umeda.',
+          en: 'Bustling covered seafood and produce market paired with the open-air Floating Garden Observatory above Umeda.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 12,
+        category: { it: 'Mercato & Panorama', en: 'Market & Skyline' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Takoyaki', en: 'Takoyaki' },
+        description: {
+          it: 'Sfere dorate di pastella ripiene di polpo tenero, zenzero sottaceto e cipollotto, completate con salsa dolce, maionese e fiocchi di bonito.',
+          en: 'Piping-hot savory batter spheres filled with tender octopus, topped with tangy sauce, mayo, and dancing bonito flakes.',
+        },
+        avgPriceEur: 5,
+        whereToTry: {
+          it: 'Wanaka o Kukuru intorno a Dotonbori e Namba',
+          en: 'Wanaka or Kukuru stalls around Dotonbori and Namba',
+        },
+      },
+      {
+        dish: { it: 'Okonomiyaki alla maniera di Osaka', en: 'Osaka-Style Okonomiyaki' },
+        description: {
+          it: 'Saporita frittella grigliata sulla piastra teppan con cavolo, maiale o gamberi, croccante fuori e soffice dentro.',
+          en: 'Hearty cabbage-and-pork savory pancake griddled tabletop until crisp outside and pillowy inside.',
+        },
+        avgPriceEur: 10,
+        whereToTry: {
+          it: 'Mizuno a Dotonbori o Ajinoya vicino a Namba',
+          en: 'Mizuno in Dotonbori or beloved Ajinoya near Namba',
+        },
+      },
+      {
+        dish: { it: 'Kushikatsu', en: 'Kushikatsu' },
+        description: {
+          it: 'Spiedini impanati e fritti al momento di carne, radice di loto e verdure, da intingere rigorosamente una sola volta nella salsa comune.',
+          en: 'Crisp panko-breaded skewers of meat, lotus root, and vegetables dipped—strictly once—into tangy communal sauce.',
+        },
+        avgPriceEur: 12,
+        whereToTry: {
+          it: 'Daruma o piccoli banconi storici di Shinsekai',
+          en: 'Daruma or classic standing counters in Shinsekai',
+        },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Osaka è celebre in tutto il Giappone per la sua indole aperta, il senso dell’umorismo (patria della commedia manzai) e un’ospitalità diretta che fa sentire subito a casa i viaggiatori.',
+        en: 'Across Japan, Osaka is famed for its outgoing personality, quick-witted humor (birthplace of manzai comedy), and down-to-earth warmth toward visitors.',
+      },
+      customs: [
+        {
+          it: 'Sulle scale mobili a Osaka si sta sul lato destro (a differenza di Tokyo dove si sta a sinistra).',
+          en: 'Stand on the right side of escalators in Osaka—the exact opposite of Tokyo’s left-side habit.',
+        },
+        {
+          it: 'Nei locali di kushikatsu vale la regola d’oro “niente doppio tuffo”: non reimmergere mai lo spiedino già morso nella salsa condivisa.',
+          en: 'At kushikatsu bars, obey the golden rule of “no double-dipping” into the shared sauce tray.',
+        },
+        {
+          it: 'Al bancone di piccoli izakaya e takoyaki-ya è normale scambiare due chiacchiere amichevoli con cuochi e vicini di posto.',
+          en: 'Chatting warmly with chefs and neighboring diners at small izakaya counters is a cherished part of Osaka nightlife.',
+        },
+      ],
+      phrase: {
+        local: 'おおきに / めっちゃ美味しい！',
+        pronunciation: 'Ōkini / Metcha oishii!',
+        meaning: { it: 'Grazie / Buonissimo! (dialetto di Osaka)', en: 'Thank you / Super delicious! (Osaka dialect)' },
+      },
+      localCurrency: 'JPY (¥)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Nakazakicho: tranquillo labirinto di vicoli prebellici con case in legno trasformate in caffetterie vintage e boutique artigianali.',
+          en: 'Nakazakicho: a quiet pre-war pocket of narrow wooden alleys reinvented as indie cafés and vintage studios.',
+        },
+        {
+          it: 'Tenjinbashisuji Shopping Street: la galleria commerciale coperta più lunga del Giappone (2,6 km), autentica e amata dai residenti.',
+          en: 'Tenjinbashisuji Shopping Street: Japan’s longest covered arcade (2.6 km), brimming with local snacks and everyday life.',
+        },
+        {
+          it: 'Santuario Sumiyoshi Taisha: uno dei santuari shintoisti più antichi del Paese, celebre per l’elegante ponte rosso ad arco Sorihashi.',
+          en: 'Sumiyoshi Taisha: one of Japan’s oldest Shinto shrines, framed by an iconic vermilion arched drum bridge.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Castello di Himeji (1h di treno): il “Castello dell’Airone Bianco”, il più spettacolare castello feudale originale del Giappone.',
+          en: 'Himeji Castle (1h by train): Japan’s finest surviving original feudal fortress, gleaming white above formal gardens.',
+        },
+        {
+          it: 'Monte Koya / Koyasan (2h): sacro villaggio montano di templi buddisti Shingon e il mistico cimitero di cedri giganti Okunoin.',
+          en: 'Mount Koya / Koyasan (2h): sacred mountaintop monastic town with lantern-lit cedar trails through Okunoin.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Usa l’Osaka Amazing Pass da 1 o 2 giorni se prevedi di combinare metro illimitata, crociera sul canale e Umeda Sky Building.',
+          en: 'Grab a 1- or 2-day Osaka Amazing Pass if combining unlimited subway rides with cruises and observation decks.',
+        },
+        {
+          it: 'Cerca i locali tachinomi (bar in piedi) nei sotterranei di Umeda (Osaka Ekimae Building) per piatti e birre a 2-4 €.',
+          en: 'Explore basement standing bars (tachinomi) inside the Osaka Ekimae Buildings in Umeda for €2–4 plates and drinks.',
+        },
+        {
+          it: 'Alloggiare a Osaka costa spesso il 25-35% meno che a Kyoto, pur distando solo 30 minuti di treno regionale.',
+          en: 'Using Osaka as a Kansai base often saves 25–35% on hotels compared to Kyoto, just 30 minutes away by local rail.',
+        },
+      ],
+      idealPaceNote: {
+        it: 'Tre giorni catturano l’anima culinaria e i quartieri di Osaka (Namba, Umeda, Shinsekai) lasciando spazio per Himeji o Nara.',
+        en: 'Three days cover Osaka’s food districts, castle, and retro alleys with time left for Himeji or Nara.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip — Osaka',
+        url: 'https://www.budgetyourtrip.com/japan/osaka',
+        type: 'budget',
+        note: {
+          it: 'Media giornaliera $43 budget / $102 comfort / $227 lusso',
+          en: 'Daily travel averages: $43 budget / $102 mid-range / $227 luxury',
+        },
+      },
+      {
+        name: 'Numbeo — Osaka',
+        url: 'https://www.numbeo.com/cost-of-living/in/Osaka',
+        type: 'cost-of-living',
+        note: {
+          it: 'Indici locali di ristorazione, street food e metropolitana',
+          en: 'Local dining, street food, and subway cost indices',
+        },
+      },
+      {
+        name: 'Osaka Info',
+        url: 'https://osaka-info.jp/en/',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale dell’Osaka Convention & Tourism Bureau',
+          en: 'Official Osaka Convention & Tourism Bureau guide',
+        },
+      },
+    ],
+  },
+  {
+    id: 'hong-kong',
+    name: { it: 'Hong Kong', en: 'Hong Kong' },
+    country: { it: 'Hong Kong (Cina)', en: 'Hong Kong (China)' },
+    countryIsoA3: 'CHN',
+    continent: 'asia',
+    zoneId: 'east-asia',
+    isCapital: false,
+    prominence: 'major',
+    coordinates: { lat: 22.3193, lng: 114.1694 },
+    idealDays: 4,
+    minDays: 3,
+    maxDays: 6,
+    bestMonths: [10, 11, 12, 3, 4],
+    bestSeasonNote: {
+      it: 'Da ottobre a dicembre il clima è secco, mite e limpido: visibilità perfetta da Victoria Peak e sentieri di montagna ideali.',
+      en: 'October to December delivers dry, crisp weather with clear skyline visibility from Victoria Peak and prime hiking conditions.',
+    },
+    vibes: ['architecture', 'food', 'nature', 'nightlife'],
+    tagline: {
+      it: 'Grattacieli vertiginosi sul Victoria Harbour, dim sum fumanti e isole verdi a mezz’ora dal centro.',
+      en: 'Dramatic Victoria Harbour skylines, steaming dim sum halls, and emerald islands minutes from downtown.',
+    },
+    overview: {
+      it: 'Poche metropoli al mondo vantano una scenografia così cinematografica: foreste di grattacieli incastrate tra picchi subtropicali e uno stretto percorso da storici traghetti verdi e bianchi. A Hong Kong si passa in 20 minuti dai templi profumati d’incenso di Sheung Wan ai sentieri costieri sul Mar Cinese Meridionale.',
+      en: 'Few cities match Hong Kong’s sheer cinematic drama: sheer glass towers rising straight from Victoria Harbour beneath lush jungle peaks. Within 20 minutes, you can move from incense-swirled temples and classic dim sum parlors to breezy coastal mountain trails.',
+    },
+    accentColor: '#e11d48',
+    dailyCostsEur: {
+      budget: {
+        accommodation: 36,
+        food: 16,
+        transport: 6,
+        activities: 9,
+        extras: 5,
+      },
+      comfort: {
+        accommodation: 102,
+        food: 36,
+        transport: 10,
+        activities: 19,
+        extras: 11,
+      },
+      luxury: {
+        accommodation: 270,
+        food: 86,
+        transport: 22,
+        activities: 38,
+        extras: 25,
+      },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Victoria Peak e Sentiero Lugard Road', en: 'Victoria Peak & Lugard Road Loop' },
+        description: {
+          it: 'Salita con lo storico Peak Tram (o bus 15) seguita dalla passeggiata pianeggiante alberata con il panorama più iconico dello skyline.',
+          en: 'Ascend via the heritage Peak Tram (or Bus 15) and walk shaded Lugard Road for sweeping harbor views.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 12,
+        category: { it: 'Panorama & Icona', en: 'Skyline & Landmark' },
+      },
+      {
+        name: { it: 'Star Ferry e Lungomare di Tsim Sha Tsui', en: 'Star Ferry & Tsim Sha Tsui Promenade' },
+        description: {
+          it: 'Traversata di dieci minuti sul traghetto ottocentesco tra Hong Kong Island e Kowloon per ammirare lo skyline illuminato la sera.',
+          en: 'Ten-minute crossing aboard the historic green-and-white ferry linking Kowloon and Central beneath the glowing skyline.',
+        },
+        durationHours: 2,
+        estimatedCostEur: 1,
+        category: { it: 'Esperienza & Porto', en: 'Harbor & Heritage' },
+      },
+      {
+        name: { it: 'Tempio Man Mo, Central e Quartiere Sheung Wan', en: 'Man Mo Temple, Central & Sheung Wan' },
+        description: {
+          it: 'Spirali giganti d’incenso in un tempio del 1847, le scale mobili coperte più lunghe al mondo e il polo culturale Tai Kwun.',
+          en: 'Towering incense coils inside an 1847 temple, the Mid-Levels Escalator, antique lanes, and restored Tai Kwun.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 0,
+        category: { it: 'Cultura & Storia', en: 'Culture & Heritage' },
+      },
+      {
+        name: { it: 'Museo M+ e West Kowloon Cultural District', en: 'M+ Museum & West Kowloon Cultural District' },
+        description: {
+          it: 'Uno dei musei di cultura visiva contemporanea più spettacolari dell’Asia, affacciato su un grande parco sul mare al tramonto.',
+          en: 'Asia’s landmark museum of contemporary visual culture set along a breezy harborfront art park.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 15,
+        category: { it: 'Arte & Architettura', en: 'Art & Architecture' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Dim Sum e Yum Cha', en: 'Traditional Dim Sum & Yum Cha' },
+        description: {
+          it: 'Cestini di bambù colmi di har gow ai gamberi, siu mai e char siu bao serviti caldissimi con tè pu-erh o gelsomino.',
+          en: 'Steaming bamboo baskets of shrimp har gow, pork siu mai, and barbecue buns paired with fragrant Chinese tea.',
+        },
+        avgPriceEur: 11,
+        whereToTry: {
+          it: 'Lin Heung Lau, Tim Ho Wan o One Dim Sum a Prince Edward',
+          en: 'Lin Heung Lau, Tim Ho Wan, or One Dim Sum in Prince Edward',
+        },
+      },
+      {
+        dish: { it: 'Roast Goose e Char Siu (Arrosti Cantonesi)', en: 'Cantonese Roast Goose & Char Siu' },
+        description: {
+          it: 'Oca arrosto dalla pelle laccata croccantissima e maiale glassato al miele serviti su riso o tagliolini all’uovo.',
+          en: 'Crisp lacquered roast goose and honey-glazed barbecued pork served over steamed rice or springy egg noodles.',
+        },
+        avgPriceEur: 9,
+        whereToTry: {
+          it: 'Yat Lok a Central o Kam’s Roast Goose a Wan Chai',
+          en: 'Yat Lok in Central or Kam’s Roast Goose in Wan Chai',
+        },
+      },
+      {
+        dish: { it: 'Cha Chaan Teng (Milk Tea, Pineapple Bun & Egg Tart)', en: 'Cha Chaan Teng Classics (Milk Tea & Egg Tart)' },
+        description: {
+          it: 'Le tipiche tavole calde locali: tè nero cremoso setoso, panino dolce croccante con burro freddo e pasticcini caldi alla crema.',
+          en: 'Iconic Hong Kong diners serving silky stockings-brewed milk tea, warm crusted pineapple buns, and flaky egg tarts.',
+        },
+        avgPriceEur: 6,
+        whereToTry: {
+          it: 'Lan Fong Yuen a Central, Australia Dairy Company o Bakehouse',
+          en: 'Lan Fong Yuen in Central, Australia Dairy Company, or Bakehouse',
+        },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Hong Kong fonde radici cantonesi millenarie, spirito marittimo internazionale ed efficienza fulminea. Nonostante la densità record, quasi il 70% del territorio è costituito da montagne, parchi naturali e isole.',
+        en: 'Hong Kong blends deep Cantonese traditions, maritime cosmopolitanism, and lightning-fast urban efficiency—yet surprisingly, nearly 70% of its territory is lush mountains, country parks, and islands.',
+      },
+      customs: [
+        {
+          it: 'Nei ristoranti dim sum tradizionali è d’uso risciacquare tazze e bacchette col primo giro di tè caldo versato in una ciotola apposita.',
+          en: 'At traditional dim sum halls, locals rinse bowls and chopsticks with the first pour of hot tea into a communal basin.',
+        },
+        {
+          it: 'Nelle tavole calde popolari (cha chaan teng) il ritmo è rapidissimo e spesso si condivide il tavolo con altri clienti: decidi prima di chiamare il cameriere.',
+          en: 'Fast-paced cha chaan teng often seat strangers together—know your order promptly and enjoy the brisk energy.',
+        },
+        {
+          it: 'Batte leggermente due dita sul tavolo quando qualcuno ti versa il tè: è il gesto cantonese silenzioso per dire “grazie”.',
+          en: 'Tap two fingers lightly on the table when someone pours your tea—a classic Cantonese gesture of thanks.',
+        },
+      ],
+      phrase: {
+        local: '唔該 / 多謝',
+        pronunciation: 'M̀h gōi / Dō jeh',
+        meaning: { it: 'Grazie (per un servizio) / Grazie (per un dono) in cantonese', en: 'Thank you (for service) / Thank you (for a gift) in Cantonese' },
+      },
+      localCurrency: 'HKD (HK$)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Sentiero Dragon’s Back: spettacolare cresta panoramica sopra le spiagge di Shek O, raggiungibile in 35 minuti di metro e bus.',
+          en: 'Dragon’s Back Trail: a breezy coastal ridge hike overlooking emerald coves and Shek O Beach, just 35 minutes from Central.',
+        },
+        {
+          it: 'Monastero di Chi Lin e Giardino Nan Lian: oasi zen in legno di cipresso costruita senza chiodi ai piedi di grattacieli imponenti.',
+          en: 'Chi Lin Nunnery & Nan Lian Garden: a nail-free Tang-style cypress sanctuary framed dramatically by residential towers.',
+        },
+        {
+          it: 'Tram storico “Ding Ding” a due piani: attraversa tutta Hong Kong Island dal piano superiore per pochi centesimi.',
+          en: 'Historic “Ding Ding” Double-Decker Tram: ride the upper deck front seat across Hong Kong Island for mere cents.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Isola di Lantau, Grande Buddha Tian Tan e Tai O (1h): funivia panoramica Ngong Ping 360 e villaggio di pescatori su palafitte.',
+          en: 'Lantau Island, Tian Tan Buddha & Tai O (1h): glass-floor Ngong Ping cable car and historic stilt fishing village.',
+        },
+        {
+          it: 'Isola di Lamma o Cheung Chau (30-45 min di traghetto): isole senz’auto tra sentieri sul mare, spiagge e ristoranti di pesce.',
+          en: 'Lamma or Cheung Chau Island (30–45 min ferry): car-free islands with coastal trails, coves, and waterfront seafood.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Carica una carta Octopus (o Octopus su Apple Wallet): copre MTR, tram, traghetti, bus e convenience store senza costi extra.',
+          en: 'Get an Octopus card (or mobile Octopus)—it seamlessly handles MTR, trams, ferries, buses, and quick bites.',
+        },
+        {
+          it: 'Scegli Star Ferry (~0,60 €), tram a due piani (~0,40 €) e sentieri panoramici gratuiti al posto dei costosi tour turistici.',
+          en: 'Ride the Star Ferry (~€0.60), Ding Ding trams (~€0.40), and free mountain trails instead of pricey tourist passes.',
+        },
+        {
+          it: 'Prenota hotel o guesthouse a Kowloon (Yau Ma Tei, Jordan, Mong Kok) o North Point per risparmiare notevolmente rispetto a Central.',
+          en: 'Stay in Kowloon (Jordan, Yau Ma Tei) or North Point for much sharper hotel rates than Central or Causeway Bay.',
+        },
+      ],
+      idealPaceNote: {
+        it: 'Quattro giorni permettono di vivere Hong Kong Island, Kowloon, il sentiero Dragon’s Back e un’intera giornata tra Lantau o le isole esterne.',
+        en: 'Four days neatly cover Hong Kong Island, Kowloon’s markets, Dragon’s Back, and a full day on Lantau or an outlying island.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip — Hong Kong',
+        url: 'https://www.budgetyourtrip.com/hong-kong/hong-kong',
+        type: 'budget',
+        note: {
+          it: 'Media giornaliera $78 budget / $194 comfort / $481 lusso',
+          en: 'Daily travel averages: $78 budget / $194 mid-range / $481 luxury',
+        },
+      },
+      {
+        name: 'Numbeo — Hong Kong',
+        url: 'https://www.numbeo.com/cost-of-living/in/Hong-Kong',
+        type: 'cost-of-living',
+        note: {
+          it: 'Indici locali di ristorazione, MTR e alloggi urbani',
+          en: 'Local dining, MTR, and urban living cost indices',
+        },
+      },
+      {
+        name: 'Discover Hong Kong',
+        url: 'https://www.discoverhongkong.com/',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale dell’Hong Kong Tourism Board',
+          en: 'Official Hong Kong Tourism Board portal',
+        },
+      },
+    ],
+  },
+  {
+    id: 'chiang-mai',
+    name: { it: 'Chiang Mai', en: 'Chiang Mai' },
+    country: { it: 'Thailandia', en: 'Thailand' },
+    countryIsoA3: 'THA',
+    continent: 'asia',
+    zoneId: 'southeast-asia',
+    isCapital: false,
+    prominence: 'secondary',
+    coordinates: { lat: 18.7883, lng: 98.9853 },
+    idealDays: 4,
+    minDays: 3,
+    maxDays: 6,
+    bestMonths: [11, 12, 1, 2],
+    bestSeasonNote: {
+      it: 'Da novembre a gennaio il clima è fresco e limpido (con il magico festival delle lanterne Yi Peng a novembre); evita marzo-aprile per la stagione dei fumi.',
+      en: 'November to January offers cool, clear air and November’s Yi Peng lantern festival; avoid smoky burning season in March–April.',
+    },
+    vibes: ['culture', 'nature', 'food', 'adventure'],
+    tagline: {
+      it: 'La rosa del Nord Thailandia tra templi Lanna centenari, mercati notturni e montagne nebbiose.',
+      en: 'Northern Thailand’s Rose of the North: centuries-old Lanna temples, craft markets, and misty hills.',
+    },
+    overview: {
+      it: 'Racchiusa da un antico fossato quadrato ai piedi del monte Doi Suthep, Chiang Mai è il contraltare sereno e creativo di Bangkok. Con oltre 300 templi in teak e oro, torrefazioni artigianali di caffè coltivato sulle colline del Nord, scuole di cucina e santuari etici di elefanti, conquista a un costo giornaliero straordinariamente accessibile.',
+      en: 'Framed by a historic square moat beneath forested Doi Suthep, Chiang Mai is Bangkok’s tranquil, creative counterpart. With over 300 gilded Lanna temples, highland specialty coffee shops, cooking schools, and mountain retreats, it delivers immense richness at remarkably gentle prices.',
+    },
+    accentColor: '#d97706',
+    dailyCostsEur: {
+      budget: {
+        accommodation: 6,
+        food: 6,
+        transport: 2,
+        activities: 3,
+        extras: 2,
+      },
+      comfort: {
+        accommodation: 22,
+        food: 12,
+        transport: 5,
+        activities: 9,
+        extras: 4,
+      },
+      luxury: {
+        accommodation: 84,
+        food: 32,
+        transport: 11,
+        activities: 17,
+        extras: 10,
+      },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Wat Phra That Doi Suthep', en: 'Wat Phra That Doi Suthep' },
+        description: {
+          it: 'Santuario dorato veneratissimo in cima alla montagna, raggiungibile salendo 306 gradini affiancati da draghi naga con vista su tutta la valle.',
+          en: 'Revered gilded mountaintop temple reached via a 306-step naga-lined staircase overlooking the entire Chiang Mai valley.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 2,
+        category: { it: 'Tempio & Panorama', en: 'Temple & Mountain View' },
+      },
+      {
+        name: { it: 'Città Vecchia: Wat Chedi Luang e Wat Phra Singh', en: 'Old City: Wat Chedi Luang & Wat Phra Singh' },
+        description: {
+          it: 'Il maestoso stupa in mattoni del XIV secolo e il più elegante tempio in stile Lanna della città, collegati da vicoli tranquilli.',
+          en: 'A monumental 14th-century brick chedi paired with Chiang Mai’s finest classic Lanna temple within the moated Old City.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 3,
+        category: { it: 'Patrimonio Lanna', en: 'Lanna Heritage' },
+      },
+      {
+        name: { it: 'Sunday Walking Street e Mercati Notturni', en: 'Sunday Walking Street & Night Markets' },
+        description: {
+          it: 'Ratchadamnoen Road si trasforma in un lungo mercato pedonale di artigianato del Nord, musica acustica e street food profumato.',
+          en: 'Ratchadamnoen Road transforms into a vibrant car-free showcase of northern crafts, live music, and fragrant street eats.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 5,
+        category: { it: 'Mercato & Artigianato', en: 'Market & Crafts' },
+      },
+      {
+        name: { it: 'Sentiero dei Monaci (Monk’s Trail) verso Wat Pha Lat', en: 'Monk’s Trail Hike to Wat Pha Lat' },
+        description: {
+          it: 'Camminata di 45 minuti nella giungla fino a un suggestivo monastero nascosto tra cascate, statue muschiose e silenzio assoluto.',
+          en: 'A shaded 45-minute jungle trail leading to a serene mossy forest monastery nestled beside cascading streams.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 0,
+        category: { it: 'Natura & Spiritualità', en: 'Jungle Hike & Temple' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Khao Soi', en: 'Khao Soi' },
+        description: {
+          it: 'Il re indiscusso del Nord: zuppa cremosa di curry al cocco con tagliolini all’uovo morbidi e croccanti, pollo o manzo, lime e scalogni.',
+          en: 'Northern Thailand’s iconic coconut-curry egg noodle soup crowned with crispy fried noodles, pickled mustard greens, and lime.',
+        },
+        avgPriceEur: 2.5,
+        whereToTry: {
+          it: 'Khao Soi Khun Yai, Khao Soi Mae Sai o Khao Soi Lung Prakit',
+          en: 'Khao Soi Khun Yai, Khao Soi Mae Sai, or Khao Soi Lung Prakit',
+        },
+      },
+      {
+        dish: { it: 'Sai Oua e Nam Prik Ong (Specialità Lanna)', en: 'Sai Oua & Northern Lanna Platter' },
+        description: {
+          it: 'Salsiccia del Nord profumata di citronella, galanga e foglie di lime accompagnata da riso glutinoso e salse di pomodoro e peperoncino.',
+          en: 'Herb-packed northern grilled sausage infused with lemongrass and kaffir lime, served with sticky rice and chili dips.',
+        },
+        avgPriceEur: 5,
+        whereToTry: {
+          it: 'Huen Phen nella Città Vecchia o Tong Tem Toh a Nimman',
+          en: 'Huen Phen in the Old City or Tong Tem Toh in Nimman',
+        },
+      },
+      {
+        dish: { it: 'Caffè Specialty delle Colline del Nord', en: 'Northern Highland Specialty Coffee' },
+        description: {
+          it: 'Arabica coltivata in quota dalle comunità montane di Chiang Mai e Chiang Rai, tostata artigianalmente in decine di caffetterie di design.',
+          en: 'Single-origin highland Arabica grown in surrounding mountains and roasted in Chiang Mai’s renowned indie coffee bars.',
+        },
+        avgPriceEur: 3,
+        whereToTry: {
+          it: 'Akha Ama Phrasingh, Ristr8to o Graph Coffee Co.',
+          en: 'Akha Ama Phrasingh, Ristr8to, or Graph Coffee Co.',
+        },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Antica capitale del Regno Lanna, Chiang Mai conserva un’identità distinta per lingua, architettura in legno e ritmo di vita contemplativo. Molti templi offrono incontri aperti (“Monk Chat”) per conoscere il buddismo Theravada.',
+        en: 'Former seat of the Lanna Kingdom, Chiang Mai retains a distinct gentle pace, carved-teak heritage, and warm community life—many temples even host informal “Monk Chat” sessions.',
+      },
+      customs: [
+        {
+          it: 'Scegli esclusivamente santuari etici di osservazione per gli elefanti (come Elephant Nature Park): evita cavalcate, spettacoli o bagni forzati.',
+          en: 'Visit only truly ethical observation-only elephant sanctuaries (such as Elephant Nature Park); avoid riding or bathing camps.',
+        },
+        {
+          it: 'Nei templi indossa abiti che coprano spalle e ginocchia e non scavalcare mai le soglie in legno degli ingressi.',
+          en: 'Cover shoulders and knees inside temples and step over—never on—the raised wooden doorways.',
+        },
+        {
+          it: 'Al mercato di sera contratta con gentilezza solo sull’artigianato; sui banchi di cibo i prezzi esposti sono fissi e già bassissimi.',
+          en: 'Bargain politely on crafts at night markets, while food-stall prices are fixed and already very affordable.',
+        },
+      ],
+      phrase: {
+        local: 'ยินดีจ๊าดนัก / ลำแต๊ๆ',
+        pronunciation: 'Yin-dee jàat nàk / Lam tàe-tàe',
+        meaning: { it: 'Grazie mille / Delizioso! (dialetto Lanna del Nord)', en: 'Thank you very much / Delicious! (Northern Lanna dialect)' },
+      },
+      localCurrency: 'THB (฿)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Baan Kang Wat: delizioso villaggio di artisti e ceramisti immerso nel verde ai piedi di Doi Suthep, con botteghe e caffè tranquilli.',
+          en: 'Baan Kang Wat: a leafy open-air artists’ village beneath Doi Suthep filled with pottery studios, indie shops, and cafés.',
+        },
+        {
+          it: 'Wat Umong: antico tempio del XIV secolo costruito tra tunnel sotterranei scavati nella foresta e uno stagno tranquillo.',
+          en: 'Wat Umong: a peaceful 14th-century forest monastery featuring mossy underground meditation tunnels.',
+        },
+        {
+          it: 'Quartiere Nimmanhaemin (Nimman): polo creativo di gallerie, micro-torrefazioni e cucine contemporanee del Nord.',
+          en: 'Nimmanhaemin (Nimman): Chiang Mai’s contemporary hub of design boutiques, specialty roasters, and creative dining.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Parco Nazionale Doi Inthanon (1h45): la vetta più alta della Thailandia tra foreste nebulari, pagode reali e cascate spettacolari.',
+          en: 'Doi Inthanon National Park (1h45): Thailand’s highest peak with cloud-forest boardwalks, twin royal pagodas, and waterfalls.',
+        },
+        {
+          it: 'Cascate Appiccicose di Bua Thong (1h): cascate calcaree ruvide e antiscivolo su cui si può risalire a piedi nudi nell’acqua fresca.',
+          en: 'Bua Thong Sticky Waterfalls (1h): mineral-rich limestone cascades you can literally climb barefoot against the flowing water.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Spostati in città con i songthaew rossi condivisi (~0,80 € a corsa) o con Grab/Bolt a tariffe locali minime.',
+          en: 'Hop on shared red songthaew trucks (~€0.80) or use Grab/Bolt for quick, transparent rides around town.',
+        },
+        {
+          it: 'Cena ai mercati locali come Chang Phuak Gate Night Market (North Gate) per piatti eccezionali a 1,50-3 €.',
+          en: 'Dine at local street-food hubs like Chang Phuak (North Gate) Night Market for standout dishes at €1.50–3.',
+        },
+        {
+          it: 'Prenota un corso di cucina thailandese di mezza giornata con visita al mercato (~22-28 €): include 4-5 piatti preparati da te.',
+          en: 'Join a half-day Thai cooking class with a market tour (~€22–28)—it’s a highlight experience and covers a massive feast.',
+        },
+      ],
+      idealPaceNote: {
+        it: 'Quattro giorni lasciano spazio per Città Vecchia, Doi Suthep, un corso di cucina o santuario etico e una gita a Doi Inthanon.',
+        en: 'Four days smoothly combine Old City temples, Doi Suthep, a cooking class or sanctuary visit, and a Doi Inthanon trip.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip — Chiang Mai',
+        url: 'https://www.budgetyourtrip.com/thailand/chiang-mai',
+        type: 'budget',
+        note: {
+          it: 'Media giornaliera $21 budget / $57 comfort / $168 lusso',
+          en: 'Daily travel averages: $21 budget / $57 mid-range / $168 luxury',
+        },
+      },
+      {
+        name: 'Numbeo — Chiang Mai',
+        url: 'https://www.numbeo.com/cost-of-living/in/Chiang-Mai',
+        type: 'cost-of-living',
+        note: {
+          it: 'Prezzi locali di ristorazione, caffè e trasporti',
+          en: 'Local dining, café, and transport cost indices',
+        },
+      },
+      {
+        name: 'Tourism Authority of Thailand — Chiang Mai',
+        url: 'https://www.tourismthailand.org/Destinations/Provinces/Chiang-Mai/101',
+        type: 'official',
+        note: {
+          it: 'Guida ufficiale dell’ente del turismo thailandese per Chiang Mai',
+          en: 'Official Tourism Authority of Thailand guide to Chiang Mai',
+        },
+      },
+    ],
+  },
+  {
+    id: 'hoi-an',
+    name: { it: 'Hoi An', en: 'Hoi An' },
+    country: { it: 'Vietnam', en: 'Vietnam' },
+    countryIsoA3: 'VNM',
+    continent: 'asia',
+    zoneId: 'southeast-asia',
+    isCapital: false,
+    prominence: 'secondary',
+    coordinates: { lat: 15.8801, lng: 108.3380 },
+    idealDays: 3,
+    minDays: 2,
+    maxDays: 5,
+    bestMonths: [2, 3, 4, 5, 6],
+    bestSeasonNote: {
+      it: 'Da febbraio a maggio il clima è caldo, asciutto e soleggiato, ideale sia per il centro storico sia per le spiagge vicine; evita ottobre-novembre per piogge e piene.',
+      en: 'February to May brings dry sunshine for cycling and beach days; avoid October–November when heavy rains can flood the riverfront.',
+    },
+    vibes: ['history', 'food', 'culture', 'beach'],
+    tagline: {
+      it: 'Antico porto della seta Patrimonio UNESCO illuminato ogni sera da migliaia di lanterne sul fiume.',
+      en: 'A UNESCO-listed silk-trading port glowing nightly with thousands of silk lanterns by the river.',
+    },
+    overview: {
+      it: 'Perfettamente conservata tra case mercantili giallo ocra, sale assembleari cinesi e ponti in legno, Hoi An è uno dei gioielli più romantici del Sud-est asiatico. Di giorno si pedala tra risaie verdissime fino alla spiaggia di An Bang, mentre al calar del sole la Città Antica pedonale si accende di lanterne riflettendosi sul fiume Thu Bon.',
+      en: 'Preserved in ochre timber shophouses, ornate Chinese assembly halls, and riverfront walkways, Hoi An is one of Southeast Asia’s most atmospheric towns. Spend mornings cycling through emerald rice paddies to An Bang Beach, then return at dusk as glowing lanterns light up the car-free Ancient Town.',
+    },
+    accentColor: '#f59e0b',
+    dailyCostsEur: {
+      budget: {
+        accommodation: 6,
+        food: 5,
+        transport: 2,
+        activities: 3,
+        extras: 2,
+      },
+      comfort: {
+        accommodation: 21,
+        food: 11,
+        transport: 4,
+        activities: 7,
+        extras: 4,
+      },
+      luxury: {
+        accommodation: 68,
+        food: 27,
+        transport: 9,
+        activities: 13,
+        extras: 8,
+      },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Città Antica e Ponte Coperto Giapponese', en: 'Ancient Town & Japanese Covered Bridge' },
+        description: {
+          it: 'Il simbolo del XVI secolo affacciato sul canale, insieme alle storiche case mercantili Tan Ky e Phung Hung e alla sala Fujian.',
+          en: 'The iconic 16th-century timber bridge alongside Tan Ky Merchant House and the ornate Fujian Assembly Hall.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 5,
+        category: { it: 'Patrimonio UNESCO', en: 'UNESCO Heritage' },
+      },
+      {
+        name: { it: 'Lungofiume Thu Bon e Mercato delle Lanterne di Sera', en: 'Thu Bon Riverfront & Lantern Night Market' },
+        description: {
+          it: 'Al tramonto le vie pedonali si tingono d’oro e seta colorata tra botteghe artigiane, bancarelle e barchette illuminate.',
+          en: 'Dusk transforms the pedestrian riverfront into a glowing tapestry of silk lanterns, craft stalls, and wooden sampans.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 4,
+        category: { it: 'Atmosfera & Sera', en: 'Evening & Culture' },
+      },
+      {
+        name: { it: 'Pedalata tra le Risaie fino a Tra Que e Spiaggia di An Bang', en: 'Rice-Paddy Bike Ride to Tra Que & An Bang Beach' },
+        description: {
+          it: 'Pianeggiante itinerario di 5 km tra orti biologici profumati di erbe aromatiche e bufali d’acqua fino alla lunga spiaggia sabbiosa.',
+          en: 'A flat 5 km cycle past aromatic organic herb gardens and grazing water buffalo straight to breezy An Bang Beach.',
+        },
+        durationHours: 4,
+        estimatedCostEur: 2,
+        category: { it: 'Natura & Mare', en: 'Cycling & Beach' },
+      },
+      {
+        name: { it: 'Mercato Centrale di Hoi An e Laboratorio di Lanterne', en: 'Hoi An Central Market & Lantern Workshop' },
+        description: {
+          it: 'Coloratissimo mercato alimentare sul fiume seguito da una lezione artigianale per costruire la propria lanterna pieghevole in seta.',
+          en: 'Bustling riverside produce and food hall paired with a hands-on workshop crafting your own foldable silk lantern.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 12,
+        category: { it: 'Artigianato & Mercato', en: 'Craft & Market' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Cao Lau', en: 'Cao Lau' },
+        description: {
+          it: 'Specialità esclusiva di Hoi An: spessi tagliolini preparati con acqua del pozzo locale Ba Le, maiale arrosto speziato, erbe e crostini croccanti.',
+          en: 'Hoi An’s signature dish: chewy noodles made with local well water, five-spice roast pork, fresh herbs, and crispy crackers.',
+        },
+        avgPriceEur: 2,
+        whereToTry: {
+          it: 'Cao Lau Thanh, Morning Glory o il food court del Mercato Centrale',
+          en: 'Cao Lau Thanh, Morning Glory, or the Central Market food hall',
+        },
+      },
+      {
+        dish: { it: 'White Rose Dumplings (Banh Bao Banh Vac)', en: 'White Rose Dumplings (Banh Bao Banh Vac)' },
+        description: {
+          it: 'Delicatissimi ravioli traslucidi di farina di riso a forma di petali di rosa ripieni di gamberi, scalogno fritto e salsa dolce-piccante.',
+          en: 'Translucent rice-paper dumplings shaped like rose petals filled with spiced shrimp and topped with crispy shallots.',
+        },
+        avgPriceEur: 3,
+        whereToTry: {
+          it: 'White Rose Restaurant (la famiglia che rifornisce tutta la città)',
+          en: 'White Rose Restaurant, the family kitchen supplying the whole town',
+        },
+      },
+      {
+        dish: { it: 'Banh Mi di Hoi An', en: 'Hoi An Banh Mi' },
+        description: {
+          it: 'Considerato tra i migliori panini del Vietnam: baguette leggerissima farcita con paté artigianale, maiale alla brace, sottaceti e salsa segreta.',
+          en: 'Widely hailed among Vietnam’s finest sandwiches: airy crisp baguette layered with pâté, grilled pork, herbs, and rich sauce.',
+        },
+        avgPriceEur: 1.5,
+        whereToTry: {
+          it: 'Madam Khanh (The Banh Mi Queen) o Banh Mi Phuong',
+          en: 'Madam Khanh (The Banh Mi Queen) or Banh Mi Phuong',
+        },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Tra il XV e il XIX secolo Hoi An fu un crocevia marittimo tra mercanti vietnamiti, cinesi, giapponesi ed europei. Questa eredità vive oggi nelle architetture ibride, nella cucina unica del Vietnam centrale e nella celebre tradizione sartoriale.',
+        en: 'Between the 15th and 19th centuries, Hoi An linked Vietnamese, Chinese, Japanese, and European traders—an inheritance still vivid in its architecture, distinct cuisine, and renowned tailoring ateliers.',
+      },
+      customs: [
+        {
+          it: 'Il centro storico è chiuso a motorini e auto in fasce orarie giornaliere: goditelo a piedi e presta attenzione alle biciclette.',
+          en: 'The Ancient Town restricts motorbikes during pedestrian hours—stroll freely while keeping an eye out for bicycles.',
+        },
+        {
+          it: 'Per visitare i monumenti storici interni (sale assembleari, case antiche, musei) acquista il biglietto cumulativo ufficiale da 5 tagliandi.',
+          en: 'Buy the official 5-coupon Old Town heritage ticket (~€5) to enter historic houses, assembly halls, and museums.',
+        },
+        {
+          it: 'Se fai confezionare un abito su misura dai sarti locali, prevedi almeno 48 ore per due prove di rifinitura accurate.',
+          en: 'If commissioning custom tailoring, allow at least 48 hours for two proper fittings rather than rushing overnight.',
+        },
+      ],
+      phrase: {
+        local: 'Xin chào / Ngon quá!',
+        pronunciation: 'Sin ciao / Ngon quà!',
+        meaning: { it: 'Ciao / È buonissimo!', en: 'Hello / So delicious!' },
+      },
+      localCurrency: 'VND (₫)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Città Antica alle 6:30 del mattino: vie ocra completamente deserte, luce dorata radente e caffè vietnamita con i residenti.',
+          en: 'Ancient Town at 6:30 AM: completely empty golden-walled lanes, morning market buzz, and peaceful riverside coffee.',
+        },
+        {
+          it: 'Isola di Cam Kim: attraversa il ponte in bici per scoprire villaggi di falegnami, tessitori di stuoie e sentieri senza turisti.',
+          en: 'Cam Kim Island: bike across the river to quiet boatbuilding workshops, mat weavers, and traffic-free rural lanes.',
+        },
+        {
+          it: 'Reaching Out Tea House: silenziosa sala da tè gestita da artigiani sordomuti dove si ordina con cubetti di legno incisi.',
+          en: 'Reaching Out Tea House: a serene heritage teahouse run by hearing- and speech-impaired staff using wooden message blocks.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Santuario di My Son (1h): suggestivo complesso di templi indù Cham in mattoni rossi immerso in una valle verde Patrimonio UNESCO.',
+          en: 'My Son Sanctuary (1h): atmospheric UNESCO valley of moss-covered Cham Hindu brick ruins dating back to the 4th century.',
+        },
+        {
+          it: 'Montagne di Marmo e Passo Hai Van (45 min–1h30): grotte buddiste panoramiche verso Da Nang e una delle strade costiere più belle del Vietnam.',
+          en: 'Marble Mountains & Hai Van Pass (45m–1h30): Buddhist cave shrines near Da Nang and Vietnam’s most scenic coastal mountain road.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Quasi tutti gli hotel e homestay offrono biciclette gratuite (o a 1 €/giorno): non serve alcun taxi tra centro, risaie e mare.',
+          en: 'Nearly every homestay offers free (or €1/day) bicycles—making rides between Old Town, paddies, and the beach virtually free.',
+        },
+        {
+          it: 'Soggiorna in un boutique homestay tra le risaie di Cam Chau o Cam Thanh: piscina, colazione inclusa e quiete a 18-30 €.',
+          en: 'Stay at a family homestay amid Cam Chau’s rice fields for pool access, breakfast, and serenity at €18–30/night.',
+        },
+        {
+          it: 'Condividi un transfer privato o usa Grab dall’aeroporto di Da Nang (45 min, ~12-15 € a vettura) invece di pacchetti turistici.',
+          en: 'Book a Grab or pre-arranged car from Da Nang Airport (45 min, ~€12–15 total) instead of marked-up hotel transfers.',
+        },
+      ],
+      idealPaceNote: {
+        it: 'Tre giorni sono l’equilibrio perfetto tra Città Antica, pedalate in spiaggia, laboratorio di cucina o lanterne e una gita a My Son.',
+        en: 'Three days balance lantern-lit evenings, rice-paddy cycling to An Bang Beach, workshops, and a half-day trip to My Son.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip — Hoi An',
+        url: 'https://www.budgetyourtrip.com/vietnam/hoi-an',
+        type: 'budget',
+        note: {
+          it: 'Media giornaliera $20 budget / $51 comfort / $136 lusso',
+          en: 'Daily travel averages: $20 budget / $51 mid-range / $136 luxury',
+        },
+      },
+      {
+        name: 'Numbeo — Da Nang / Hoi An',
+        url: 'https://www.numbeo.com/cost-of-living/in/Da-Nang',
+        type: 'cost-of-living',
+        note: {
+          it: 'Benchmark locali del Vietnam centrale per pasti e trasporti',
+          en: 'Central Vietnam local dining and transport cost benchmarks',
+        },
+      },
+      {
+        name: 'Vietnam Tourism — Hoi An',
+        url: 'https://vietnam.travel/places-to-go/central-vietnam/hoi-an',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale del Vietnam per Hoi An',
+          en: 'Official Vietnam Tourism guide to Hoi An',
+        },
+      },
+    ],
+  },
+  {
+    id: 'kuala-lumpur',
+    name: { it: 'Kuala Lumpur', en: 'Kuala Lumpur' },
+    country: { it: 'Malesia', en: 'Malaysia' },
+    countryIsoA3: 'MYS',
+    continent: 'asia',
+    zoneId: 'southeast-asia',
+    isCapital: true,
+    prominence: 'secondary',
+    coordinates: { lat: 3.1390, lng: 101.6869 },
+    idealDays: 3,
+    minDays: 2,
+    maxDays: 5,
+    bestMonths: [5, 6, 7, 8, 12, 1, 2],
+    bestSeasonNote: {
+      it: 'Visitabile tutto l’anno con clima equatoriale caldo; da maggio ad agosto e dicembre-febbraio i rovesci pomeridiani sono in genere più brevi.',
+      en: 'Warm tropical weather year-round; May–August and December–February tend to see slightly drier afternoons.',
+    },
+    vibes: ['architecture', 'food', 'culture', 'nightlife'],
+    tagline: {
+      it: 'Torri gemelle scintillanti, grotte sacre induiste e uno straordinario crocevia gastronomico asiatico.',
+      en: 'Gleaming twin skyscrapers, rainbow-stepped limestone caves, and one of Asia’s richest food crossroads.',
+    },
+    overview: {
+      it: 'Capitale cosmopolita e sorprendentemente accessibile, Kuala Lumpur accosta le iconiche Petronas Twin Towers e Merdeka 118 a quartieri coloniali, moschee contemporanee, templi cinesi e profumate vie di Little India. Offre hotel di altissimo livello a una frazione del prezzo di Singapore e una cucina multietnica strepitosa.',
+      en: 'Cosmopolitan yet remarkably affordable, Kuala Lumpur pairs gleaming icons like the Petronas Twin Towers and Merdeka 118 with heritage quarters, contemporary mosques, Taoist temples, and vibrant Little India. Enjoy five-star comfort at a fraction of Singapore’s rates alongside extraordinary Malay-Chinese-Indian cuisine.',
+    },
+    accentColor: '#0ea5e9',
+    dailyCostsEur: {
+      budget: {
+        accommodation: 10,
+        food: 8,
+        transport: 3,
+        activities: 5,
+        extras: 2,
+      },
+      comfort: {
+        accommodation: 36,
+        food: 18,
+        transport: 6,
+        activities: 11,
+        extras: 6,
+      },
+      luxury: {
+        accommodation: 132,
+        food: 50,
+        transport: 14,
+        activities: 24,
+        extras: 15,
+      },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Petronas Twin Towers e Parco KLCC', en: 'Petronas Twin Towers & KLCC Park' },
+        description: {
+          it: 'Le celebri torri gemelle alte 452 metri con lo Skybridge sospeso, circondate da un parco tropicale con fontane musicali serali.',
+          en: 'The iconic 452-meter twin towers and suspended Skybridge framed by tropical KLCC Park and evening fountain shows.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 20,
+        category: { it: 'Skyline & Architettura', en: 'Skyline & Architecture' },
+      },
+      {
+        name: { it: 'Batu Caves', en: 'Batu Caves' },
+        description: {
+          it: 'Imponenti grotte calcaree consacrate al dio Murugan, precedute da una statua dorata alta 43 metri e 272 gradini variopinti.',
+          en: 'Dramatic limestone cave shrines guarded by a 43-meter golden Murugan statue and 272 vibrant rainbow steps.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 0,
+        category: { it: 'Santuario & Natura', en: 'Shrine & Nature' },
+      },
+      {
+        name: { it: 'Chinatown (Petaling Street), Kwai Chai Hong e Central Market', en: 'Chinatown, Kwai Chai Hong & Central Market' },
+        description: {
+          it: 'Shophouse restaurate con murales, il tempio indù Sri Mahamariamman e l’edificio Art Déco del mercato artigianale.',
+          en: 'Restored heritage shophouses, vibrant Kwai Chai Hong murals, Sri Mahamariamman Temple, and Art Deco Central Market.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 0,
+        category: { it: 'Cultura & Quartieri', en: 'Culture & Heritage' },
+      },
+      {
+        name: { it: 'Museo d’Arte Islamica e Parco Perdana Botanical Gardens', en: 'Islamic Arts Museum & Perdana Botanical Gardens' },
+        description: {
+          it: 'Splendido museo luminoso dalle cupole decorate di piastrelle turchesi, adiacente alla Moschea Nazionale e ai giardini botanici.',
+          en: 'A serene architectural gem of turquoise domes and world-class Islamic artifacts beside the National Mosque and botanical gardens.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 4,
+        category: { it: 'Museo & Giardini', en: 'Museum & Gardens' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Nasi Lemak', en: 'Nasi Lemak' },
+        description: {
+          it: 'Il piatto nazionale malese: riso profumato al latte di cocco e pandan servito con salsa sambal piccante, acciughe croccanti, arachidi, uovo e pollo rendang.',
+          en: 'Malaysia’s beloved coconut-pandan rice plated with fiery sambal, crispy anchovies, peanuts, egg, and spiced chicken rendang.',
+        },
+        avgPriceEur: 3,
+        whereToTry: {
+          it: 'Village Park Restaurant o Nasi Lemak Wanjo a Kampung Baru',
+          en: 'Village Park Restaurant or Nasi Lemak Wanjo in Kampung Baru',
+        },
+      },
+      {
+        dish: { it: 'Roti Canai e Banana Leaf Rice', en: 'Roti Canai & Banana Leaf Rice' },
+        description: {
+          it: 'Sfoglia croccante tirata a mano servita con dhal e curry nei locali mamak, oppure ricco pasto indiano del Sud su foglia di banano.',
+          en: 'Flaky griddled flatbread dipped in lentil curry at 24-hour mamak stalls, or abundant South Indian feasts on banana leaves.',
+        },
+        avgPriceEur: 4,
+        whereToTry: {
+          it: 'Locali mamak a Brickfields (Little India) o Bangsar',
+          en: 'Mamak cafés in Brickfields (Little India) or Bangsar',
+        },
+      },
+      {
+        dish: { it: 'Char Kway Teow e Street Food di Jalan Alor', en: 'Char Kway Teow & Jalan Alor Skewers' },
+        description: {
+          it: 'Tagliolini di riso saltati a fuoco vivissimo nel wok con gamberi, erba cipollina e germogli, accanto a satay e frutta tropicale.',
+          en: 'Smoky wok-seared flat rice noodles with prawns and chives alongside charcoal satay and tropical fruit stalls.',
+        },
+        avgPriceEur: 5,
+        whereToTry: {
+          it: 'Jalan Alor di sera o Lot 10 Hutong Heritage Food Court',
+          en: 'Jalan Alor night street or Lot 10 Hutong Heritage Food Court',
+        },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Kuala Lumpur vive l’incontro quotidiano tra comunità malese, cinese e indiana: in un solo isolato si possono sentire il richiamo del muezzin, il profumo dell’incenso taoista e la musica di un tempio indù.',
+        en: 'Kuala Lumpur thrives on daily Malay, Chinese, and Indian coexistence—within a single block you may hear the call to prayer, smell Taoist incense, and pass a colorful Hindu temple.',
+      },
+      customs: [
+        {
+          it: 'Per entrare nelle moschee e alle Batu Caves copri spalle e ginocchia (le grandi moschee prestano tuniche gratuite ai visitatori).',
+          en: 'Cover shoulders and knees at mosques and Batu Caves—major mosques provide complimentary robes at the entrance.',
+        },
+        {
+          it: 'Togli sempre le scarpe prima di entrare in moschee, templi indù e case private; porgi denaro e cibo con la mano destra.',
+          en: 'Remove shoes before entering mosques, Hindu temples, and homes, and use your right hand when giving or receiving items.',
+        },
+        {
+          it: 'L’inglese è parlato correntemente quasi ovunque e la mancia non è attesa (molti ristoranti aggiungono già il 10% di servizio).',
+          en: 'English is widely spoken everywhere, and tipping is not expected as most sit-down restaurants include a 10% service charge.',
+        },
+      ],
+      phrase: {
+        local: 'Selamat pagi / Terima kasih',
+        pronunciation: 'Se-la-mat pa-ghi / Te-ri-ma ka-sih',
+        meaning: { it: 'Buongiorno / Grazie (in malese)', en: 'Good morning / Thank you (in Malay)' },
+      },
+      localCurrency: 'MYR (RM)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Kampung Baru: autentico villaggio malese di case tradizionali in legno e bancarelle serali letteralmente ai piedi delle Petronas Towers.',
+          en: 'Kampung Baru: a preserved wooden Malay village and night food enclave sitting dramatically beneath the Petronas Towers.',
+        },
+        {
+          it: 'Tempio Thean Hou: scenografico tempio cinese a sei livelli su una collina con centinaia di lanterne rosse e vista sulla città.',
+          en: 'Thean Hou Temple: a tiered hilltop Chinese temple draped in red lanterns with sweeping skyline vistas.',
+        },
+        {
+          it: 'REXKL: ex cinema storico nel cuore di Chinatown trasformato in libreria spettacolare (BookXcess), galleria e food hall indie.',
+          en: 'REXKL: a revived vintage cinema in Chinatown housing a labyrinthine BookXcess bookstore, arts spaces, and indie eats.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Melaka (2h di bus): antico porto coloniale Patrimonio UNESCO tra canali, case Peranakan, Jonker Street e musei storici.',
+          en: 'Melaka (2h by bus): UNESCO colonial port city of crimson squares, Peranakan heritage houses, and vibrant Jonker Street.',
+        },
+        {
+          it: 'Putrajaya (35 min di treno): la futuristica capitale amministrativa costruita intorno a un lago con la scenografica Moschea Rosa.',
+          en: 'Putrajaya (35 min by train): Malaysia’s lakeside planned administrative city famed for its rose-granite Putra Mosque.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Usa gli autobus gratuiti Go KL City Bus (linee colorate climatizzate) e la rete MRT/LRT (0,30-1 € a tratta) per muoverti in centro.',
+          en: 'Ride the modern MRT/LRT network (€0.30–1 per trip) and Grab rides for effortless, budget-friendly city transit.',
+        },
+        {
+          it: 'Raggiungi le Batu Caves con il treno KTM Komuter da KL Sentral per circa 0,60 € invece di prenotare tour guidati costosi.',
+          en: 'Take the KTM Komuter train from KL Sentral to Batu Caves for around €0.60 instead of paying for a guided tour.',
+        },
+        {
+          it: 'Goditi l’eccellente rapporto qualità-prezzo degli hotel: spesso trovi boutique hotel o suite con infinity pool panoramica a 55-80 €.',
+          en: 'Take advantage of Kuala Lumpur’s exceptional hotel value—rooftop infinity pools often cost just €55–80 per night.',
+        },
+      ],
+      idealPaceNote: {
+        it: 'Tre giorni coprono con calma KLCC, Batu Caves, i quartieri storici e i musei; un quarto giorno è ideale per Melaka.',
+        en: 'Three days smoothly cover KLCC, Batu Caves, heritage quarters, and museums; add a fourth day for historic Melaka.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip — Kuala Lumpur',
+        url: 'https://www.budgetyourtrip.com/malaysia/kuala-lumpur',
+        type: 'budget',
+        note: {
+          it: 'Media giornaliera $30 budget / $84 comfort / $256 lusso',
+          en: 'Daily travel averages: $30 budget / $84 mid-range / $256 luxury',
+        },
+      },
+      {
+        name: 'Numbeo — Kuala Lumpur',
+        url: 'https://www.numbeo.com/cost-of-living/in/Kuala-Lumpur',
+        type: 'cost-of-living',
+        note: {
+          it: 'Indici locali di ristorazione, trasporti pubblici e servizi',
+          en: 'Local dining, public transit, and living cost indices',
+        },
+      },
+      {
+        name: 'Tourism Malaysia',
+        url: 'https://www.malaysia.travel/',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale della Malesia',
+          en: 'Official Tourism Malaysia portal',
+        },
+      },
+    ],
+  },
+  {
+    id: 'luang-prabang',
+    name: { it: 'Luang Prabang', en: 'Luang Prabang' },
+    country: { it: 'Laos', en: 'Laos' },
+    countryIsoA3: 'LAO',
+    continent: 'asia',
+    zoneId: 'southeast-asia',
+    isCapital: false,
+    prominence: 'secondary',
+    coordinates: { lat: 19.8833, lng: 102.1347 },
+    idealDays: 3,
+    minDays: 2,
+    maxDays: 5,
+    bestMonths: [11, 12, 1, 2],
+    bestSeasonNote: {
+      it: 'Da novembre a febbraio le giornate sono secche, le mattine fresche lungo il Mekong e le cascate di Kuang Si splendono di un turchese intenso.',
+      en: 'November to February brings dry sunshine, crisp Mekong mornings, and glowing turquoise pools at Kuang Si Falls.',
+    },
+    vibes: ['culture', 'nature', 'history', 'food'],
+    tagline: {
+      it: 'Antica capitale reale sul Mekong tra monasteri dorati, cascate turchesi e quiete senza tempo.',
+      en: 'An ancient royal peninsula on the Mekong of gilded monasteries, turquoise falls, and timeless calm.',
+    },
+    overview: {
+      it: 'Adagiata su una penisola verdeggiante alla confluenza tra i fiumi Mekong e Nam Khan, l’intera città storica di Luang Prabang è Patrimonio UNESCO. Con oltre 30 monasteri dai tetti spioventi dorati, ville indocinesi immerse nei fiori di frangipani e un ritmo lento e gentile, è uno dei rifugi più poetici dell’Asia.',
+      en: 'Nestled on a leafy peninsula where the Mekong meets the Nam Khan River, Luang Prabang’s entire historic core is a UNESCO World Heritage gem. Filled with sweeping gilded temple roofs, frangipani-scented Indochinese villas, and serene monastic traditions, it is one of Asia’s most soulful escapes.',
+    },
+    accentColor: '#14b8a6',
+    dailyCostsEur: {
+      budget: {
+        accommodation: 5,
+        food: 4,
+        transport: 2,
+        activities: 2,
+        extras: 1,
+      },
+      comfort: {
+        accommodation: 14,
+        food: 8,
+        transport: 3,
+        activities: 5,
+        extras: 2,
+      },
+      luxury: {
+        accommodation: 48,
+        food: 20,
+        transport: 7,
+        activities: 10,
+        extras: 5,
+      },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Wat Xieng Thong', en: 'Wat Xieng Thong' },
+        description: {
+          it: 'Il capolavoro del XVI secolo dell’architettura laotiana, con tetti che scendono quasi fino a terra e il celebre mosaico dell’Albero della Vita.',
+          en: 'Luang Prabang’s 16th-century architectural jewel featuring sweeping tiered roofs and the glittering Tree of Life glass mosaic.',
+        },
+        durationHours: 1.5,
+        estimatedCostEur: 2,
+        category: { it: 'Monastero UNESCO', en: 'UNESCO Monastery' },
+      },
+      {
+        name: { it: 'Cascate di Kuang Si', en: 'Kuang Si Waterfalls' },
+        description: {
+          it: 'Spettacolari cascate a più livelli che formano piscine naturali turchesi balneabili nella giungla, accanto al centro di recupero per orsi della luna.',
+          en: 'Multi-tiered jungle cascades spilling into swimmable milky-turquoise travertine pools beside a moon-bear rescue sanctuary.',
+        },
+        durationHours: 4,
+        estimatedCostEur: 8,
+        category: { it: 'Natura & Cascate', en: 'Nature & Waterfalls' },
+      },
+      {
+        name: { it: 'Monte Phou Si e Museo del Palazzo Reale', en: 'Mount Phou Si & Royal Palace Museum' },
+        description: {
+          it: 'L’antica residenza reale sul fiume seguita dalla salita di 328 gradini verso lo stupa dorato per il tramonto sulla penisola.',
+          en: 'The former royal residence by the river paired with a 328-step climb to the hilltop golden stupa for Mekong sunsets.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 4,
+        category: { it: 'Storia & Panorama', en: 'History & Sunset' },
+      },
+      {
+        name: { it: 'Cerimonia dell’Alba (Tak Bat) e Mercato Notturno', en: 'Dawn Alms Giving (Tak Bat) & Night Market' },
+        description: {
+          it: 'La silenziosa processione mattutina dei monaci in tunica zafferano e, la sera, uno dei mercati tessili più curati e tranquilli del Sud-est asiatico.',
+          en: 'The silent dawn procession of saffron-robed monks and one of Southeast Asia’s most refined, serene evening textile markets.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 0,
+        category: { it: 'Tradizione & Artigianato', en: 'Tradition & Market' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Laap (Larb) e Riso Glutinoso', en: 'Lao Laap & Sticky Rice' },
+        description: {
+          it: 'Il piatto nazionale laotiano: insalata calda di pollo, pesce o anatra tritati con menta, lime, peperoncino e polvere di riso tostato.',
+          en: 'Laos’s national dish: fragrant minced meat or river-fish salad tossed with mint, lime, chili, and toasted rice powder.',
+        },
+        avgPriceEur: 4,
+        whereToTry: {
+          it: 'Tamarind, Khaiphaen o piccoli locali lungo il Nam Khan',
+          en: 'Tamarind, social-enterprise Khaiphaen, or Nam Khan eateries',
+        },
+      },
+      {
+        dish: { it: 'Or Lam e Khao Soi di Luang Prabang', en: 'Or Lam & Luang Prabang Khao Soi' },
+        description: {
+          it: 'Stufato aromatico tipico della città con verdure, funghi e legno speziato sakhan, oppure la locale zuppa di tagliolini al ragù di maiale e pomodoro.',
+          en: 'Luang Prabang’s comforting herbal stew scented with peppery sakhan wood, or the local tomato-pork noodle soup.',
+        },
+        avgPriceEur: 3,
+        whereToTry: {
+          it: 'Manda de Laos o banchetti mattutini vicino a Wat Sene',
+          en: 'Manda de Laos or morning noodle stalls near Wat Sene',
+        },
+      },
+      {
+        dish: { it: 'Khao Jee (Baguette laotiana) e Caffè dell’Altopiano di Bolaven', en: 'Lao Baguette & Bolaven Plateau Coffee' },
+        description: {
+          it: 'Pane croccante ereditato dall’epoca francese farcito al momento e accompagnato dall’eccellente caffè organico coltivato nel Laos meridionale.',
+          en: 'Crisp French-influenced baguettes paired with rich organic Arabica coffee grown on southern Laos’s volcanic Bolaven Plateau.',
+        },
+        avgPriceEur: 3,
+        whereToTry: {
+          it: 'Joma Bakery Café, Saffron Coffee o Saffron Espresso Bar sul Mekong',
+          en: 'Saffron Coffee on the Mekong or Joma Bakery Café',
+        },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Lo spirito del Laos si riassume nel sorriso pacato (“bo pen nyang”, non preoccuparti). A Luang Prabang la vita monastica è profondamente viva e richiede uno sguardo rispettoso, discreto e mai invadente.',
+        en: 'Lao warmth is captured in the gentle motto “bo pen nyang” (no worries). Monastic life remains active and sacred in Luang Prabang, rewarding calm, discreet, and respectful travelers.',
+      },
+      customs: [
+        {
+          it: 'Durante la cerimonia mattutina Tak Bat osserva in assoluto silenzio da distanza rispettosa, senza flash e senza intralciare il cammino dei monaci.',
+          en: 'Observe the dawn Tak Bat ceremony silently from across the street, without flash photography or blocking the monks’ path.',
+        },
+        {
+          it: 'Saluta con il nop (mani giunte al petto e lieve inchino) e copri spalle e ginocchia entrando nei templi e nelle vie sacre.',
+          en: 'Greet locals with a gentle nop (palms pressed together at chest height) and dress modestly in temples and historic streets.',
+        },
+        {
+          it: 'La città osserva un coprifuoco tranquillo intorno alle 23:30: Luang Prabang si vive soprattutto dall’alba al tramonto sul fiume.',
+          en: 'Town winds down quietly around 11:30 PM—Luang Prabang’s magic shines brightest from misty dawn through Mekong sunset.',
+        },
+      ],
+      phrase: {
+        local: 'ສະບາຍດີ / ຂອບໃຈ',
+        pronunciation: 'Sa-bai-dee / Khòp jai',
+        meaning: { it: 'Ciao (che tu stia bene) / Grazie', en: 'Hello (be well) / Thank you' },
+      },
+      localCurrency: 'LAK (₭)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Ock Pop Tok Living Crafts Centre: giardino sul Mekong dedicato alla tessitura tradizionale in seta naturale, con laboratori e tinture vegetali.',
+          en: 'Ock Pop Tok Living Crafts Centre: a riverside silk-weaving garden showcasing traditional Lao textiles and natural dyeing.',
+        },
+        {
+          it: 'Ponte di Bambù sul Nam Khan (stagione secca): passerella ricostruita a mano ogni anno che collega la penisola a tranquilli villaggi rurali.',
+          en: 'Nam Khan Bamboo Bridge (dry season): a hand-rebuilt seasonal footbridge leading to tranquil craft villages across the river.',
+        },
+        {
+          it: 'UXO Lao Visitor Centre: piccolo museo gratuito, toccante e fondamentale per comprendere la storia recente del Paese.',
+          en: 'UXO Lao Visitor Centre: a free, deeply moving museum essential for understanding Laos’s modern history and resilience.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Grotte di Pak Ou in barca lenta sul Mekong (mezza giornata): due caverne calcaree a picco sul fiume colme di migliaia di statue del Buddha.',
+          en: 'Pak Ou Caves by Mekong Longboat (half day): dramatic riverside limestone caverns sheltering thousands of Buddha figures.',
+        },
+        {
+          it: 'Nong Khiaw (3h di minivan): spettacolare villaggio incastonato tra picchi carsici verticali lungo il fiume Nam Ou.',
+          en: 'Nong Khiaw (3h by minivan): a breathtaking riverside village ringed by sheer limestone cliffs along the Nam Ou River.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Esplora tutta la penisola storica a piedi o con una bici noleggiata (~2 €/giorno): le distanze sono minime e pianeggianti.',
+          en: 'Explore the entire historic peninsula on foot or via a €2/day bicycle—everything sits within a flat, scenic loop.',
+        },
+        {
+          it: 'Condividi un minivan collettivo verso le cascate di Kuang Si (~5-6 € a/r) prenotandolo in centro invece di un tuk-tuk privato.',
+          en: 'Join a shared minivan to Kuang Si Falls (~€5–6 round trip) booked in town rather than chartering a private tuk-tuk.',
+        },
+        {
+          it: 'Approfitta dei vicoli di street food accanto al Mercato Notturno per ottime cene laotiane alla griglia e zuppe a 2-4 €.',
+          en: 'Head to the food alleys beside the Night Market for hearty grilled Lao skewers, noodles, and fruit shakes for €2–4.',
+        },
+      ],
+      idealPaceNote: {
+        it: 'Tre giorni si sposano al ritmo lento della città: penisola e templi il primo giorno, Kuang Si il secondo e Mekong o laboratori artigianali il terzo.',
+        en: 'Three days match Luang Prabang’s unhurried soul: peninsula temples on day one, Kuang Si Falls on day two, and the Mekong or craft workshops on day three.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip — Luang Prabang',
+        url: 'https://www.budgetyourtrip.com/laos/luang-prabang',
+        type: 'budget',
+        note: {
+          it: 'Base BYT $7 budget / $17 comfort / $42 lusso, adeguata per guesthouse turistiche ed escursioni',
+          en: 'BYT base $7 budget / $17 mid-range / $42 luxury, adjusted for tourist guesthouses & excursions',
+        },
+      },
+      {
+        name: 'Numbeo — Laos',
+        url: 'https://www.numbeo.com/cost-of-living/country_result.jsp?country=Laos',
+        type: 'cost-of-living',
+        note: {
+          it: 'Indici nazionali di ristorazione, mercati e trasporti',
+          en: 'National dining, market, and transport cost benchmarks',
+        },
+      },
+      {
+        name: 'Tourismlaos',
+        url: 'https://www.tourismlaos.org/',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale del Laos',
+          en: 'Official Laos Tourism Marketing Board portal',
         },
       },
     ],

@@ -23,6 +23,7 @@ interface GlobeControlsProps {
   tripCount: number;
   matchedCount: number;
   totalCount: number;
+  hiddenByZoomCount: number;
   pickCoordsMode: boolean;
   onToggleAutoRotate: () => void;
   onResetCamera: () => void;
@@ -45,6 +46,7 @@ export function GlobeControls({
   tripCount,
   matchedCount,
   totalCount,
+  hiddenByZoomCount,
   pickCoordsMode,
   onToggleAutoRotate,
   onResetCamera,
@@ -148,9 +150,23 @@ export function GlobeControls({
           </button>
         </div>
 
-        {/* Center Hint */}
-        <div className="hidden lg:block rounded-full bg-slate-950/55 px-3.5 py-1 text-[11px] text-slate-400 ring-1 ring-white/8 backdrop-blur-md">
-          {t.globeHintDesktop}
+        {/* Center Hint / Zoom Discovery Pill */}
+        <div className="hidden lg:flex items-center gap-2">
+          {hiddenByZoomCount > 0 ? (
+            <button
+              type="button"
+              onClick={onZoomIn}
+              data-testid="zoom-for-more-btn"
+              className="pointer-events-auto glass-pill inline-flex items-center gap-1.5 rounded-full border-cyan-400/35 px-3.5 py-1.5 text-[11px] font-semibold text-cyan-200 transition hover:border-cyan-300/60 hover:bg-cyan-400/15 cursor-pointer"
+            >
+              <Plus className="h-3 w-3 text-cyan-300" />
+              <span>{t.zoomForMore(hiddenByZoomCount)}</span>
+            </button>
+          ) : (
+            <div className="rounded-full bg-slate-950/55 px-3.5 py-1 text-[11px] text-slate-400 ring-1 ring-white/8 backdrop-blur-md">
+              {t.globeHintDesktop}
+            </div>
+          )}
         </div>
 
         {/* Camera Controls */}
@@ -198,6 +214,21 @@ export function GlobeControls({
           </button>
         </div>
       </div>
+
+      {/* Mobile Zoom-for-more floating pill */}
+      {hiddenByZoomCount > 0 && (
+        <div className="fixed left-1/2 z-25 -translate-x-1/2 md:hidden bottom-[calc(8.1rem+env(safe-area-inset-bottom))]">
+          <button
+            type="button"
+            onClick={onZoomIn}
+            data-testid="mobile-zoom-for-more-btn"
+            className="glass-pill inline-flex items-center gap-1.5 rounded-full border-cyan-400/35 px-3 py-1 text-[10px] font-semibold text-cyan-200 shadow-lg active:scale-95 cursor-pointer"
+          >
+            <Plus className="h-3 w-3 text-cyan-300" />
+            <span>{t.zoomForMore(hiddenByZoomCount)}</span>
+          </button>
+        </div>
+      )}
 
       {/* Mobile Bottom Ergonomic Dock (cleared above host badges & iOS home indicator) */}
       <div className="fixed right-3 left-3 z-30 md:hidden bottom-[calc(3.75rem+env(safe-area-inset-bottom))]">

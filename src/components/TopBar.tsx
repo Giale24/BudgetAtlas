@@ -41,7 +41,7 @@ interface TopBarProps {
   onSelectZone: (zone: ZoneMeta) => void;
   onOpenCompare: () => void;
   onOpenTrip: () => void;
-  onOpenAddCity: () => void;
+  onOpenAddCity?: () => void;
 }
 
 export function TopBar({
@@ -397,15 +397,17 @@ export function TopBar({
             )}
           </button>
 
-          <button
-            type="button"
-            onClick={onOpenAddCity}
-            data-testid="open-add-city-btn"
-            className="inline-flex items-center gap-1.5 rounded-2xl bg-gradient-to-r from-cyan-400 to-emerald-400 px-3 py-2 text-xs font-bold text-slate-950 shadow-[0_0_24px_rgba(52,211,153,0.35)] transition hover:brightness-110 active:scale-95 cursor-pointer"
-          >
-            <Plus className="h-3.5 w-3.5 stroke-[2.6]" />
-            <span className="hidden sm:inline">{t.addCity}</span>
-          </button>
+          {onOpenAddCity && (
+            <button
+              type="button"
+              onClick={onOpenAddCity}
+              data-testid="open-add-city-btn"
+              className="inline-flex items-center gap-1.5 rounded-2xl bg-gradient-to-r from-cyan-400 to-emerald-400 px-3 py-2 text-xs font-bold text-slate-950 shadow-[0_0_24px_rgba(52,211,153,0.35)] transition hover:brightness-110 active:scale-95 cursor-pointer"
+            >
+              <Plus className="h-3.5 w-3.5 stroke-[2.6]" />
+              <span className="hidden sm:inline">{t.addCity}</span>
+            </button>
+          )}
         </div>
       </div>
     </header>

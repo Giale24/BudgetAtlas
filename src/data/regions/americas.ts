@@ -9,6 +9,7 @@ export const AMERICAS_CITIES: City[] = [
     continent: 'americas',
     zoneId: 'north-america',
     isCapital: false,
+    prominence: 'major',
     coordinates: { lat: 40.7128, lng: -74.0060 },
     idealDays: 6,
     minDays: 4,
@@ -225,6 +226,7 @@ export const AMERICAS_CITIES: City[] = [
     continent: 'americas',
     zoneId: 'north-america',
     isCapital: false,
+    prominence: 'secondary',
     coordinates: { lat: 43.6532, lng: -79.3832 },
     idealDays: 4,
     minDays: 3,
@@ -441,6 +443,7 @@ export const AMERICAS_CITIES: City[] = [
     continent: 'americas',
     zoneId: 'north-america',
     isCapital: true,
+    prominence: 'major',
     coordinates: { lat: 19.4326, lng: -99.1332 },
     idealDays: 5,
     minDays: 3,
@@ -657,6 +660,7 @@ export const AMERICAS_CITIES: City[] = [
     continent: 'americas',
     zoneId: 'latin-america',
     isCapital: false,
+    prominence: 'major',
     coordinates: { lat: -22.9068, lng: -43.1729 },
     idealDays: 5,
     minDays: 4,
@@ -873,6 +877,7 @@ export const AMERICAS_CITIES: City[] = [
     continent: 'americas',
     zoneId: 'latin-america',
     isCapital: true,
+    prominence: 'major',
     coordinates: { lat: -34.6037, lng: -58.3816 },
     idealDays: 5,
     minDays: 3,
@@ -1089,6 +1094,7 @@ export const AMERICAS_CITIES: City[] = [
     continent: 'americas',
     zoneId: 'latin-america',
     isCapital: false,
+    prominence: 'major',
     coordinates: { lat: -13.5319, lng: -71.9675 },
     idealDays: 4,
     minDays: 3,
@@ -1305,6 +1311,7 @@ export const AMERICAS_CITIES: City[] = [
     continent: 'americas',
     zoneId: 'latin-america',
     isCapital: false,
+    prominence: 'secondary',
     coordinates: { lat: 10.3910, lng: -75.4794 },
     idealDays: 3,
     minDays: 2,
@@ -1510,6 +1517,1091 @@ export const AMERICAS_CITIES: City[] = [
       idealPaceNote: {
         it: 'Esplora vicoli e fortezze la mattina presto o dopo le 16:00 per evitare il caldo tropicale di mezzogiorno; 3 giorni coprono centro storico e una giornata alle isole.',
         en: 'Walk the old town early morning or after 4 PM to beat midday Caribbean heat; 3 days neatly pairs historic streets with an island day.',
+      },
+    },
+  },
+  {
+    id: 'san-francisco',
+    name: { it: 'San Francisco', en: 'San Francisco' },
+    country: { it: 'Stati Uniti', en: 'United States' },
+    countryIsoA3: 'USA',
+    continent: 'americas',
+    zoneId: 'north-america',
+    isCapital: false,
+    prominence: 'major',
+    coordinates: { lat: 37.7749, lng: -122.4194 },
+    idealDays: 4,
+    minDays: 3,
+    maxDays: 7,
+    bestMonths: [9, 10, 4, 5, 6],
+    bestSeasonNote: {
+      it: 'Settembre e ottobre regalano il miglior sole e la minor nebbia (Indian Summer); l’estate è spesso ventosa e fresca, quindi vestiti sempre a strati.',
+      en: 'September and October bring the clearest skies and warmest Indian Summer days; summer is notoriously foggy and breezy, so always pack layers.',
+    },
+    vibes: ['architecture', 'culture', 'food', 'nature'],
+    tagline: {
+      it: 'Colline vertiginose, tram storici, il Golden Gate avvolto dalla nebbia e una delle cucine più creative del Pacifico.',
+      en: 'Steep hillside avenues, ringing cable cars, the fog-kissed Golden Gate, and one of the Pacific’s most inventive food scenes.',
+    },
+    overview: {
+      it: 'Racchiusa su una penisola tra l’Oceano Pacifico e la sua baia leggendaria, San Francisco concentra in pochi chilometri le case vittoriane di Alamo Square, la storia di Chinatown e Mission, parchi costieri selvaggi e l’innovazione californiana.',
+      en: 'Set on a dramatic peninsula between the Pacific and San Francisco Bay, the city packs Painted Lady Victorians, historic Chinatown and Mission murals, wild coastal headlands, and Californian culinary craft into one walkable grid.',
+    },
+    accentColor: '#e11d48',
+    dailyCostsEur: {
+      budget: { accommodation: 45, food: 24, transport: 8, activities: 10, extras: 5 },
+      comfort: { accommodation: 132, food: 52, transport: 14, activities: 20, extras: 12 },
+      luxury: { accommodation: 365, food: 122, transport: 30, activities: 40, extras: 22 },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip — San Francisco',
+        url: 'https://www.budgetyourtrip.com/united-states-of-america/san-francisco',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere reali di viaggio: $100 budget / $251 comfort / $631 lusso.',
+          en: 'Real daily traveler averages: $100 budget / $251 mid-range / $631 luxury.',
+        },
+      },
+      {
+        name: 'Numbeo — San Francisco',
+        url: 'https://www.numbeo.com/cost-of-living/in/San-Francisco',
+        type: 'cost-of-living',
+        note: {
+          it: 'Riferimento prezzi locali per pasti, trasporti Muni/BART e servizi in USD.',
+          en: 'Local cost reference for dining, Muni/BART fares, and daily services in USD.',
+        },
+      },
+      {
+        name: 'San Francisco Travel',
+        url: 'https://www.sftravel.com/',
+        type: 'official',
+        note: {
+          it: 'Ente turistico ufficiale di San Francisco per quartieri, musei ed eventi.',
+          en: 'Official San Francisco tourism association for neighborhoods, museums, and events.',
+        },
+      },
+    ],
+    mustVisit: [
+      {
+        name: { it: 'Golden Gate Bridge, Crissy Field & Presidio', en: 'Golden Gate Bridge, Crissy Field & Presidio' },
+        description: {
+          it: 'Attraversamento a piedi o in bici del celebre ponte arancione-vermiglio partendo dalla passeggiata sulla baia fino a Sausalito.',
+          en: 'Walk or cycle across the iconic International Orange suspension span from breezy Crissy Field toward Sausalito.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 0,
+        category: { it: 'Icona & Panorama', en: 'Landmark & Views' },
+      },
+      {
+        name: { it: 'Isola di Alcatraz', en: 'Alcatraz Island' },
+        description: {
+          it: 'Traversata in traghetto verso l’ex penitenziario di massima sicurezza con un’audioguida premiata narrata da ex guardie e detenuti.',
+          en: 'Bay ferry to the legendary former maximum-security prison, brought vividly to life by an acclaimed audio tour.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 42,
+        category: { it: 'Storia & Cultura', en: 'History & Culture' },
+      },
+      {
+        name: { it: 'Chinatown, North Beach & Cable Cars', en: 'Chinatown, North Beach & Historic Cable Cars' },
+        description: {
+          it: 'La Chinatown più antica del Nord America affiancata allo storico quartiere italiano dei poeti Beat e ai celebri tram a cavo.',
+          en: 'North America’s oldest Chinatown bordering Little Italy’s Beat Generation bookshops and clanging hillside cable cars.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 8,
+        category: { it: 'Quartieri & Storia', en: 'Neighborhoods & History' },
+      },
+      {
+        name: { it: 'Mission District, Dolores Park & Painted Ladies', en: 'Mission District, Dolores Park & Painted Ladies' },
+        description: {
+          it: 'Vicoli ricoperti di murales politici (Clarion e Balmy Alley), sole sul prato di Dolores Park e le celebri case vittoriane di Alamo Square.',
+          en: 'Vibrant political murals along Clarion and Balmy alleys, sunny hilltop picnics at Dolores Park, and Alamo Square’s Victorians.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 0,
+        category: { it: 'Arte & Architettura', en: 'Art & Architecture' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Mission-Style Burrito', en: 'Mission-Style Burrito' },
+        description: {
+          it: 'Grande tortilla di farina cotta al vapore e farcita al momento con carne asada o carnitas, riso, fagioli, guacamole e salsa piccante.',
+          en: 'Oversized steamed flour tortilla tightly wrapped around grilled carne asada or carnitas, rice, beans, guacamole, and salsa.',
+        },
+        avgPriceEur: 12,
+        whereToTry: {
+          it: 'La Taquería o El Farolito su Mission Street nel cuore del Mission District.',
+          en: 'La Taquería or El Farolito along Mission Street in the heart of the Mission District.',
+        },
+      },
+      {
+        dish: { it: 'Clam Chowder in Sourdough Bread Bowl & Dungeness Crab', en: 'Sourdough Clam Chowder & Dungeness Crab' },
+        description: {
+          it: 'Zuppa cremosa di vongole servita nel tipico pane a lievitazione naturale di San Francisco, accanto al granchio locale di stagione.',
+          en: 'Velvety clam chowder ladled into tangy San Francisco sourdough bread, alongside sweet Pacific Dungeness crab.',
+        },
+        avgPriceEur: 16,
+        whereToTry: {
+          it: 'Ferry Building Marketplace (Hog Island Oyster Co.) o Boudin Bakery lungo l’Embarcadero.',
+          en: 'Ferry Building Marketplace (Hog Island Oyster Co.) or Boudin Bakery along the waterfront.',
+        },
+      },
+      {
+        dish: { it: 'Dim Sum & Cioppino Italo-Californiano', en: 'Chinatown Dim Sum & San Francisco Cioppino' },
+        description: {
+          it: 'Ravioli al vapore e bao sfornati ogni minuto a Chinatown, oppure la storica zuppa di pesce nata dai pescatori liguri di North Beach.',
+          en: 'Steaming dumplings and buns pulled fresh in Chinatown, or hearty tomato seafood cioppino born among North Beach fishermen.',
+        },
+        avgPriceEur: 18,
+        whereToTry: {
+          it: 'Good Mong Kok Bakery per dim sum d’asporto o Sotto Mare a North Beach per il cioppino.',
+          en: 'Good Mong Kok Bakery for takeaway dim sum or Sotto Mare in North Beach for cioppino.',
+        },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Città progressista, anticonformista e fieramente legata alla natura e alla gastronomia locale: dai pionieri della Beat Generation e della controcultura anni ’60 fino alla rivoluzione digitale.',
+        en: 'Progressive, fiercely independent, and deeply rooted in local produce and counterculture—bridging Beat poetry, 1960s activism, and modern tech.',
+      },
+      customs: [
+        {
+          it: 'I microclimi cambiano da un isolato all’altro: al Mission può esserci sole caldo mentre al Golden Gate tira aria gelida — porta sempre una felpa o giacca antivento.',
+          en: 'Microclimates shift block by block—sunny in the Mission can mean chilly fog by the Golden Gate, so always carry a windbreaker.',
+        },
+        {
+          it: 'La mancia al ristorante è del 18–20% e molti locali applicano una piccola voce “SF Mandate” (circa 4–6%) per l’assistenza sanitaria dei lavoratori.',
+          en: 'Restaurant tipping is 18–20%, and many checks include a small “SF Mandate” surcharge supporting employee healthcare.',
+        },
+        {
+          it: 'Se noleggi un’auto non lasciare mai borse o oggetti visibili all’interno: usa piuttosto Muni, BART e passeggiate nei quartieri.',
+          en: 'Never leave bags or valuables visible inside a parked rental car; San Francisco is far easier explored by Muni, BART, and foot.',
+        },
+      ],
+      phrase: {
+        local: 'Karl the Fog',
+        pronunciation: 'karl dhe fog',
+        meaning: {
+          it: 'Il soprannome affettuoso con cui i residenti chiamano la celebre nebbia estiva che avvolge la baia e il Golden Gate.',
+          en: 'The affectionate local nickname for the iconic marine fog bank rolling over the Golden Gate.',
+        },
+      },
+      localCurrency: 'USD ($)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Lands End Trail & Sutro Baths: sentiero costiero gratuito tra cipressi nodosi, rovine di bagni ottocenteschi e viste drammatiche sul Golden Gate.',
+          en: 'Lands End Trail & Sutro Baths: dramatic free coastal hike weaving through twisted cypresses past 19th-century bathhouse ruins.',
+        },
+        {
+          it: '16th Avenue Tiled Steps & Grandview Park: scalinata a mosaico spettacolare nel quartiere Sunset che conduce a un panorama a 360°.',
+          en: '16th Avenue Tiled Steps & Grandview Park: dazzling mosaic stairway in the Sunset climbing to a sweeping 360-degree hilltop view.',
+        },
+        {
+          it: 'Musée Mécanique al Pier 45: collezione gratuita di oltre 300 antichi giochi meccanici a gettoni funzionanti dall’inizio del ’900.',
+          en: 'Musée Mécanique at Pier 45: free interactive hall of 300+ antique penny arcades and mechanical marvels.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Muir Woods & Sausalito (45 min oltre il Golden Gate): sequoie costiere giganti e pranzo sul porticciolo con rientro in traghetto verso il Ferry Building.',
+          en: 'Muir Woods & Sausalito (45 min across the bridge): ancient coastal redwoods paired with waterfront lunch and a bay ferry return.',
+        },
+        {
+          it: 'Napa Valley o Sonoma (1h15 a nord): colline di vigneti californiani, degustazioni in cantina e cucina farm-to-table.',
+          en: 'Napa Valley or Sonoma (1 hr 15 min north): rolling California wine country with boutique tastings and farm-to-table dining.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Prenota i biglietti di Alcatraz esclusivamente tramite Alcatraz City Cruises con 4–6 settimane di anticipo per pagare il prezzo ufficiale.',
+          en: 'Book Alcatraz tickets exclusively through Alcatraz City Cruises 4–6 weeks ahead to pay official rates without tour markups.',
+        },
+        {
+          it: 'Usa il Muni Visitor Passport giornaliero (tram storici F-Market, bus e metro) e aggiungi la carta Clipper direttamente su Apple/Google Wallet.',
+          en: 'Load a Clipper Card onto your phone wallet or grab a Muni Day Pass for affordable rides across buses, streetcars, and metro.',
+        },
+        {
+          it: 'Sfrutta il Golden Gate Park (Giardino del Tè Giapponese gratuito in fasce mattutine selezionate) e i numerosi panorami gratuiti come Twin Peaks e Coit Tower.',
+          en: 'Enjoy free views from Twin Peaks and Battery Spencer, plus free early-morning slots at the Japanese Tea Garden.',
+        },
+      ],
+      idealPaceNote: {
+        it: 'Quattro giorni permettono di alternare iconici quartieri collinari, Alcatraz, Golden Gate Park e una gita oltre il ponte verso Sausalito o Muir Woods.',
+        en: 'Four days smoothly pairs hillside neighborhoods, Alcatraz, Golden Gate Park, and a Marin Headlands or Sausalito escape.',
+      },
+    },
+  },
+  {
+    id: 'montreal',
+    name: { it: 'Montréal', en: 'Montreal' },
+    country: { it: 'Canada', en: 'Canada' },
+    countryIsoA3: 'CAN',
+    continent: 'americas',
+    zoneId: 'north-america',
+    isCapital: false,
+    prominence: 'secondary',
+    coordinates: { lat: 45.5017, lng: -73.5673 },
+    idealDays: 4,
+    minDays: 3,
+    maxDays: 6,
+    bestMonths: [5, 6, 7, 8, 9, 10],
+    bestSeasonNote: {
+      it: 'Da maggio a settembre la città esplode di festival (Jazz, Mural, Just for Laughs) e terrazze all’aperto; ottobre incanta col foliage del Mont-Royal.',
+      en: 'May–September buzzes with open-air patios and iconic festivals (Jazz, Mural); October paints Mont-Royal in fiery autumn foliage.',
+    },
+    vibes: ['culture', 'food', 'architecture', 'nightlife'],
+    tagline: {
+      it: 'Anima francofona e creatività nordamericana: vicoli acciottolati, bagel cotti a legna, mercati vivaci e festival tutto l’anno.',
+      en: 'Francophone joie de vivre meets North American edge—cobblestone lanes, wood-fired bagels, bustling markets, and non-stop festivals.',
+    },
+    overview: {
+      it: 'Sorta su un’isola nel fiume San Lorenzo attorno alla collina verde del Mont-Royal, Montréal fonde il fascino europeo della Vieux-Montréal con l’energia bohémien del Plateau, le scale esterne in ferro battuto di Mile End e una scena gastronomica tra le migliori del continente.',
+      en: 'Built on an island in the St. Lawrence River around leafy Mount Royal, Montreal blends Old Montreal’s European stone charm with the Plateau’s spiral staircases, Mile End’s artisan bakeries, and one of North America’s finest food scenes.',
+    },
+    accentColor: '#3b82f6',
+    dailyCostsEur: {
+      budget: { accommodation: 40, food: 22, transport: 7, activities: 9, extras: 5 },
+      comfort: { accommodation: 120, food: 48, transport: 11, activities: 18, extras: 11 },
+      luxury: { accommodation: 340, food: 112, transport: 26, activities: 34, extras: 20 },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip — Montreal',
+        url: 'https://www.budgetyourtrip.com/canada/montreal',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere reali di viaggio: $90 budget / $227 comfort / $580 lusso.',
+          en: 'Real daily traveler averages: $90 budget / $227 mid-range / $580 luxury.',
+        },
+      },
+      {
+        name: 'Numbeo — Montreal',
+        url: 'https://www.numbeo.com/cost-of-living/in/Montreal',
+        type: 'cost-of-living',
+        note: {
+          it: 'Riferimento prezzi locali per ristoranti, caffè e trasporti STM in CAD.',
+          en: 'Local price benchmark for dining, cafés, and STM transit in CAD.',
+        },
+      },
+      {
+        name: 'Tourisme Montréal',
+        url: 'https://www.mtl.org/en',
+        type: 'official',
+        note: {
+          it: 'Ente turistico ufficiale di Montréal per festival, quartieri e gastronomia.',
+          en: 'Official Montreal tourism board for festivals, neighborhoods, and dining.',
+        },
+      },
+    ],
+    mustVisit: [
+      {
+        name: { it: 'Vieux-Montréal & Basilica di Notre-Dame', en: 'Old Montreal & Notre-Dame Basilica' },
+        description: {
+          it: 'Strade acciottolate del XVII secolo affacciate sul Vecchio Porto e la straordinaria navata blu-oro della basilica neogotica.',
+          en: '17th-century cobblestone streets along the Old Port anchored by the luminous cobalt-and-gold interior of Notre-Dame Basilica.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 11,
+        category: { it: 'Storia & Architettura', en: 'History & Architecture' },
+      },
+      {
+        name: { it: 'Parco del Mont-Royal & Belvedere Kondiaronk', en: 'Mount Royal Park & Kondiaronk Belvedere' },
+        description: {
+          it: 'Il grande parco progettato da Frederick Law Olmsted con sentieri boscosi che portano al miglior panorama sullo skyline e sul fiume.',
+          en: 'Frederick Law Olmsted’s forested hilltop park culminating at the grand chalet terrace overlooking downtown and the St. Lawrence.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 0,
+        category: { it: 'Natura & Panorama', en: 'Nature & Views' },
+      },
+      {
+        name: { it: 'Plateau-Mont-Royal & Mile End', en: 'Plateau-Mont-Royal & Mile End' },
+        description: {
+          it: 'Case colorate con tipiche scale esterne a chiocciola, murales lungo Boulevard Saint-Laurent, librerie, torrefazioni e forni di bagel.',
+          en: 'Tree-lined streets of wrought-iron spiral staircases, Saint-Laurent street art, indie roasters, and 24-hour wood-fired bagel shops.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 0,
+        category: { it: 'Quartieri & Design', en: 'Neighborhoods & Design' },
+      },
+      {
+        name: { it: 'Mercato Jean-Talon & Little Italy', en: 'Jean-Talon Market & Little Italy' },
+        description: {
+          it: 'Uno dei più grandi mercati all’aperto del Nord America, tripudio di formaggi del Québec, sciroppo d’acero, frutti di bosco e caffetterie.',
+          en: 'One of North America’s largest open-air produce markets, bursting with Quebec cheeses, maple treats, berries, and espresso bars.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 0,
+        category: { it: 'Food & Mercati', en: 'Food & Markets' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Smoked Meat Sandwich & Poutine del Québec', en: 'Montreal Smoked Meat & Authentic Poutine' },
+        description: {
+          it: 'Punta di petto speziata e affumicata tagliata a mano su pane di segale con senape, oppure patatine dorate con cagliata fresca e gravy.',
+          en: 'Peppery, hand-sliced brisket stacked on rye with yellow mustard, or crisp fries buried in squeaky curds and hot gravy.',
+        },
+        avgPriceEur: 12,
+        whereToTry: {
+          it: 'Schwartz’s Deli su Saint-Laurent per lo smoked meat e La Banquise o Ma Poule Mouillée per la poutine.',
+          en: 'Schwartz’s Deli on Saint-Laurent for smoked meat and La Banquise or Ma Poule Mouillée for poutine.',
+        },
+      },
+      {
+        dish: { it: 'Bagel di Montréal Cotti a Legna', en: 'Wood-Fired Montreal Bagels' },
+        description: {
+          it: 'Più sottili, croccanti e leggermente dolci dei bagel newyorkesi, bolliti in acqua al miele e cotti al forno a legna con semi di sesamo.',
+          en: 'Thinner, chewier, and subtly sweet—boiled in honeyed water and baked in wood-fired ovens coated with sesame or poppy seeds.',
+        },
+        avgPriceEur: 3,
+        whereToTry: {
+          it: 'St-Viateur Bagel o Fairmount Bagel nel quartiere Mile End (sfornati caldi a tutte le ore).',
+          en: 'St-Viateur Bagel or Fairmount Bagel in Mile End (pulled piping hot straight from the oven).',
+        },
+      },
+      {
+        dish: { it: 'Bistrot Québécois “Apportez Votre Vin”', en: 'Quebec Bistro & “Bring Your Own Wine” Dining' },
+        description: {
+          it: 'Cucina stagionale creativa con prodotti locali (anatra, formaggi artigianali, frutti di mare del San Lorenzo) in locali informali e curati.',
+          en: 'Inventive seasonal Quebecois cooking featuring duck, local cheeses, and St. Lawrence seafood in lively neighborhood bistros.',
+        },
+        avgPriceEur: 24,
+        whereToTry: {
+          it: 'I bistrot di Rue Duluth e Rue Prince-Arthur o L’Express su Rue Saint-Denis.',
+          en: 'BYOW bistros along Rue Duluth and Rue Prince-Arthur, or classic French brasserie L’Express on Saint-Denis.',
+        },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Città bilingue e profondamente conviviale dove il francese quebecchese convive con una scena artistica, musicale e culinaria cosmopolita e rilassata.',
+        en: 'Bilingual and warmly convivial—Quebecois French meets a laid-back, deeply creative music, design, and culinary community.',
+      },
+      customs: [
+        {
+          it: 'Inizia sempre con un cordiale “Bonjour!” entrando nei negozi o nei caffè: la maggior parte dei locali passa poi subito all’inglese se serve.',
+          en: 'Always open with a friendly “Bonjour!” in shops and cafés—locals happily switch to English if needed, and appreciate the courtesy.',
+        },
+        {
+          it: 'Le tasse in Québec (TPS + TVQ, circa 14,975%) si aggiungono al prezzo esposto; al ristorante si lascia il 15–18% di mancia sul totale pre-tasse.',
+          en: 'Quebec sales taxes (~14.975%) are added at checkout; tip 15–18% on the pre-tax subtotal at sit-down restaurants.',
+        },
+        {
+          it: 'D’estate molte strade principali (Mont-Royal, Wellington, Saint-Denis) diventano isole pedonali piene di installazioni e tavolini all’aperto.',
+          en: 'In summer, major arteries like Avenue du Mont-Royal and Rue Wellington become car-free pedestrian plazas lined with patios.',
+        },
+      ],
+      phrase: {
+        local: 'Bonjour-Hi! / Bienvenue',
+        pronunciation: 'bon-zhur hai / byen-ve-nu',
+        meaning: {
+          it: 'Il saluto bilingue tipico di Montréal e “Prego / Benvenuto” (usato in Québec come risposta a “Merci”).',
+          en: 'Montreal’s signature bilingual greeting and “You’re welcome” (Quebec French response to “Merci”).',
+        },
+      },
+      localCurrency: 'CAD ($)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Tam-Tams del Mont-Royal (domenica pomeriggio d’estate): raduno gratuito di percussionisti, ballerini e picnic ai piedi della statua di Sir George-Étienne Cartier.',
+          en: 'Sunday Tam-Tams on Mount Royal (summer): joyful, free open-air drum circle, picnics, and dancing beneath the trees.',
+        },
+        {
+          it: 'Habitat 67 & Canal de Lachine: celebre complesso architettonico modulare affacciato sul fiume e pista ciclabile fino al Mercato Atwater.',
+          en: 'Habitat 67 & Lachine Canal: iconic Brutalist stacked-cube housing paired with a breezy bike path to Atwater Market.',
+        },
+        {
+          it: 'Bota Bota Spa-sur-l’Eau: circuito termale nordico ricavato in un ex traghetto ancorato nel Vecchio Porto con vista sullo skyline.',
+          en: 'Bota Bota Spa-sur-l’Eau: Nordic thermal spa aboard a moored ferry in the Old Port overlooking the skyline.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Città di Québec (3h di treno VIA Rail o auto): l’unica città fortificata a nord del Messico, con il maestoso Château Frontenac.',
+          en: 'Québec City (3 hrs by VIA Rail or car): North America’s only walled city north of Mexico, crowned by Château Frontenac.',
+        },
+        {
+          it: 'Mont-Tremblant & Monti Laurenziani (1h45 a nord): laghi cristallini, sentieri nei boschi d’aceri e villaggio alpino.',
+          en: 'Mont-Tremblant & Laurentian Mountains (1 hr 45 min north): pristine lakes, maple-forest trails, and an alpine village.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Usa il bus 747 dall’aeroporto Trudeau (circa 8 €, valido 24 ore su tutta la metro e bus STM) invece dei taxi a tariffa fissa da 35+ €.',
+          en: 'Ride the 747 Express bus from Trudeau Airport (~€8, including a full 24-hour STM metro/bus pass) instead of pricey flat-rate taxis.',
+        },
+        {
+          it: 'Cena nei ristoranti “Apportez Votre Vin” portando una bottiglia presa alla SAQ per risparmiare notevolmente sul conto della serata.',
+          en: 'Dine at “Apportez Votre Vin” (BYOW) bistros with a bottle from the SAQ liquor store to cut dinner costs substantially.',
+        },
+        {
+          it: 'Noleggia una bicicletta BIXI per collegare Vecchio Porto, Canal de Lachine, Plateau e Parco Jean-Drapeau spendendo pochissimo.',
+          en: 'Use BIXI city bikes to glide along Montreal’s world-class separated bike lanes between Old Port, Plateau, and Lachine Canal.',
+        },
+      ],
+      idealPaceNote: {
+        it: 'Quattro giorni danno il ritmo perfetto per vivere Vieux-Montréal, Plateau, Mile End, il Mont-Royal e una giornata di mercati e bici lungo il canale.',
+        en: 'Four days hits the sweet spot for Old Montreal, Plateau, Mile End, Mount Royal, and leisurely canal cycling and market tastings.',
+      },
+    },
+  },
+  {
+    id: 'oaxaca',
+    name: { it: 'Oaxaca', en: 'Oaxaca' },
+    country: { it: 'Messico', en: 'Mexico' },
+    countryIsoA3: 'MEX',
+    continent: 'americas',
+    zoneId: 'north-america',
+    isCapital: false,
+    prominence: 'secondary',
+    coordinates: { lat: 17.0732, lng: -96.7266 },
+    idealDays: 4,
+    minDays: 3,
+    maxDays: 7,
+    bestMonths: [10, 11, 2, 3, 4, 7],
+    bestSeasonNote: {
+      it: 'Ottobre-novembre regala il Día de los Muertos più autentico del Messico e clima asciutto; febbraio-aprile è luminoso e luglio ospita la Guelaguetza.',
+      en: 'October–November hosts Mexico’s most soulful Día de los Muertos under dry skies; Feb–Apr is crisp and July shines with Guelaguetza.',
+    },
+    vibes: ['food', 'culture', 'history', 'nature'],
+    tagline: {
+      it: 'Capitale gastronomica e artigianale del Messico: i sette mole, mezcal affumicato, rovine zapoteche e cortili in pietra verde.',
+      en: 'Mexico’s culinary and artisan soul—seven complex moles, smoky mezcal, Zapotec hilltop ruins, and carved green-stone courtyards.',
+    },
+    overview: {
+      it: 'Incastonata in una valle montana a 1.550 metri, Oaxaca de Juárez incanta con facciate color terracotta e indaco, mercati profumati di cacao e peperoncini, tessitori zapotechi e la culla mondiale del mezcal artigianale.',
+      en: 'Cradled in a highland valley at 1,550 meters, Oaxaca de Juárez enchants with terracotta and indigo facades, cacao-scented markets, Zapotec weaving villages, and the global homeland of artisanal mezcal.',
+    },
+    accentColor: '#d97706',
+    dailyCostsEur: {
+      budget: { accommodation: 7, food: 6, transport: 2, activities: 2, extras: 1 },
+      comfort: { accommodation: 22, food: 13, transport: 4, activities: 5, extras: 3 },
+      luxury: { accommodation: 64, food: 28, transport: 8, activities: 12, extras: 6 },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip — Oaxaca',
+        url: 'https://www.budgetyourtrip.com/mexico/oaxaca',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere reali di viaggio: $20 budget / $51 comfort / $129 lusso.',
+          en: 'Real daily traveler averages: $20 budget / $51 mid-range / $129 luxury.',
+        },
+      },
+      {
+        name: 'Numbeo — Oaxaca',
+        url: 'https://www.numbeo.com/cost-of-living/in/Oaxaca',
+        type: 'cost-of-living',
+        note: {
+          it: 'Riferimento prezzi locali per mercati, pasti e trasporti in MXN.',
+          en: 'Local price reference for markets, dining, and transit in MXN.',
+        },
+      },
+      {
+        name: 'Visit México — Oaxaca',
+        url: 'https://www.visitmexico.com/en/oaxaca',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale del Messico dedicato allo stato e alla città di Oaxaca.',
+          en: 'Official Mexico tourism portal for Oaxaca city and state.',
+        },
+      },
+    ],
+    mustVisit: [
+      {
+        name: { it: 'Templo de Santo Domingo & Giardino Etnobotanico', en: 'Templo de Santo Domingo & Ethnobotanical Garden' },
+        description: {
+          it: 'Capolavoro barocco rivestito d’oro affiancato da un magnifico giardino di cactus monumentali e piante sacre di Oaxaca.',
+          en: 'Gilded Baroque church masterpiece paired with a stunning living garden of towering cacti and native Oaxacan flora.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 8,
+        category: { it: 'Architettura & Natura', en: 'Architecture & Nature' },
+      },
+      {
+        name: { it: 'Sito Archeologico di Monte Albán', en: 'Monte Albán Archaeological Site' },
+        description: {
+          it: 'Antica capitale zapoteca spianata sulla cima di una montagna oltre 2.500 anni fa, con piazze monumentali e vista a 360° sulla valle.',
+          en: 'Ancient Zapotec hilltop capital leveled over 2,500 years ago, boasting grand pyramids and sweeping 360-degree valley views.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 5,
+        category: { it: 'Storia & Archeologia', en: 'History & Archaeology' },
+      },
+      {
+        name: { it: 'Mercati Benito Juárez & 20 de Noviembre', en: 'Benito Juárez & 20 de Noviembre Markets' },
+        description: {
+          it: 'Cuore gastronomico della città tra bancarelle di mole, formaggio quesillo, cioccolato macinato a pietra e il fumante Pasillo de Humo.',
+          en: 'Oaxaca’s culinary pulse—mounds of mole pastes, braided quesillo cheese, stone-ground cacao, and the smoky grilled-meat corridor.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 0,
+        category: { it: 'Food & Mercati', en: 'Food & Markets' },
+      },
+      {
+        name: { it: 'Quartieri di Jalatlaco & Xochimilco', en: 'Jalatlaco & Xochimilco Neighborhoods' },
+        description: {
+          it: 'Vicoli acciottolati fuori dal traffico con bandierine papel picado, murales, botteghe di tessitura e caffè artigianali.',
+          en: 'Peaceful cobblestone barrios draped in papel picado banners, street murals, weaving ateliers, and leafy coffee patios.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 0,
+        category: { it: 'Quartieri & Arte', en: 'Neighborhoods & Art' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Mole Negro & Mole Coloradito', en: 'Mole Negro & Mole Coloradito' },
+        description: {
+          it: 'Salse complesse e vellutate preparate con oltre 25 ingredienti tra peperoncini affumicati, cacao, spezie e semi tostati.',
+          en: 'Velvety heirloom sauces uniting 25+ ingredients—charred chilies, Oaxacan chocolate, spices, and toasted seeds—over tender poultry.',
+        },
+        avgPriceEur: 9,
+        whereToTry: {
+          it: 'Casa Oaxaca, Las Quince Letras o i banchi storici del Mercado 20 de Noviembre.',
+          en: 'Casa Oaxaca, Las Quince Letras, or beloved kitchen stalls inside Mercado 20 de Noviembre.',
+        },
+      },
+      {
+        dish: { it: 'Tlayudas & Memelas alla Brace', en: 'Chargrilled Tlayudas & Memelas' },
+        description: {
+          it: 'Grande tortilla croccante di mais cotta su carbone con crema di fagioli neri, quesillo filante, cavolo, avocado e carne tasajo.',
+          en: 'Giant crisp toasted corn tortilla layered with black bean paste, stringy quesillo cheese, cabbage, avocado, and smoky tasajo.',
+        },
+        avgPriceEur: 4,
+        whereToTry: {
+          it: 'Tlayudas El Negro, Libres o Memelas Doña Vale nel Mercado Central de Abastos.',
+          en: 'Tlayudas El Negro, Tlayudas Libres, or Doña Vale’s legendary memela stand.',
+        },
+      },
+      {
+        dish: { it: 'Cioccolato Caldo di Oaxaca, Tejate & Mezcal Artigianale', en: 'Oaxacan Hot Chocolate, Tejate & Artisanal Mezcal' },
+        description: {
+          it: 'Cioccolato speziato alla cannella montato con molinillo, antica bevanda fredda di mais e cacao (tejate) e mezcal distillato in piccoli lotti.',
+          en: 'Cinnamon-scented whisked hot chocolate, pre-Hispanic icy cacao-maize tejate, and small-batch wild-agave mezcal.',
+        },
+        avgPriceEur: 5,
+        whereToTry: {
+          it: 'Mayordomo o Chocolate Soledad per il cacao e In Situ Mezcalería per una degustazione guidata.',
+          en: 'Chocolate Soledad for cacao, market stalls for tejate, and In Situ Mezcalería for guided agave flights.',
+        },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Uno degli stati con la più ricca eredità indigena del Messico (zapotechi, mixtechi e altre 14 comunità): l’arte popolare, la musica di banda e le feste patronali animano le strade ogni settimana.',
+        en: 'Home to Mexico’s richest living indigenous heritage (Zapotec, Mixtec, and 14 other groups), where brass bands, craft guilds, and fiestas fill the streets.',
+      },
+      customs: [
+        {
+          it: 'Il mezcal si sorseggia lentamente (“a besitos”, a piccoli baci), mai tutto d’un fiato, accompagnato da fette d’arancia e sale di gusano.',
+          en: 'Sip artisanal mezcal slowly (“a besitos”—little kisses), never as a shot, alongside orange slices and chili-salt.',
+        },
+        {
+          it: 'Acquista tappeti, alebrijes e ceramica nera direttamente nei laboratori dei villaggi artigiani pagando prezzi equi al valore del lavoro manuale.',
+          en: 'Buy rugs, carved alebrijes, and black pottery directly from village workshops and respect the fair value of handcraftsmanship.',
+        },
+        {
+          it: 'Porta sempre contanti in pesos (MXN): mercati, colectivos, palenques di mezcal e botteghe familiari accettano quasi solo contanti.',
+          en: 'Carry Mexican pesos in cash: markets, colectivos, rural mezcal palenques, and artisan studios rarely take cards.',
+        },
+      ],
+      phrase: {
+        local: 'Para todo mal, mezcal; y para todo bien, también',
+        pronunciation: 'pa-ra to-do mal mez-kal, i pa-ra to-do byen tam-byen',
+        meaning: {
+          it: 'Proverbio oaxaqueño celebre: “Per ogni male, mezcal; e per ogni bene, anche”.',
+          en: 'Beloved Oaxacan saying: “For everything bad, mezcal; and for everything good, too.”',
+        },
+      },
+      localCurrency: 'MXN ($)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Talleres de Grabado (stamperie d’incisione): decine di collettivi grafici indipendenti sparsi nel centro con xilografie e poster straordinari.',
+          en: 'Independent Printmaking Studios: dozens of artist collectives crafting bold woodcuts and political posters across downtown.',
+        },
+        {
+          it: 'Museo Textil de Oaxaca: elegante spazio gratuito in una casa coloniale dedicato alle tecniche di tessitura indigene del Messico.',
+          en: 'Oaxaca Textile Museum: serene, free museum celebrating traditional Mexican weaving and natural botanical dyes.',
+        },
+        {
+          it: 'Mercato Domenicale di Tlacolula: uno dei mercati settimanali più antichi della Mesoamerica, dove convergono i villaggi della valle.',
+          en: 'Tlacolula Sunday Market: one of Mesoamerica’s oldest living markets, drawing Zapotec villagers from across the valley.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Hierve el Agua, Mitla & Santiago Matatlán (intera giornata): cascate pietrificate panoramiche, mosaici geometrici zapotechi e palenques di mezcal.',
+          en: 'Hierve el Agua, Mitla & Mezcal Palenques (full day): cliffside petrified waterfalls, geometric Zapotec stonework, and agave distilleries.',
+        },
+        {
+          it: 'Teotitlán del Valle & San Bartolo Coyotepec (mezza giornata): villaggi celebri per i tappeti tinti con cocciniglia e la ceramica barro negro.',
+          en: 'Teotitlán del Valle & San Bartolo Coyotepec (half day): ancestral cochineal-dyed wool weavers and burnished black-clay potters.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Raggiungi Monte Albán con le navette condivise da Calle Mina (pochi euro A/R) e i villaggi della valle con i taxi colectivos bianchi e rossi.',
+          en: 'Take shared vans from Calle Mina to Monte Albán for a couple of euros and ride red-and-white colectivos to valley craft villages.',
+        },
+        {
+          it: 'Mangia nei mercati cittadini (20 de Noviembre, Sánchez Pascuas, La Merced): colazioni e pranzi oaxaqueñi indimenticabili a 3–5 €.',
+          en: 'Eat at city markets like 20 de Noviembre and La Merced for unforgettable Oaxacan breakfasts and lunches at €3–5.',
+        },
+        {
+          it: 'Partecipa a un tour gratuito a piedi nel centro e visita i musei statali gratuiti la domenica (per residenti) o i tanti spazi culturali sempre a ingresso libero.',
+          en: 'Explore Oaxaca’s rich roster of always-free cultural centers, galleries, and textile museums right in the walkable historic core.',
+        },
+      ],
+      idealPaceNote: {
+        it: 'Dedica 2 giorni ai mercati, musei e quartieri di Oaxaca città e 2 giorni tra Monte Albán, Hierve el Agua e i villaggi artigiani della valle.',
+        en: 'Split 4 days evenly between downtown markets, galleries, and neighborhoods, plus two valley outings to Monte Albán and craft villages.',
+      },
+    },
+  },
+  {
+    id: 'medellin',
+    name: { it: 'Medellín', en: 'Medellin' },
+    country: { it: 'Colombia', en: 'Colombia' },
+    countryIsoA3: 'COL',
+    continent: 'americas',
+    zoneId: 'latin-america',
+    isCapital: false,
+    prominence: 'secondary',
+    coordinates: { lat: 6.2442, lng: -75.5812 },
+    idealDays: 4,
+    minDays: 3,
+    maxDays: 7,
+    bestMonths: [12, 1, 2, 3, 7, 8],
+    bestSeasonNote: {
+      it: 'Nota come la “Città dell’Eterna Primavera” (22–26 °C tutto l’anno); dicembre-marzo e luglio-agosto sono più secchi e agosto ospita la Feria de las Flores.',
+      en: 'Known as the City of Eternal Spring (22–26 °C year-round); Dec–Mar and Jul–Aug are driest, with August’s famed Flower Festival.',
+    },
+    vibes: ['culture', 'nature', 'nightlife', 'food'],
+    tagline: {
+      it: 'La Città dell’Eterna Primavera nelle Ande colombiane: funivie panoramiche, street art, caffè d’altura e innovazione urbana.',
+      en: 'The City of Eternal Spring in an emerald Andean valley—hillside cable cars, bold murals, specialty coffee, and urban renewal.',
+    },
+    overview: {
+      it: 'Adagiata nella verde Valle de Aburrá a 1.500 metri di quota, Medellín ha compiuto una delle trasformazioni urbane più straordinarie al mondo, unendo l’ospitalità calorosa dei paisas a quartieri rigogliosi come Laureles ed El Poblado.',
+      en: 'Cradled in the lush Aburrá Valley at 1,500 meters, Medellin showcases one of the world’s boldest urban transformations, pairing famously warm paisa hospitality with leafy barrios like Laureles and El Poblado.',
+    },
+    accentColor: '#22c55e',
+    dailyCostsEur: {
+      budget: { accommodation: 8, food: 6, transport: 2, activities: 3, extras: 2 },
+      comfort: { accommodation: 28, food: 16, transport: 5, activities: 7, extras: 4 },
+      luxury: { accommodation: 110, food: 42, transport: 11, activities: 16, extras: 9 },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip — Medellin',
+        url: 'https://www.budgetyourtrip.com/colombia/medellin',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere reali di viaggio: $23 budget / $65 comfort / $205 lusso.',
+          en: 'Real daily traveler averages: $23 budget / $65 mid-range / $205 luxury.',
+        },
+      },
+      {
+        name: 'Numbeo — Medellin',
+        url: 'https://www.numbeo.com/cost-of-living/in/Medellin',
+        type: 'cost-of-living',
+        note: {
+          it: 'Riferimento prezzi locali per pasti, metro e servizi in COP.',
+          en: 'Local cost benchmark for meals, Metro transit, and services in COP.',
+        },
+      },
+      {
+        name: 'Visit Medellín',
+        url: 'https://medellin.travel/en/',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale di Medellín per attrazioni, quartieri ed eventi.',
+          en: 'Official Medellin tourism bureau portal for attractions, barrios, and events.',
+        },
+      },
+    ],
+    mustVisit: [
+      {
+        name: { it: 'Comuna 13 & Scale Mobili Urbane', en: 'Comuna 13 & Outdoor Escalators' },
+        description: {
+          it: 'Simbolo mondiale di rinascita sociale: un quartiere collinare vibrante di murales, hip-hop, gallerie d’arte e viste spettacolari.',
+          en: 'Global icon of social renewal—a hillside neighborhood alive with colorful murals, street dancers, indie galleries, and valley views.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 12,
+        category: { it: 'Cultura & Street Art', en: 'Culture & Street Art' },
+      },
+      {
+        name: { it: 'Metrocable verso Parque Arví', en: 'Metrocable Ride to Parque Arví' },
+        description: {
+          it: 'Volo silenzioso in cabinovia sopra i tetti in mattoni rossi fino alla foresta nebulosa protetta dell’altopiano di Santa Elena.',
+          en: 'Soar silently by urban cable car over terracotta rooftops straight into the cool cloud-forest trails of Parque Arví.',
+        },
+        durationHours: 4,
+        estimatedCostEur: 6,
+        category: { it: 'Natura & Panorama', en: 'Nature & Views' },
+      },
+      {
+        name: { it: 'Plaza Botero & Museo de Antioquia', en: 'Plaza Botero & Museum of Antioquia' },
+        description: {
+          it: 'Ventitré monumentali sculture in bronzo donate da Fernando Botero nel cuore storico, accanto al principale museo d’arte cittadino.',
+          en: 'Twenty-three plump bronze sculptures gifted by native son Fernando Botero framing the city’s premier art museum.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 6,
+        category: { it: 'Arte & Storia', en: 'Art & History' },
+      },
+      {
+        name: { it: 'Jardín Botánico, El Poblado & Laureles', en: 'Botanical Garden, El Poblado & Laureles' },
+        description: {
+          it: 'Oasi gratuita di orchidee e iguane libere affiancata dai viali alberati di Laureles e dalle torrefazioni di caffè di Manila ed El Poblado.',
+          en: 'Free oasis of native orchids and roaming iguanas paired with Laureles’ circular tree-lined parks and Manila’s specialty cafés.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 0,
+        category: { it: 'Natura & Quartieri', en: 'Nature & Neighborhoods' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Bandeja Paisa', en: 'Traditional Bandeja Paisa' },
+        description: {
+          it: 'Piatto simbolo di Antioquia: fagioli rossi stufati, riso, chicharrón croccante, chorizo, platano dolce, avocado, uovo e arepa.',
+          en: 'Antioquia’s legendary hearty platter combining red beans, rice, crispy pork chicharrón, chorizo, sweet plantain, avocado, and arepa.',
+        },
+        avgPriceEur: 9,
+        whereToTry: {
+          it: 'Mondongo’s o Hacienda Junín per una versione classica e generosa.',
+          en: 'Mondongo’s or classic Hacienda for a generous, authentic rendition.',
+        },
+      },
+      {
+        dish: { it: 'Buñuelos, Pandebono & Arepa de Choclo', en: 'Warm Buñuelos, Pandebono & Sweet Corn Arepa' },
+        description: {
+          it: 'Palline dorate al formaggio fritte al momento, pani soffici alla manioca e arepas di mais dolce con formaggio fresco fuso.',
+          en: 'Warm fried cheese fritters, chewy yuca-cheese rolls, and griddled sweet-corn arepas layered with melting campesino cheese.',
+        },
+        avgPriceEur: 2,
+        whereToTry: {
+          it: 'Panetterie di quartiere a Laureles ed Envigado o il mercato Plaza Minorista.',
+          en: 'Neighborhood bakeries in Laureles and Envigado or stalls inside Plaza Minorista.',
+        },
+      },
+      {
+        dish: { it: 'Caffè Specialty Colombiano & Cucina Creativa Paisa', en: 'Colombian Specialty Coffee & Modern Paisa Dining' },
+        description: {
+          it: 'Monorigini d’altura di Antioquia preparati in pour-over accanto a una scena gastronomica moderna tra le più brillanti del Sud America.',
+          en: 'High-elevation Antioquia single-origin pour-overs alongside one of South America’s most inventive contemporary dining scenes.',
+        },
+        avgPriceEur: 14,
+        whereToTry: {
+          it: 'Pergamino Café o Rituales Café per il caffè; Carmen o Alambique per una cena creativa.',
+          en: 'Pergamino or Rituales Café for coffee; atmospheric Alambique or Carmen for modern Colombian cuisine.',
+        },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'La cultura paisa è celebre in tutta la Colombia per cortesia, orgoglio civico (“Cultura Metro”), spirito imprenditoriale e una passione travolgente per la musica salsa e i fiori.',
+        en: 'Paisa culture is renowned across Colombia for warm manners, fierce civic pride (“Cultura Metro”), entrepreneurship, and vibrant salsa nights.',
+      },
+      customs: [
+        {
+          it: 'I residenti sono molto fieri della pulizia impeccabile della Metropolitana: non si mangia né si beve a bordo e si cede sempre il posto.',
+          en: 'Locals cherish their spotless Metro system (“Cultura Metro”)—eating or drinking onboard is strictly frowned upon.',
+        },
+        {
+          it: 'Evita di esibire smartphone o oggetti costosi distrattamente in strada (“no dar papaya”) e usa Uber o taxi prenotati via app di sera.',
+          en: 'Follow the local motto “no dar papaya” (keep phones discreet on busy streets) and use ride-hailing apps after dark.',
+        },
+        {
+          it: 'Per visitare Comuna 13 scegli una guida residente del quartiere: sostieni l’economia locale e comprendi davvero la storia dietro i murales.',
+          en: 'Explore Comuna 13 with a local neighborhood guide to understand the true stories behind the art and directly support residents.',
+        },
+      ],
+      phrase: {
+        local: '¡Qué más, pues!',
+        pronunciation: 'ke mas pwes',
+        meaning: {
+          it: 'Saluto tipicamente paisa (“Ciao, che si dice di bello?”), caloroso e informale.',
+          en: 'Classic Medellin paisa greeting meaning “Hey, what’s new?”',
+        },
+      },
+      localCurrency: 'COP ($)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Museo Casa de la Memoria: spazio commovente, gratuito e curatissimo per comprendere la storia recente e la resilienza della Colombia.',
+          en: 'House of Memory Museum: deeply moving, free museum honoring Colombia’s recent history and community resilience.',
+        },
+        {
+          it: 'Envigado & Sabaneta: quartieri-comuni a sud di Medellín con piazze alberate tradizionali, tinto (caffè nero) a 0,50 € e atmosfera locale.',
+          en: 'Envigado & Sabaneta: traditional southern plazas where locals linger over €0.50 tinto coffee and unhurried village charm.',
+        },
+        {
+          it: 'Pueblito Paisa sul Cerro Nutibara: collina verde al centro della valle con vista completa su Medellín al tramonto.',
+          en: 'Cerro Nutibara & Pueblito Paisa: central forested hilltop offering sweeping sunset panoramas across the entire valley.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Guatapé & Piedra del Peñol (2h in bus dal Terminal Norte): 740 gradini sul monolite granitico affacciato sui laghi e case decorate con zócalos colorati.',
+          en: 'Guatapé & El Peñol Rock (2 hrs by bus): climb 740 stairs up a towering granite monolith overlooking emerald lakes and painted zócalo lanes.',
+        },
+        {
+          it: 'Santa Fe de Antioquia o Jardín (1h30–3h): borghi coloniali imbiancati a calce tra piantagioni di caffè e ponti sospesi storici.',
+          en: 'Santa Fe de Antioquia or Jardín (1.5–3 hrs): whitewashed colonial heritage towns tucked among Andean coffee slopes.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Prendi la carta ricaricabile Cívica per viaggiare su Metro, tram e Metrocable urbani a meno di 0,80 € a corsa.',
+          en: 'Get a rechargeable Cívica card to ride the Metro, tram, and urban Metrocable lines for under €0.80 per trip.',
+        },
+        {
+          it: 'Per Guatapé usa i comodi bus pubblici dal Terminal del Norte (circa 5 € a tratta) invece di pagare tour giornalieri a prezzi tripli.',
+          en: 'Take direct public buses from Terminal del Norte to Guatapé (~€5 each way) instead of paying triple for packaged tours.',
+        },
+        {
+          it: 'Soggiorna a Laureles o Manila: atmosfera verde e autentica, locali eccellenti e tariffe più equilibrate rispetto al cuore festaiolo di Provenza.',
+          en: 'Base yourself in leafy Laureles or Manila for great cafés, walkability, and friendlier rates than tourist-heavy Provenza.',
+        },
+      ],
+      idealPaceNote: {
+        it: 'Dedica 3 giorni ai quartieri, Comuna 13, Metrocable e piantagioni di caffè vicine, più 1 giornata intera per Guatapé e la Piedra del Peñol.',
+        en: 'Give 3 days to barrios, Comuna 13, Metrocable, and a nearby coffee finca, plus 1 full day for Guatapé and El Peñol.',
+      },
+    },
+  },
+  {
+    id: 'santiago',
+    name: { it: 'Santiago del Cile', en: 'Santiago' },
+    country: { it: 'Cile', en: 'Chile' },
+    countryIsoA3: 'CHL',
+    continent: 'americas',
+    zoneId: 'latin-america',
+    isCapital: true,
+    prominence: 'secondary',
+    coordinates: { lat: -33.4489, lng: -70.6693 },
+    idealDays: 4,
+    minDays: 3,
+    maxDays: 6,
+    bestMonths: [10, 11, 12, 3, 4],
+    bestSeasonNote: {
+      it: 'Primavera australe (ottobre-dicembre) e autunno (marzo-aprile, stagione di vendemmia) offrono giornate luminose e cieli tersi sulle Ande innevate.',
+      en: 'Austral spring (Oct–Dec) and autumn harvest (Mar–Apr) bring crisp sunshine and razor-sharp views of the snow-dusted Andes.',
+    },
+    vibes: ['culture', 'food', 'nature', 'architecture'],
+    tagline: {
+      it: 'Metropoli andina incorniciata da vette di 5.000 metri: quartieri bohémien, musei memorabili e valli vinicole a mezz’ora dal centro.',
+      en: 'Andean capital framed by 5,000-meter peaks—bohemian barrios, compelling museums, and world-class wine valleys 30 minutes away.',
+    },
+    overview: {
+      it: 'Poche capitali al mondo vantano una cornice naturale potente come Santiago: dalle terrazze del Cerro San Cristóbal ai vicoli culturali di Lastarria e Bellavista, fino ai vigneti di Maipo e alla costa colorata di Valparaíso.',
+      en: 'Few capitals boast a backdrop as commanding as Santiago’s Andean wall—spanning Cerro San Cristóbal viewpoints, artsy Lastarria and Bellavista lanes, Maipo Valley vineyards, and coastal Valparaíso nearby.',
+    },
+    accentColor: '#ef4444',
+    dailyCostsEur: {
+      budget: { accommodation: 20, food: 13, transport: 4, activities: 7, extras: 3 },
+      comfort: { accommodation: 68, food: 30, transport: 8, activities: 14, extras: 8 },
+      luxury: { accommodation: 235, food: 78, transport: 20, activities: 29, extras: 16 },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip — Santiago',
+        url: 'https://www.budgetyourtrip.com/chile/santiago',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere reali di viaggio: $51 budget / $139 comfort / $412 lusso.',
+          en: 'Real daily traveler averages: $51 budget / $139 mid-range / $412 luxury.',
+        },
+      },
+      {
+        name: 'Numbeo — Santiago',
+        url: 'https://www.numbeo.com/cost-of-living/in/Santiago',
+        type: 'cost-of-living',
+        note: {
+          it: 'Riferimento prezzi locali per pasti, metro Bip! e servizi in CLP.',
+          en: 'Local price reference for dining, Bip! metro fares, and services in CLP.',
+        },
+      },
+      {
+        name: 'Chile Travel',
+        url: 'https://www.chile.travel/en/',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale del Cile (Sernatur).',
+          en: 'Official tourism portal of Chile (Sernatur).',
+        },
+      },
+    ],
+    mustVisit: [
+      {
+        name: { it: 'Cerro San Cristóbal & Funicolare del Parque Metropolitano', en: 'Cerro San Cristóbal & Parque Metropolitano' },
+        description: {
+          it: 'Salita panoramica in funicolare storica o teleferica sopra il grande parco urbano per ammirare lo skyline contro la Cordigliera delle Ande.',
+          en: 'Ride the vintage funicular or gondola across Santiago’s vast hillside park for breathtaking skyline and Andes panoramas.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 6,
+        category: { it: 'Natura & Panorama', en: 'Nature & Views' },
+      },
+      {
+        name: { it: 'Centro Histórico, Palacio de La Moneda & Cerro Santa Lucía', en: 'Historic Center, La Moneda Palace & Cerro Santa Lucía' },
+        description: {
+          it: 'Dalla Plaza de Armas al palazzo presidenziale e ai giardini terrazzati neoclassici sulla collina dove fu fondata Santiago nel 1541.',
+          en: 'From Plaza de Armas and La Moneda Palace to the ornate hilltop gardens where Santiago was founded in 1541.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 0,
+        category: { it: 'Storia & Architettura', en: 'History & Architecture' },
+      },
+      {
+        name: { it: 'Barrio Lastarria, Bellavista & La Chascona', en: 'Barrio Lastarria, Bellavista & La Chascona' },
+        description: {
+          it: 'Quartieri creativi di librerie, cinema d’essai, murales e l’eccentrica casa-museo costruita dal premio Nobel Pablo Neruda.',
+          en: 'Leafy creative barrios packed with indie bookshops, street murals, wine bars, and Nobel poet Pablo Neruda’s eccentric home.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 11,
+        category: { it: 'Cultura & Letteratura', en: 'Culture & Literature' },
+      },
+      {
+        name: { it: 'Museo de la Memoria y los Derechos Humanos & Museo Precolombino', en: 'Museum of Memory & Pre-Columbian Art Museum' },
+        description: {
+          it: 'Due tra i migliori musei del Sud America: la storia contemporanea cilena e capolavori tessili e ceramici delle civiltà andine.',
+          en: 'Two of South America’s finest museums: Chile’s poignant modern history paired with ancient Andean textile and gold artistry.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 12,
+        category: { it: 'Musei & Storia', en: 'Museums & History' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Empanada de Pino & Pastel de Choclo', en: 'Empanada de Pino & Pastel de Choclo' },
+        description: {
+          it: 'Empanada al forno ripiena di manzo speziato, cipolla, uovo e oliva, o sformato estivo di crema di mais dolce con ripieno saporito.',
+          en: 'Baked savory pastry filled with cumin beef, onion, olive, and egg, or golden sweet-corn casserole baked in clay dishes.',
+        },
+        avgPriceEur: 6,
+        whereToTry: {
+          it: 'Emporio Zunino vicino al Mercado Central o Galindo nel quartiere Bellavista.',
+          en: 'Emporio Zunino near Mercado Central or classic Galindo in Bellavista.',
+        },
+      },
+      {
+        dish: { it: 'Frutti di Mare del Pacifico & Paila Marina', en: 'Pacific Seafood & Paila Marina' },
+        description: {
+          it: 'Zuppa fumante di molluschi, gamberi e pesce del freddo Oceano Pacifico, affiancata da ceviche cileno e ricci di mare.',
+          en: 'Steaming clay-pot broth of cold-water Pacific shellfish and fish, alongside bright Chilean ceviche and sea urchin.',
+        },
+        avgPriceEur: 15,
+        whereToTry: {
+          it: 'La Calma a Vitacura o i banchi meno turistici del Mercado Tirso de Molina e La Vega.',
+          en: 'La Calma in Vitacura or lively local stalls at Mercado Tirso de Molina and La Vega.',
+        },
+      },
+      {
+        dish: { it: 'Completo Italiano, Mote con Huesillo & Vini Carmenère', en: 'Completo Italiano, Mote con Huesillo & Carmenère Wine' },
+        description: {
+          it: 'Street food nazionale con abbondante avocado cremoso (palta), bevanda dolce di pesche secche e grano, e grandi rossi della Valle del Maipo.',
+          en: 'Chile’s beloved avocado-loaded hot dog, chilled peach-and-wheat mote con huesillo, and velvety Maipo Valley Carmenère.',
+        },
+        avgPriceEur: 7,
+        whereToTry: {
+          it: 'Fuente Alemana o Dominó per i panini, e Bocanáriz a Lastarria per una degustazione di vini cileni.',
+          en: 'Fuente Alemana for classic sandwiches and Bocanáriz wine bar in Lastarria for curated Chilean flights.',
+        },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Città ordinata, letteraria e orgogliosa del proprio paesaggio estremo tra Ande e Pacifico: i santiaguini amano il rito pomeridiano della “once” (merenda-cena con tè, pane e avocado).',
+        en: 'Orderly, literary, and deeply shaped by the Andes and Pacific—locals cherish “la once,” an unhurried late-afternoon tea with warm bread and avocado.',
+      },
+      customs: [
+        {
+          it: 'Nei ristoranti viene aggiunta in automatico una mancia suggerita del 10% (“propina sugerida”) che puoi confermare al pagamento.',
+          en: 'Sit-down restaurants typically add a suggested 10% tip (“propina sugerida”) to the check, which is customary to accept.',
+        },
+        {
+          it: 'Lo spagnolo cileno è veloce e ricco di espressioni uniche (“po” a fine frase, “cachai” per “capisci?”): chiedere di parlare con calma è accolto con simpatia.',
+          en: 'Chilean Spanish is rapid and full of playful slang (“po,” “cachai”); locals happily slow down when asked.',
+        },
+        {
+          it: 'Usa sempre la carta ricaricabile Bip! per metro e bus urbani: i bus non accettano contanti a bordo.',
+          en: 'Always carry a loaded Bip! card for Santiago’s spotless Metro and Red buses, as city buses do not accept cash.',
+        },
+      ],
+      phrase: {
+        local: '¡Bacán, po!',
+        pronunciation: 'ba-kan po',
+        meaning: {
+          it: 'Espressione cilena quotidianissima che significa “Fantastico / Grandioso!”.',
+          en: 'Quintessential Chilean slang meaning “Awesome / Cool!”',
+        },
+      },
+      localCurrency: 'CLP ($)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Barrio Italia: isolati di antiche botteghe restaurate oggi piene di atelier di design, antiquariato, gallerie e cortili gastronomici.',
+          en: 'Barrio Italia: restored heritage blocks brimming with independent Chilean designers, antique dealers, and hidden courtyard cafés.',
+        },
+        {
+          it: 'La Vega Central: immenso mercato ortofrutticolo popolare a nord del fiume Mapocho, autentico e traboccante di frutta cilena e cucine locali.',
+          en: 'La Vega Central: sprawling, deeply authentic produce market north of the Mapocho River packed with local lunch counters.',
+        },
+        {
+          it: 'Templo Bahá’í de Sudamérica: straordinario tempio traslucido a forma di fiore di loto ai piedi delle Ande, spettacolare al tramonto.',
+          en: 'Bahá’í Temple of South America: luminous lotus-shaped marble and glass temple in the Andean foothills, magical at sunset.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Valparaíso & Viña del Mar (1h45 in bus): città portuale Patrimonio UNESCO di funicolari ottocentesche, colline variopinte e street art sul Pacifico.',
+          en: 'Valparaíso & Viña del Mar (1 hr 45 min by bus): UNESCO hillside port city of vintage funiculars, vibrant murals, and Pacific air.',
+        },
+        {
+          it: 'Valle del Maipo o Cajón del Maipo (45 min–1h30): storiche cantine di Cabernet e Carmenère (raggiungibili anche in metro+bus) o laghi glaciali andini.',
+          en: 'Maipo Valley Wineries or Cajón del Maipo (45–90 min): historic Cabernet estates reachable via metro or dramatic Andean canyon hikes.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Usa il bus Centropuerto o Turbus dall’aeroporto fino alla metro Los Héroes/Pajaritos (circa 2 €) invece di transfer privati da 30+ €.',
+          en: 'Take the Centropuerto or Turbus airport express to the Metro (~€2) instead of paying €30+ for private airport transfers.',
+        },
+        {
+          it: 'Il Museo de la Memoria, il Museo Nacional de Bellas Artes e il Cerro Santa Lucía sono completamente gratuiti tutto l’anno.',
+          en: 'Top highlights including the Museum of Memory, National Fine Arts Museum, and Cerro Santa Lucía offer free admission year-round.',
+        },
+        {
+          it: 'Visita le storiche cantine della Valle del Maipo (come Concha y Toro o Cousiño Macul) in autonomia con la Metro Linea 4 risparmiando sui tour organizzati.',
+          en: 'Reach historic Maipo Valley wineries like Concha y Toro or Cousiño Macul directly by Metro Line 4 instead of booking costly group tours.',
+        },
+      ],
+      idealPaceNote: {
+        it: 'Dedica 2 giorni a Santiago (centro, Lastarria, Cerro San Cristóbal, Barrio Italia), 1 giorno a Valparaíso e 1 giorno alle valli vinicole o al Cajón del Maipo.',
+        en: 'Give 2 days to Santiago’s neighborhoods and museums, 1 day to coastal Valparaíso, and 1 day to Maipo wineries or the Andes.',
       },
     },
   },

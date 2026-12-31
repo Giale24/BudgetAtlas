@@ -9,6 +9,7 @@ export const AFRICA_MIDDLE_EAST_CITIES: City[] = [
     continent: 'africa-middle-east',
     zoneId: 'middle-east-africa',
     isCapital: false,
+    prominence: 'major',
     coordinates: { lat: 31.6295, lng: -7.9811 },
     idealDays: 4,
     minDays: 3,
@@ -225,6 +226,7 @@ export const AFRICA_MIDDLE_EAST_CITIES: City[] = [
     continent: 'africa-middle-east',
     zoneId: 'middle-east-africa',
     isCapital: true,
+    prominence: 'major',
     coordinates: { lat: 30.0444, lng: 31.2357 },
     idealDays: 4,
     minDays: 3,
@@ -441,6 +443,7 @@ export const AFRICA_MIDDLE_EAST_CITIES: City[] = [
     continent: 'africa-middle-east',
     zoneId: 'middle-east-africa',
     isCapital: true,
+    prominence: 'major',
     coordinates: { lat: -33.9249, lng: 18.4241 },
     idealDays: 5,
     minDays: 4,
@@ -657,6 +660,7 @@ export const AFRICA_MIDDLE_EAST_CITIES: City[] = [
     continent: 'africa-middle-east',
     zoneId: 'middle-east-africa',
     isCapital: true,
+    prominence: 'secondary',
     coordinates: { lat: 31.9454, lng: 35.9284 },
     idealDays: 4,
     minDays: 3,
@@ -873,6 +877,7 @@ export const AFRICA_MIDDLE_EAST_CITIES: City[] = [
     continent: 'africa-middle-east',
     zoneId: 'middle-east-africa',
     isCapital: false,
+    prominence: 'major',
     coordinates: { lat: 25.2048, lng: 55.2708 },
     idealDays: 4,
     minDays: 3,
@@ -1089,6 +1094,7 @@ export const AFRICA_MIDDLE_EAST_CITIES: City[] = [
     continent: 'africa-middle-east',
     zoneId: 'middle-east-africa',
     isCapital: false,
+    prominence: 'major',
     coordinates: { lat: -6.1659, lng: 39.2026 },
     idealDays: 5,
     minDays: 4,
@@ -1294,6 +1300,440 @@ export const AFRICA_MIDDLE_EAST_CITIES: City[] = [
       idealPaceNote: {
         it: 'Inizia con 1–2 giorni tra Stone Town e le spezie, poi rallenta sulla costa per 3–4 giorni tra maree, barriera corallina e tramonti in dhow.',
         en: 'Start with 1–2 days exploring Stone Town and spice farms, then unwind on the coast for 3–4 days of reefs, tides, and dhow sunsets.',
+      },
+    },
+  },
+  {
+    id: 'muscat',
+    name: { it: 'Mascate', en: 'Muscat' },
+    country: { it: 'Oman', en: 'Oman' },
+    countryIsoA3: 'OMN',
+    continent: 'africa-middle-east',
+    zoneId: 'middle-east-africa',
+    isCapital: true,
+    prominence: 'secondary',
+    coordinates: { lat: 23.5880, lng: 58.3829 },
+    idealDays: 4,
+    minDays: 3,
+    maxDays: 6,
+    bestMonths: [10, 11, 12, 1, 2, 3],
+    bestSeasonNote: {
+      it: 'Da ottobre a marzo il clima è soleggiato e piacevole sui 24–29 °C, perfetto per mare, fortezze e wadi; d’estate caldo e umidità sono intensi.',
+      en: 'October–March offers breezy 24–29 °C sunshine ideal for coastal forts and wadi swims; summers are intensely hot and humid.',
+    },
+    vibes: ['culture', 'nature', 'architecture', 'beach'],
+    tagline: {
+      it: 'Eleganza bianca tra montagne ocra e Mar d’Oman: incenso, moschee in marmo, fortezze portoghesi e wadi turchesi.',
+      en: 'Whitewashed grace between rugged ochre peaks and the Arabian Sea—frankincense souks, marble mosques, coastal forts, and emerald wadis.',
+    },
+    overview: {
+      it: 'A differenza delle vicine metropoli di grattacieli, Mascate custodisce un profilo basso e armonioso incastonato tra rocce vulcaniche e baie tranquille: dal profumo d’incenso di Muttrah Souq alla solennità della Grande Moschea del Sultano Qaboos e della Royal Opera House.',
+      en: 'Unlike its skyscraper-studded Gulf neighbors, Muscat preserves a serene low-rise skyline nestled between dark volcanic ridges and calm bays—uniting frankincense-scented Muttrah Souq with the marble grandeur of Sultan Qaboos Grand Mosque.',
+    },
+    accentColor: '#0ea5e9',
+    dailyCostsEur: {
+      budget: { accommodation: 62, food: 28, transport: 16, activities: 15, extras: 8 },
+      comfort: { accommodation: 152, food: 56, transport: 26, activities: 28, extras: 14 },
+      luxury: { accommodation: 315, food: 98, transport: 38, activities: 44, extras: 22 },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip — Muscat',
+        url: 'https://www.budgetyourtrip.com/oman/muscat',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere reali di viaggio: $141 budget / $301 comfort / $563 lusso.',
+          en: 'Real daily traveler averages: $141 budget / $301 mid-range / $563 luxury.',
+        },
+      },
+      {
+        name: 'Numbeo — Muscat',
+        url: 'https://www.numbeo.com/cost-of-living/in/Muscat',
+        type: 'cost-of-living',
+        note: {
+          it: 'Riferimento prezzi locali per pasti, taxi e noleggio auto in OMR.',
+          en: 'Local price reference for dining, taxis, and car rentals in OMR.',
+        },
+      },
+      {
+        name: 'Experience Oman',
+        url: 'https://experienceoman.om/',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale del Ministero del Patrimonio e del Turismo dell’Oman.',
+          en: 'Official portal of Oman’s Ministry of Heritage and Tourism.',
+        },
+      },
+    ],
+    mustVisit: [
+      {
+        name: { it: 'Grande Moschea del Sultano Qaboos', en: 'Sultan Qaboos Grand Mosque' },
+        description: {
+          it: 'Capolavoro contemporaneo in arenaria e marmo bianco con un lampadario Swarovski da 14 metri e uno dei tappeti persiani più grandi al mondo.',
+          en: 'Contemporary sandstone-and-marble masterpiece housing a 14-meter crystal chandelier and a vast hand-woven Persian carpet.',
+        },
+        durationHours: 2,
+        estimatedCostEur: 0,
+        category: { it: 'Architettura & Cultura', en: 'Architecture & Culture' },
+      },
+      {
+        name: { it: 'Muttrah Corniche, Souq & Forte di Muttrah', en: 'Muttrah Corniche, Souq & Muttrah Fort' },
+        description: {
+          it: 'Lungomare scenografico tra dhow storici, uno dei mercati coperti più antichi della penisola arabica e il forte panoramico al tramonto.',
+          en: 'Picturesque crescent waterfront linking historic dhow harbors, Arabia’s classic covered frankincense souq, and a hilltop fort.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 7,
+        category: { it: 'Storia & Mercati', en: 'History & Markets' },
+      },
+      {
+        name: { it: 'Old Muscat: Palazzo Al Alam, Forti Al Jalali & Al Mirani', en: 'Old Muscat: Al Alam Palace & Twin Forts' },
+        description: {
+          it: 'Il palazzo cerimoniale blu e oro del Sultano incastonato tra due fortezze cinquecentesche affacciate sul mare e il vicino Museo Nazionale.',
+          en: 'The Sultan’s turquoise-and-gold ceremonial palace framed by 16th-century clifftop forts and the acclaimed National Museum.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 12,
+        category: { it: 'Storia & Musei', en: 'History & Museums' },
+      },
+      {
+        name: { it: 'Royal Opera House Muscat & Spiaggia di Qurum', en: 'Royal Opera House Muscat & Qurum Beach' },
+        description: {
+          it: 'Splendido teatro in marmo rosato e legno intagliato che ospita orchestre internazionali, vicino alla lunga passeggiata marina di Qurum.',
+          en: 'Exquisite carved-wood and rose-marble opera house hosting global performances, minutes from breezy Qurum Beach.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 8,
+        category: { it: 'Arte & Relax', en: 'Arts & Coast' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Shuwa Omanita & Majboos', en: 'Omani Shuwa & Spiced Majboos' },
+        description: {
+          it: 'Agnello o capretto marinato con spezie e foglie di banano, cotto lentamente per 24 ore in forni sotterranei e servito su riso profumato.',
+          en: 'Festive spiced lamb wrapped in banana leaves and slow-roasted underground for 24 hours, served over saffron rice.',
+        },
+        avgPriceEur: 15,
+        whereToTry: {
+          it: 'Bait Al Luban sulla Corniche di Muttrah o Ubhar vicino alla Royal Opera House.',
+          en: 'Bait Al Luban overlooking Muttrah Corniche or refined Ubhar near the Royal Opera House.',
+        },
+      },
+      {
+        dish: { it: 'Mishkak alla Brace & Pesce Kingfish', en: 'Chargrilled Mishkak Skewers & Kingfish' },
+        description: {
+          it: 'Spiedini di carne marinati al tamarindo e spezie cotti sulle braci sul lungomare, accanto al pescato freschissimo del Mar d’Oman.',
+          en: 'Tamarind-and-spice beef or squid skewers flame-grilled by the sea, alongside fresh Arabian Sea kingfish.',
+        },
+        avgPriceEur: 7,
+        whereToTry: {
+          it: 'Chioschi serali lungo Qurum Beach o Al Angham / Kargeen per un giardino tradizionale.',
+          en: 'Evening beachfront grills at Qurum Beach or atmospheric courtyard dining at Bait Al Luban.',
+        },
+      },
+      {
+        dish: { it: 'Kahwa Omanita, Datteri & Halwa', en: 'Omani Kahwa Coffee, Dates & Halwa' },
+        description: {
+          it: 'Caffè leggero al cardamomo versato da caffettiere dallah, servito con datteri freschi e halwa gelatinosa allo zafferano e acqua di rose.',
+          en: 'Cardamom-infused coffee poured from brass dallah pots alongside fresh dates and warm saffron-rosewater halwa.',
+        },
+        avgPriceEur: 4,
+        whereToTry: {
+          it: 'Botteghe storiche di halwa nel Muttrah Souq o caffetterie tradizionali lungo la Corniche.',
+          en: 'Traditional halwa shops inside Muttrah Souq or waterfront cafés along Muttrah Corniche.',
+        },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'L’Oman è uno dei paesi più pacifici, gentili e autentici del Medio Oriente: l’ospitalità è silenziosa, sincera e priva di insistenza commerciale.',
+        en: 'Oman is among the Middle East’s most peaceful, gracious, and authentic destinations—warm hospitality shines without aggressive sales pressure.',
+      },
+      customs: [
+        {
+          it: 'La Grande Moschea apre ai visitatori non musulmani solo al mattino (sabato-giovedì 8:00–11:00): servono abiti lunghi che coprano braccia e gambe, più velo per le donne.',
+          en: 'The Grand Mosque welcomes non-Muslim visitors mornings only (Sat–Thu 8–11 AM) with modest long-sleeved attire and headscarves for women.',
+        },
+        {
+          it: 'Mascate si estende per oltre 35 km lungo la costa: noleggiare un’auto o usare l’app locale Otaxi è il modo più pratico per collegare i quartieri.',
+          en: 'Muscat stretches 35+ km along coastal coves: renting a car or using the metered Otaxi app makes moving between districts effortless.',
+        },
+        {
+          it: 'Accetta con la mano destra caffè e datteri offerti come gesto di benvenuto; evita fotografie ravvicinate ai residenti senza chiedere permesso.',
+          en: 'Receive offered kahwa and dates with your right hand, and always ask politely before photographing local people.',
+        },
+      ],
+      phrase: {
+        local: 'Marhaba / Shukran jazilan',
+        pronunciation: 'mar-ha-ba / shu-kran ja-zi-lan',
+        meaning: {
+          it: '“Benvenuto / Ciao” e “Grazie moltissime” in arabo, ricambiati sempre con grande cortesia.',
+          en: '“Hello / Welcome” and “Thank you very much” in Arabic, always met with genuine warmth.',
+        },
+      },
+      localCurrency: 'OMR (ر.ع.)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Riserva Marina delle Isole Daymaniyat: arcipelago protetto a 45 minuti di barca con tartarughe marine, coralli intatti e acqua cristallina.',
+          en: 'Daymaniyat Islands Marine Reserve: protected offshore archipelago 45 minutes by boat teeming with sea turtles and pristine coral.',
+        },
+        {
+          it: 'Museo Bait Al Zubair & Quartiere Riyam: raffinata collezione etnografica su pugnali khanjar, gioielli d’argento e storia marinara omanita.',
+          en: 'Bait Al Zubair Museum: intimate heritage collection showcasing silver khanjar daggers, traditional textiles, and Omani seafaring.',
+        },
+        {
+          it: 'Sentiero C38 (Riyam – Muttrah): breve trekking panoramico su antiche mulattiere di montagna con vista mozzafiato sul porto e sulle fortezze.',
+          en: 'Muttrah Geotrek (C38 Trail): scenic historic ridge path linking Riyam and Muttrah with commanding views over harbor and forts.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Wadi Shab & Bimmah Sinkhole (1h30 verso sud): canyon spettacolare con piscine naturali color smeraldo e una grotta nascosta raggiungibile a nuoto.',
+          en: 'Wadi Shab & Bimmah Sinkhole (1.5 hrs south): dramatic palm-lined gorge of turquoise swimming pools leading to a hidden waterfall cave.',
+        },
+        {
+          it: 'Nizwa, Forte Storico & Jebel Akhdar (1h45 nell’entroterra): antica capitale dell’Oman celebre per il mercato del bestiame del venerdì e i canyon montani.',
+          en: 'Nizwa Fort & Jebel Akhdar (1 hr 45 min inland): historic oasis capital famed for its Friday souq and terraced mountain villages.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Usa Otaxi (tassametro trasparente via app) invece dei taxi non ufficiali o noleggia un’auto compatta: la benzina in Oman costa pochissimo.',
+          en: 'Use the Otaxi app for transparent metered fares, or rent a compact car—fuel in Oman is remarkably affordable.',
+        },
+        {
+          it: 'Alterna la cucina omanita nei ristoranti tradizionali ai tantissimi locali indiani, pakistani e turchi di Ruwi e Al Khuwair per pasti squisiti a 5–8 €.',
+          en: 'Mix traditional Omani eateries with vibrant South Asian and Turkish kitchens in Ruwi or Al Khuwair for delicious €5–8 meals.',
+        },
+        {
+          it: 'La Grande Moschea, le spiagge pubbliche di Qurum e Qantab, il Muttrah Souq e la Corniche sono tutti completamente gratuiti.',
+          en: 'Top experiences—Grand Mosque, Muttrah Souq, Corniche walks, and public beaches like Qurum—are completely free.',
+        },
+      ],
+      idealPaceNote: {
+        it: 'Dedica 2 giorni a Mascate (Grande Moschea, Muttrah, Old Muscat, Opera), 1 giorno a Wadi Shab e 1 giorno alle Isole Daymaniyat o a Nizwa.',
+        en: 'Give 2 days to Muscat’s mosques, forts, and souq, 1 day to Wadi Shab, and 1 day to Daymaniyat snorkeling or historic Nizwa.',
+      },
+    },
+  },
+  {
+    id: 'nairobi',
+    name: { it: 'Nairobi', en: 'Nairobi' },
+    country: { it: 'Kenya', en: 'Kenya' },
+    countryIsoA3: 'KEN',
+    continent: 'africa-middle-east',
+    zoneId: 'middle-east-africa',
+    isCapital: true,
+    prominence: 'major',
+    coordinates: { lat: -1.2921, lng: 36.8219 },
+    idealDays: 4,
+    minDays: 3,
+    maxDays: 6,
+    bestMonths: [7, 8, 9, 10, 1, 2],
+    bestSeasonNote: {
+      it: 'Luglio-ottobre (secco e fresco, stagione della Grande Migrazione) e gennaio-febbraio sono ideali; evita aprile-maggio per le grandi piogge.',
+      en: 'July–October (crisp, dry Great Migration season) and January–February are prime; avoid heavy rains in April–May.',
+    },
+    vibes: ['nature', 'adventure', 'culture', 'food'],
+    tagline: {
+      it: 'L’unica capitale al mondo con un parco nazionale di leoni e rinoceronti sullo sfondo dei grattacieli, cuore creativo dell’Africa orientale.',
+      en: 'The only capital on Earth with wild lions and rhinos framing its skyline—East Africa’s bold creative and conservation hub.',
+    },
+    overview: {
+      it: 'Posta a 1.795 metri su un altopiano fresco e verdeggiante, Nairobi sorprende oltre il suo ruolo di porta dei safari: unisce riserve faunistiche uniche come il Nairobi National Park e lo Sheldrick Wildlife Trust a una scena contemporanea vibrante di arte, caffè keniota, design e musica.',
+      en: 'Elevated at 1,795 meters with crisp highland air, Nairobi is far more than a safari gateway—uniting Nairobi National Park and the Sheldrick elephant sanctuary with a dynamic scene of Kenyan specialty coffee, contemporary art, and design.',
+    },
+    accentColor: '#16a34a',
+    dailyCostsEur: {
+      budget: { accommodation: 20, food: 12, transport: 7, activities: 11, extras: 4 },
+      comfort: { accommodation: 60, food: 26, transport: 13, activities: 21, extras: 8 },
+      luxury: { accommodation: 145, food: 54, transport: 24, activities: 36, extras: 14 },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip — Nairobi',
+        url: 'https://www.budgetyourtrip.com/kenya/nairobi',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere reali di viaggio: $59 budget / $139 comfort / $298 lusso.',
+          en: 'Real daily traveler averages: $59 budget / $139 mid-range / $298 luxury.',
+        },
+      },
+      {
+        name: 'Numbeo — Nairobi',
+        url: 'https://www.numbeo.com/cost-of-living/in/Nairobi',
+        type: 'cost-of-living',
+        note: {
+          it: 'Riferimento prezzi locali per pasti, caffè e ride-hailing in KES.',
+          en: 'Local cost reference for dining, cafés, and ride-hailing in KES.',
+        },
+      },
+      {
+        name: 'Magical Kenya',
+        url: 'https://magicalkenya.com/',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale del Kenya Tourism Board.',
+          en: 'Official portal of the Kenya Tourism Board.',
+        },
+      },
+    ],
+    mustVisit: [
+      {
+        name: { it: 'Nairobi National Park (Safari all’Alba)', en: 'Nairobi National Park Sunrise Safari' },
+        description: {
+          it: 'A 20 minuti dal centro, una vera savana popolata da rinoceronti neri, leoni, giraffe e bufali con i grattacieli all’orizzonte.',
+          en: 'Just 20 minutes from downtown, spot endangered black rhinos, lions, giraffes, and buffalo silhouetted against the city skyline.',
+        },
+        durationHours: 4.5,
+        estimatedCostEur: 45,
+        category: { it: 'Fauna & Safari', en: 'Wildlife & Safari' },
+      },
+      {
+        name: { it: 'Sheldrick Wildlife Trust & Giraffe Centre (Karen)', en: 'Sheldrick Wildlife Trust & Giraffe Centre' },
+        description: {
+          it: 'Celebre orfanotrofio per piccoli elefanti salvati e centro di conservazione delle rare giraffe di Rothschild nel quartiere verde di Karen.',
+          en: 'Renowned sanctuary rehabilitating orphaned baby elephants paired with a conservation center for endangered Rothschild giraffes.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 32,
+        category: { it: 'Conservazione & Natura', en: 'Conservation & Nature' },
+      },
+      {
+        name: { it: 'Museo Karen Blixen & Kazuri Beads', en: 'Karen Blixen Museum & Kazuri Beads' },
+        description: {
+          it: 'La storica fattoria ai piedi delle Ngong Hills raccontata in “La mia Africa”, vicina alla cooperativa femminile di ceramiche dipinte a mano.',
+          en: 'The storied farmhouse beneath the Ngong Hills immortalized in “Out of Africa,” beside a women-run handmade ceramic bead workshop.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 12,
+        category: { it: 'Storia & Artigianato', en: 'History & Crafts' },
+      },
+      {
+        name: { it: 'Foresta di Karura & National Museum of Kenya', en: 'Karura Forest & National Museum of Kenya' },
+        description: {
+          it: 'Oltre 1.000 ettari di foresta urbana con cascate, grotte e scimmie colobo, abbinati alle sale sui fossili della Rift Valley e sull’arte africana.',
+          en: 'Over 1,000 hectares of tranquil urban forest trails, waterfalls, and colobus monkeys paired with Rift Valley paleontology galleries.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 15,
+        category: { it: 'Natura & Cultura', en: 'Nature & Culture' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Nyama Choma con Ugali & Kachumbari', en: 'Nyama Choma with Ugali & Kachumbari' },
+        description: {
+          it: 'Carne di capra o manzo arrostita lentamente sulla brace con sale, accompagnata da polenta bianca di mais (ugali) e insalata fresca di pomodoro e cipolla.',
+          en: 'Slow-chargrilled Kenyan goat or beef served communal-style with hearty maize ugali, sukuma wiki greens, and bright kachumbari salsa.',
+        },
+        avgPriceEur: 10,
+        whereToTry: {
+          it: 'Njuguna’s Place su Waiyaki Way per un’atmosfera locale autentica o Carnivore per la grigliata storica.',
+          en: 'Njuguna’s Place on Waiyaki Way for authentic local flair or K’Osewe (Ranalo Foods) downtown.',
+        },
+      },
+      {
+        dish: { it: 'Chapati, Pilau Swahili & Samosa Speziati', en: 'Flaky Chapati, Swahili Pilau & Spiced Samosas' },
+        description: {
+          it: 'Sfoglie calde di chapati arrotolate, riso aromatico alle spezie della costa e samosa croccanti ripieni di carne o lenticchie.',
+          en: 'Soft layered flatbreads, fragrant spiced coastal rice, and crisp hand-folded samosas reflecting East African and Indian ties.',
+        },
+        avgPriceEur: 5,
+        whereToTry: {
+          it: 'Mama Oliech Restaurant a Kilimani o i locali swahili e indiani del quartiere Westlands.',
+          en: 'Mama Oliech in Kilimani or bustling Swahili and Kenyan-Indian kitchens across Westlands.',
+        },
+      },
+      {
+        dish: { it: 'Caffè Keniota AA & Tè Chai Speziato', en: 'Single-Origin Kenyan AA Coffee & Masala Chai' },
+        description: {
+          it: 'Tra i migliori caffè arabica d’altura al mondo, celebre per le note fruttate e agrumate, accanto al tè nero keniota bollito con latte e spezie.',
+          en: 'World-prized high-altitude Kenyan AA arabica brimming with berry-citrus notes, alongside fragrant milk-simmered Kenyan chai.',
+        },
+        avgPriceEur: 4,
+        whereToTry: {
+          it: 'Spring Valley Coffee, Connect Coffee Roasters a Westlands o Tin Roof Café a Karen.',
+          en: 'Spring Valley Coffee, Connect Coffee Roasters in Westlands, or leafy Tin Roof Café in Karen.',
+        },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Giovane, energica e profondamente intraprendente (“Silicon Savannah”), Nairobi fonde oltre 40 identità etniche keniote con ospitalità sincera, musica afrobeat e orgoglio ambientale.',
+        en: 'Youthful, creative, and entrepreneurial (“Silicon Savannah”), Nairobi weaves 40+ Kenyan communities into a warm city proud of its wildlife and music.',
+      },
+      customs: [
+        {
+          it: 'Il saluto viene prima di tutto: inizia ogni conversazione con “Habari?” o “Jambo!” e una stretta di mano cordiale prima di fare domande.',
+          en: 'Greetings come first: open interactions with a warm “Habari?” or “Hello, how are you?” before jumping straight into requests.',
+        },
+        {
+          it: 'In Kenya i sacchetti di plastica monouso sono severamente vietati per legge (anche nel bagaglio in arrivo): porta borse riutilizzabili in tela.',
+          en: 'Single-use plastic carrier bags are strictly banned nationwide—even in incoming luggage—so pack reusable cloth totes.',
+        },
+        {
+          it: 'Per spostarti tra i quartieri (Westlands, Kilimani, Karen) usa Uber o Bolt: sono economici, diffusi e sicuri soprattutto dopo il tramonto.',
+          en: 'Use Uber or Bolt to hop between Westlands, Kilimani, and Karen—they are affordable, reliable, and best after dark.',
+        },
+      ],
+      phrase: {
+        local: 'Habari yako? / Asante sana',
+        pronunciation: 'ha-ba-ri ya-ko / a-san-te sa-na',
+        meaning: {
+          it: '“Come stai?” e “Grazie mille” in swahili (la risposta classica a “Habari?” è “Nzuri!”, cioè “Bene!”).',
+          en: '“How are you?” and “Thank you very much” in Swahili (reply “Nzuri!” meaning “Good!”).',
+        },
+      },
+      localCurrency: 'KES (KSh)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Nairobi Contemporary Art Institute (NCAI) & Kuona Artists Collective: spazi indipendenti dove scoprire i talenti emergenti dell’arte est-africana.',
+          en: 'Nairobi Contemporary Art Institute & Kuona Artists Collective: dynamic indie spaces showcasing East African contemporary artists.',
+        },
+        {
+          it: 'Maasai Market (itinerante nei vari giorni della settimana): esplosione di tessuti shuka, perline maasai, legno intagliato e cesti sisal.',
+          en: 'Rotating Maasai Market: colorful open-air craft bazaar overflowing with beaded jewelry, woven sisal baskets, and shuka textiles.',
+        },
+        {
+          it: 'KICC Helipad (Kenyatta International Convention Centre): terrazza panoramica sul tetto dell’edificio più iconico del centro a 360°.',
+          en: 'KICC Helipad Rooftop: iconic downtown landmark tower offering sweeping 360-degree views across Nairobi and the distant park.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Lago Naivasha & Hell’s Gate National Park (1h45 nella Rift Valley): safari in bicicletta tra zebre e gazzelle, canyon geotermici e ippopotami sul lago.',
+          en: 'Lake Naivasha & Hell’s Gate National Park (1 hr 45 min): cycle past zebras and dramatic Rift Valley gorges plus boat rides near hippos.',
+        },
+        {
+          it: 'Kiambethu Tea Farm a Limuru (45 min sugli altopiani): storica piantagione di tè keniota circondata da foresta indigena con pranzo in veranda.',
+          en: 'Kiambethu Tea Farm in Limuru (45 min uphill): historic highland tea estate surrounded by indigenous forest and veranda lunches.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Prenota la visita delle 11:00 allo Sheldrick Wildlife Trust sul sito ufficiale con settimane di anticipo (l’adozione simbolica o il biglietto diretto costa molto meno dei pacchetti agenzia).',
+          en: 'Reserve the 11 AM Sheldrick Wildlife Trust visit weeks ahead directly on their official site rather than paying steep agency packages.',
+        },
+        {
+          it: 'Raggruppa tutte le tappe della zona di Karen (Nairobi National Park all’alba, Sheldrick alle 11, Giraffe Centre e Karen Blixen) nella stessa giornata per risparmiare tempo e trasferimenti nel traffico.',
+          en: 'Cluster Nairobi National Park at dawn, Sheldrick at 11 AM, Giraffe Centre, and Karen Blixen in one Karen-side day to beat traffic and fare costs.',
+        },
+        {
+          it: 'I biglietti dei parchi gestiti dal KWS (come Nairobi National Park) si pagano esclusivamente in modalità digitale/carta tramite piattaforma eCitizen — prepara il pagamento prima dell’ingresso.',
+          en: 'Kenya Wildlife Service park fees are strictly cashless via eCitizen/card—set up payment in advance to breeze through the gate.',
+        },
+      ],
+      idealPaceNote: {
+        it: 'Quattro giorni permettono di vivere safari urbano e santuari a Karen, la Foresta di Karura, arte e caffè a Westlands e un’escursione nella Rift Valley al Lago Naivasha.',
+        en: 'Four days smoothly covers Nairobi National Park and Karen sanctuaries, Karura Forest, Westlands cafés and art, plus a Rift Valley day trip.',
       },
     },
   },

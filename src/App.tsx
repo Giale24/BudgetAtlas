@@ -1,5 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { AddCityModal } from './components/AddCityModal';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { CityDrawer } from './components/CityDrawer';
 import { CompareModal } from './components/CompareModal';
 import { FilterPanel } from './components/FilterPanel';
@@ -8,6 +7,11 @@ import { GlobeControls } from './components/GlobeControls';
 import { SourcesModal } from './components/SourcesModal';
 import { TopBar } from './components/TopBar';
 import { TripDrawer } from './components/TripDrawer';
+import { IS_ADMIN_ENABLED } from './config/features';
+
+const AddCityModal = lazy(() =>
+  import('./components/AddCityModal').then((m) => ({ default: m.AddCityModal }))
+);
 import {
   BUILT_IN_CITIES,
   loadCustomCities,
@@ -61,9 +65,11 @@ export function App() {
   const [colorMode, setColorMode] = useState<GlobeColorMode>('match');
   const [autoRotate, setAutoRotate] = useState<boolean>(true);
 
-  const [customCities, setCustomCities] = useState<City[]>(() => loadCustomCities());
+  const [customCities, setCustomCities] = useState<City[]>(() =>
+    IS_ADMIN_ENABLED ? loadCustomCities() : []
+  );
   const allCities = useMemo(
-    () => [...BUILT_IN_CITIES, ...customCities],
+    () => (IS_ADMIN_ENABLED ? [...BUILT_IN_CITIES, ...customCities] : BUILT_IN_CITIES),
     [customCities]
   );
 
@@ -78,6 +84,7 @@ export function App() {
   const [tripStops, setTripStops] = useState<TripStop[]>(() => loadTripStops());
   const [addCityOpen, setAddCityOpen] = useState(false);
   const [sourcesOpen, setSourcesOpen] = useState(false);
+  const [hiddenByZoomCount, setHiddenByZoomCount] = useState(0);
   const [pickCoordsMode, setPickCoordsMode] = useState(false);
   const [pickedCoords, setPickedCoords] = useState<{ lat: number; lng: number } | null>(
     null
@@ -90,7 +97,7 @@ export function App() {
   }, []);
 
   useEffect(() => {
-    saveCustomCities(customCities);
+    if (IS_ADMIN_ENABLED) saveCustomCities(customCities);
   }, [customCities]);
 
   useEffect(() => {
@@ -141,7 +148,7 @@ export function App() {
     globeRef.current?.flyTo(
       city.coordinates.lat,
       city.coordinates.lng,
-      isMobile ? 1.85 : 1.35,
+      isMobile ? 1.32 : 1.18,
       1050
     );
   };
@@ -225,7 +232,8 @@ export function App() {
         autoRotate={autoRotate}
         tripCityIds={tripStops.map((s) => s.cityId)}
         compareCityIds={compareOpen ? compareCityIds : []}
-        pickCoordsMode={pickCoordsMode}
+        isMobile={isMobile}
+        pickCoordsMode={IS_ADMIN_ENABLED && pickCoordsMode}
         onSelectCity={handleSelectCity}
         onPickCoords={(coords) => {
           setPickedCoords(coords);
@@ -235,6 +243,7 @@ export function App() {
         onUserInteract={() => {
           if (autoRotate) setAutoRotate(false);
         }}
+        onHiddenCountChange={setHiddenByZoomCount}
       />
 
       {/* Top Glass Header */}
@@ -258,7 +267,7 @@ export function App() {
           setSelectedCityId(null);
           setTripOpen(true);
         }}
-        onOpenAddCity={() => setAddCityOpen(true)}
+        onOpenAddCity={IS_ADMIN_ENABLED ? () => setAddCityOpen(true) : undefined}
       />
 
       {/* Left Filter & Zone Highlight Panel */}
@@ -297,7 +306,7 @@ export function App() {
         onToggleCompare={handleToggleCompare}
         onToggleTrip={handleToggleTrip}
         onOpenSources={() => setSourcesOpen(true)}
-        onDeleteCustomCity={handleDeleteCustomCity}
+        onDeleteCustomCity={IS_ADMIN_ENABLED ? handleDeleteCustomCity : undefined}
       />
 
       {/* Bottom HUD & Mobile Dock */}
@@ -311,7 +320,8 @@ export function App() {
         tripCount={tripStops.length}
         matchedCount={matchingCities.length}
         totalCount={allCities.length}
-        pickCoordsMode={pickCoordsMode}
+        hiddenByZoomCount={hiddenByZoomCount}
+        pickCoordsMode={IS_ADMIN_ENABLED && pickCoordsMode}
         onToggleAutoRotate={() => setAutoRotate((v) => !v)}
         onResetCamera={() => {
           setSelectedCityId(null);
@@ -377,21 +387,25 @@ export function App() {
         onSelectCity={handleSelectCity}
       />
 
-      {/* Scalable Add City Studio */}
-      <AddCityModal
-        open={addCityOpen}
-        lang={lang}
-        customCities={customCities}
-        pickedCoords={pickedCoords}
-        onClose={() => setAddCityOpen(false)}
-        onRequestPickCoords={() => {
-          setAddCityOpen(false);
-          setSelectedCityId(null);
-          setPickCoordsMode(true);
-        }}
-        onAddCity={handleAddCustomCity}
-        onImportCities={handleImportCities}
-      />
+      {/* Private Local-Only Add City Studio (excluded from production UI) */}
+      {IS_ADMIN_ENABLED && (
+        <Suspense fallback={null}>
+          <AddCityModal
+            open={addCityOpen}
+            lang={lang}
+            customCities={customCities}
+            pickedCoords={pickedCoords}
+            onClose={() => setAddCityOpen(false)}
+            onRequestPickCoords={() => {
+              setAddCityOpen(false);
+              setSelectedCityId(null);
+              setPickCoordsMode(true);
+            }}
+            onAddCity={handleAddCustomCity}
+            onImportCities={handleImportCities}
+          />
+        </Suspense>
+      )}
 
       {/* Verified Data Sources & Methodology Modal */}
       <SourcesModal

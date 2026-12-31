@@ -95,6 +95,12 @@ export interface City {
   continent: ContinentId;
   zoneId: ZoneId;
   isCapital: boolean;
+  /**
+   * Controls globe clutter management when zoomed out:
+   * - 'major': primary global hub visible from global view
+   * - 'secondary': regional city/gem revealed on zoom-in, narrow filter, or search
+   */
+  prominence?: 'major' | 'secondary';
   coordinates: {
     lat: number;
     lng: number;

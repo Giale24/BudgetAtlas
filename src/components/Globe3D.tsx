@@ -67,10 +67,27 @@ interface Globe3DProps {
   autoRotate: boolean;
   tripCityIds: string[];
   compareCityIds: string[];
+  isMobile: boolean;
   pickCoordsMode?: boolean;
   onSelectCity: (city: City) => void;
   onPickCoords?: (coords: { lat: number; lng: number }) => void;
   onUserInteract?: () => void;
+  onHiddenCountChange?: (hiddenCount: number) => void;
+}
+
+/** Fast angular great-circle distance in degrees between two lat/lng points */
+function angularDistanceDeg(
+  a: { lat: number; lng: number },
+  b: { lat: number; lng: number }
+): number {
+  const rad = Math.PI / 180;
+  const lat1 = a.lat * rad;
+  const lat2 = b.lat * rad;
+  const dLng = (b.lng - a.lng) * rad;
+  const cosAngle =
+    Math.sin(lat1) * Math.sin(lat2) +
+    Math.cos(lat1) * Math.cos(lat2) * Math.cos(dLng);
+  return Math.acos(Math.max(-1, Math.min(1, cosAngle))) / rad;
 }
 
 function hexToRgba(hex: string, alpha: number): string {
@@ -96,16 +113,19 @@ export const Globe3D = forwardRef<GlobeHandle, Globe3DProps>(function Globe3D(
     autoRotate,
     tripCityIds,
     compareCityIds,
+    isMobile,
     pickCoordsMode = false,
     onSelectCity,
     onPickCoords,
     onUserInteract,
+    onHiddenCountChange,
   },
   ref
 ) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const globeRef = useRef<GlobeInstance | null>(null);
   const hoveredPolygonRef = useRef<CountryFeature | null>(null);
+  const [zoomTier, setZoomTier] = useState<'far' | 'mid' | 'close'>('far');
   const [hoveredCountryLabel, setHoveredCountryLabel] = useState<{
     name: string;
     zoneName?: string;
@@ -123,6 +143,10 @@ export const Globe3D = forwardRef<GlobeHandle, Globe3DProps>(function Globe3D(
   pickCoordsModeRef.current = pickCoordsMode;
   const onUserInteractRef = useRef(onUserInteract);
   onUserInteractRef.current = onUserInteract;
+  const isMobileRef = useRef(isMobile);
+  isMobileRef.current = isMobile;
+  const onHiddenCountChangeRef = useRef(onHiddenCountChange);
+  onHiddenCountChangeRef.current = onHiddenCountChange;
 
   // Build world GeoJSON country features once from local world-atlas TopoJSON
   const countries = useMemo<CountryFeature[]>(() => {
@@ -335,7 +359,15 @@ export const Globe3D = forwardRef<GlobeHandle, Globe3DProps>(function Globe3D(
       .arcDashGap(0.2)
       .arcDashAnimateTime(2000)
       .arcStroke(0.65)
-      .arcAltitudeAutoScale(0.35);
+      .arcAltitudeAutoScale(0.35)
+      .onZoom((pov) => {
+        const alt = pov.altitude ?? 2.25;
+        const farCut = isMobileRef.current ? 2.15 : 1.85;
+        const closeCut = isMobileRef.current ? 1.4 : 1.25;
+        const nextTier: 'far' | 'mid' | 'close' =
+          alt <= closeCut ? 'close' : alt <= farCut ? 'mid' : 'far';
+        setZoomTier((prev) => (prev === nextTier ? prev : nextTier));
+      });
 
     const controls = globe.controls();
     controls.autoRotate = autoRotate;
@@ -518,14 +550,82 @@ export const Globe3D = forwardRef<GlobeHandle, Globe3DProps>(function Globe3D(
     tier,
   ]);
 
-  // Update interactive city HTML markers
+  // Update interactive city HTML markers with zoom-aware & collision-aware LOD
   useEffect(() => {
     const globe = globeRef.current;
     if (!globe) return;
 
-    const visibleCities = onlyMatchingOnGlobe
+    const candidateCities = onlyMatchingOnGlobe
       ? cities.filter((c) => matchingCityIds.has(c.id))
       : cities;
+
+    // If user applied a tight filter (<= 16 matching cities), reveal all matching cities even from far zoom
+    const narrowFilterActive = filtersActive && matchingCityIds.size <= 16;
+
+    // Angular minimum spacing (degrees) to avoid pin overlap when space is tight
+    const minSpacingDeg =
+      zoomTier === 'close'
+        ? isMobile
+          ? 0.9
+          : 0.6
+        : zoomTier === 'mid'
+          ? isMobile
+            ? 3.8
+            : 2.4
+          : isMobile
+            ? 10.5
+            : 6.5;
+
+    const pinnedPriorityIds = new Set<string>([
+      ...(selectedCity ? [selectedCity.id] : []),
+      ...tripCityIds,
+      ...compareCityIds,
+    ]);
+
+    // Sort highest-priority pins first so they win tight screen space
+    const prioritized = [...candidateCities].sort((a, b) => {
+      const score = (c: City) => {
+        if (selectedCity?.id === c.id) return 1000;
+        if (pinnedPriorityIds.has(c.id)) return 500;
+        let s = 0;
+        if (filtersActive && matchingCityIds.has(c.id)) s += 120;
+        if ((c.prominence ?? 'major') === 'major') s += 60;
+        if (c.isCapital) s += 15;
+        return s;
+      };
+      return score(b) - score(a);
+    });
+
+    const visibleCities: City[] = [];
+    for (const city of prioritized) {
+      const isForced =
+        pinnedPriorityIds.has(city.id) ||
+        (narrowFilterActive && matchingCityIds.has(city.id));
+      const isMajor = (city.prominence ?? 'major') === 'major';
+
+      // At global zoom, hide secondary cities unless forced by selection/narrow filter
+      if (zoomTier === 'far' && !isMajor && !isForced) {
+        continue;
+      }
+
+      // Spatial collision decluttering (never suppress forced/selected pins)
+      if (!isForced) {
+        const collides = visibleCities.some(
+          (placed) => angularDistanceDeg(placed.coordinates, city.coordinates) < minSpacingDeg
+        );
+        if (collides) continue;
+      }
+
+      visibleCities.push(city);
+    }
+
+    const totalRelevant = filtersActive
+      ? candidateCities.filter((c) => matchingCityIds.has(c.id)).length
+      : candidateCities.length;
+    const shownRelevant = filtersActive
+      ? visibleCities.filter((c) => matchingCityIds.has(c.id)).length
+      : visibleCities.length;
+    onHiddenCountChangeRef.current?.(Math.max(0, totalRelevant - shownRelevant));
 
     globe
       .htmlElementsData(visibleCities)
@@ -597,6 +697,9 @@ export const Globe3D = forwardRef<GlobeHandle, Globe3DProps>(function Globe3D(
     currency,
     lang,
     tripCityIds,
+    compareCityIds,
+    zoomTier,
+    isMobile,
   ]);
 
   // Pulsing rings for selected city or active trip stops

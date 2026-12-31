@@ -9,6 +9,7 @@ export const EUROPE_CITIES: City[] = [
     continent: 'europe',
     zoneId: 'western-europe',
     isCapital: true,
+    prominence: 'major',
     coordinates: { lat: 41.9028, lng: 12.4964 },
     idealDays: 4,
     minDays: 3,
@@ -213,6 +214,7 @@ export const EUROPE_CITIES: City[] = [
     continent: 'europe',
     zoneId: 'western-europe',
     isCapital: true,
+    prominence: 'major',
     coordinates: { lat: 48.8566, lng: 2.3522 },
     idealDays: 5,
     minDays: 3,
@@ -417,6 +419,7 @@ export const EUROPE_CITIES: City[] = [
     continent: 'europe',
     zoneId: 'western-europe',
     isCapital: true,
+    prominence: 'major',
     coordinates: { lat: 51.5074, lng: -0.1278 },
     idealDays: 5,
     minDays: 3,
@@ -620,6 +623,7 @@ export const EUROPE_CITIES: City[] = [
     continent: 'europe',
     zoneId: 'western-europe',
     isCapital: true,
+    prominence: 'secondary',
     coordinates: { lat: 38.7223, lng: -9.1393 },
     idealDays: 4,
     minDays: 3,
@@ -824,6 +828,7 @@ export const EUROPE_CITIES: City[] = [
     continent: 'europe',
     zoneId: 'western-europe',
     isCapital: false,
+    prominence: 'secondary',
     coordinates: { lat: 41.3874, lng: 2.1686 },
     idealDays: 4,
     minDays: 3,
@@ -1028,6 +1033,7 @@ export const EUROPE_CITIES: City[] = [
     continent: 'europe',
     zoneId: 'western-europe',
     isCapital: true,
+    prominence: 'secondary',
     coordinates: { lat: 52.3676, lng: 4.9041 },
     idealDays: 3,
     minDays: 2,
@@ -1232,6 +1238,7 @@ export const EUROPE_CITIES: City[] = [
     continent: 'europe',
     zoneId: 'western-europe',
     isCapital: true,
+    prominence: 'major',
     coordinates: { lat: 64.1466, lng: -21.9426 },
     idealDays: 4,
     minDays: 3,
@@ -1436,6 +1443,7 @@ export const EUROPE_CITIES: City[] = [
     continent: 'europe',
     zoneId: 'eastern-med-europe',
     isCapital: true,
+    prominence: 'secondary',
     coordinates: { lat: 50.0755, lng: 14.4378 },
     idealDays: 3,
     minDays: 2,
@@ -1640,6 +1648,7 @@ export const EUROPE_CITIES: City[] = [
     continent: 'europe',
     zoneId: 'eastern-med-europe',
     isCapital: true,
+    prominence: 'secondary',
     coordinates: { lat: 37.9838, lng: 23.7275 },
     idealDays: 3,
     minDays: 2,
@@ -1844,6 +1853,7 @@ export const EUROPE_CITIES: City[] = [
     continent: 'europe',
     zoneId: 'eastern-med-europe',
     isCapital: false,
+    prominence: 'major',
     coordinates: { lat: 41.0082, lng: 28.9784 },
     idealDays: 4,
     minDays: 3,
@@ -2036,6 +2046,2056 @@ export const EUROPE_CITIES: City[] = [
         note: {
           it: 'Portale turistico ufficiale della Turchia per siti storici, musei e informazioni di viaggio.',
           en: 'Official Türkiye tourism portal covering historic landmarks, museums, and travel guidance.',
+        },
+      },
+    ],
+  },
+  {
+    id: 'florence',
+    name: { it: 'Firenze', en: 'Florence' },
+    country: { it: 'Italia', en: 'Italy' },
+    countryIsoA3: 'ITA',
+    continent: 'europe',
+    zoneId: 'western-europe',
+    isCapital: false,
+    prominence: 'secondary',
+    coordinates: { lat: 43.7696, lng: 11.2558 },
+    idealDays: 3,
+    minDays: 2,
+    maxDays: 5,
+    bestMonths: [4, 5, 6, 9, 10],
+    bestSeasonNote: {
+      it: 'Primavera e inizio autunno offrono giornate limpide sulle colline toscane, luce calda sulle facciate in pietra serena e code più gestibili rispetto a luglio-agosto.',
+      en: 'Spring and early autumn bring crisp skies over the Tuscan hills, golden light on sandstone facades, and lighter crowds than midsummer.',
+    },
+    vibes: ['culture', 'history', 'food', 'architecture'],
+    tagline: {
+      it: 'La culla del Rinascimento: cupole in terracotta, capolavori di Michelangelo e botteghe artigiane d’Oltrarno.',
+      en: 'The cradle of the Renaissance: terracotta domes, Michelangelo’s masterpieces, and artisan workshops across the Arno.',
+    },
+    overview: {
+      it: 'Raccolta e interamente esplorabile a piedi, Firenze concentra in pochi chilometri quadrati una densità artistica senza eguali: dalla cupola del Brunelleschi agli Uffizi, fino alle osterie storiche, alle botteghe di cuoio e alle piazze animate dell’Oltrarno.',
+      en: 'Compact and blissfully walkable, Florence packs an unrivaled concentration of art into a few square kilometers—from Brunelleschi’s soaring dome and the Uffizi to centuries-old osterias, leather ateliers, and the convivial squares of Oltrarno.',
+    },
+    accentColor: '#c2410c',
+    dailyCostsEur: {
+      budget: { accommodation: 35, food: 21, transport: 4, activities: 11, extras: 5 },
+      comfort: { accommodation: 95, food: 45, transport: 9, activities: 21, extras: 10 },
+      luxury: { accommodation: 256, food: 96, transport: 24, activities: 40, extras: 20 },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Galleria degli Uffizi', en: 'Uffizi Gallery' },
+        description: {
+          it: 'La più straordinaria raccolta al mondo di pittura rinascimentale, dalla Nascita di Venere di Botticelli ai capolavori di Leonardo, Raffaello e Caravaggio.',
+          en: 'The world’s premier collection of Renaissance painting, spanning Botticelli’s Birth of Venus to masterworks by Leonardo, Raphael, and Caravaggio.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 25,
+        category: { it: 'Museo', en: 'Museum' },
+      },
+      {
+        name: { it: 'Duomo di Santa Maria del Fiore e Cupola del Brunelleschi', en: 'Florence Cathedral & Brunelleschi’s Dome' },
+        description: {
+          it: 'Il complesso monumentale in marmo bianco, verde e rosa con il Battistero, il Campanile di Giotto e la salita di 463 gradini fino alla lanterna.',
+          en: 'The tri-color marble cathedral complex including the Baptistery, Giotto’s Bell Tower, and the 463-step climb inside Brunelleschi’s dome.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 30,
+        category: { it: 'Architettura', en: 'Architecture' },
+      },
+      {
+        name: { it: 'Galleria dell’Accademia (David di Michelangelo)', en: 'Accademia Gallery (Michelangelo’s David)' },
+        description: {
+          it: 'La scultura simbolo del Rinascimento insieme ai potenti Prigioni incompiuti, esposti in una tribuna progettata per valorizzarne le proporzioni.',
+          en: 'Michelangelo’s towering marble David alongside his haunting unfinished Prisoners, displayed in a purpose-built skylit tribune.',
+        },
+        durationHours: 2,
+        estimatedCostEur: 16,
+        category: { it: 'Arte & Scultura', en: 'Art & Sculpture' },
+      },
+      {
+        name: { it: 'Ponte Vecchio, Palazzo Pitti e Giardino di Boboli', en: 'Ponte Vecchio, Pitti Palace & Boboli Gardens' },
+        description: {
+          it: 'L’antico ponte delle botteghe orafe che conduce alla reggia medicea d’Oltrarno e agli eleganti giardini all’italiana punteggiati di grotte e fontane.',
+          en: 'The medieval goldsmiths’ bridge leading into the Medici palace across the river and the sculptural hillside greenery of Boboli Gardens.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 22,
+        category: { it: 'Storia & Giardini', en: 'History & Gardens' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Lampredotto o Schiacciata Ripiena', en: 'Lampredotto or Stuffed Tuscan Schiacciata' },
+        description: {
+          it: 'Il re dello street food fiorentino cotto a lungo con salsa verde, oppure focaccia croccante toscana farcita con finocchiona, pecorino e crema di tartufo.',
+          en: 'Florence’s beloved slow-simmered street-cart sandwich with salsa verde, or crisp olive-oil schiacciata stuffed with Tuscan cured meats and pecorino.',
+        },
+        avgPriceEur: 8,
+        whereToTry: { it: 'Trippaio del Porcellino, Mercato di Sant’Ambrogio o I’ Girone De’ Ghiotti', en: 'Trippaio del Porcellino, Sant’Ambrogio Market, or I’ Girone De’ Ghiotti' },
+      },
+      {
+        dish: { it: 'Bistecca alla Fiorentina & Ribollita', en: 'Bistecca alla Fiorentina & Ribollita' },
+        description: {
+          it: 'Taglio alto di manzo alla brace servito rigorosamente al sangue e condiviso al tavolo, affiancato dalla rustica zuppa toscana di cavolo nero e fagioli.',
+          en: 'Thick-cut T-bone seared over wood coals and served rare for the table to share, alongside hearty Tuscan black-kale and cannellini bean soup.',
+        },
+        avgPriceEur: 28,
+        whereToTry: { it: 'Trattoria Sostanza, Trattoria Cammillo o Osteria Santo Spirito', en: 'Trattoria Sostanza, Trattoria Cammillo, or Osteria Santo Spirito' },
+      },
+      {
+        dish: { it: 'Gelato Artigianale & Cantucci con Vin Santo', en: 'Artisan Gelato & Cantucci with Vin Santo' },
+        description: {
+          it: 'La patria del gelato moderno (gusto crema Buontalenti nato alla corte dei Medici) e biscotti alle mandorle da intingere nel vino passito toscano.',
+          en: 'The birthplace of modern gelato—including Medici-era crema Buontalenti—plus crisp almond biscotti dipped into amber Tuscan Vin Santo.',
+        },
+        avgPriceEur: 5,
+        whereToTry: { it: 'Gelateria La Carraia, Vivoli o Perché No!', en: 'Gelateria La Carraia, Vivoli, or Perché No!' },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Firenze custodisce con orgoglio la propria tradizione artigiana, il gusto per la misura estetica e i ritmi conviviali delle piazze d’Oltrarno al tramonto.',
+        en: 'Florence guards its artisan heritage with pride, pairing Renaissance proportion with lively evening gatherings in the piazzas of Oltrarno.',
+      },
+      customs: [
+        {
+          it: 'Le celebri “buchette del vino” rinascimentali sono tornate in vita in centro: bussa allo sportellino in legno per un calice di Chianti da passeggio.',
+          en: 'Historic Renaissance “wine windows” (buchette del vino) have been revived around town—tap the tiny wooden shutter for a glass of Chianti.',
+        },
+        {
+          it: 'È vietato sedersi e mangiare sui gradini di chiese, monumenti e portici centrali: sono previste multe salate a tutela del patrimonio.',
+          en: 'Sitting and eating on church steps or central monument ledges is prohibited and strictly fined to protect the historic stone.',
+        },
+        {
+          it: 'Prenota Uffizi, Accademia e Cupola del Brunelleschi settimane prima sui portali ufficiali: in alta stagione gli ingressi terminano con largo anticipo.',
+          en: 'Book the Uffizi, Accademia, and Brunelleschi’s Dome weeks ahead on official portals—peak-season slots routinely sell out well in advance.',
+        },
+      ],
+      phrase: {
+        local: 'Un bicchiere di Chianti e una schiacciata, per favore',
+        pronunciation: 'oon beek-KYEH-reh dee KYAHN-tee eh OO-nah skyaht-CHAH-tah',
+        meaning: { it: 'Un calice di Chianti e una schiacciata, per favore', en: 'A glass of Chianti and a Tuscan flatbread, please' },
+      },
+      localCurrency: 'EUR (€)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Basilica di San Miniato al Monte al tramonto: chiesa romanica millenaria poco sopra Piazzale Michelangelo, molto più silenziosa e con vista impagabile.',
+          en: 'San Miniato al Monte at sunset: a serene thousand-year-old Romanesque basilica just above Piazzale Michelangelo with even finer views.',
+        },
+        {
+          it: 'Officina Profumo-Farmaceutica di Santa Maria Novella: una delle farmacie storiche più antiche del mondo (1221), con sale affrescate e profumi botanici.',
+          en: 'Officina Profumo-Farmaceutica di Santa Maria Novella: one of the world’s oldest historic apothecaries (1221), with frescoed halls and botanical scents.',
+        },
+        {
+          it: 'Quartiere di Santo Spirito e San Frediano: botteghe di restauratori, mercatini domenicali e trattorie autentiche lontane dai flussi intorno al Duomo.',
+          en: 'Santo Spirito and San Frediano in Oltrarno: woodcarvers, weekend markets, and neighborhood trattorias beyond the Duomo crowds.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Siena e San Gimignano (1h15 in bus o treno): Piazza del Campo, il Duomo zebrato e le torri medievali affacciate sui vigneti del Chianti.',
+          en: 'Siena & San Gimignano (1h15 by bus or train): shell-shaped Piazza del Campo, striped marble cathedrals, and medieval hilltop towers.',
+        },
+        {
+          it: 'Fiesole o Lucca (20–75 min): antico anfiteatro romano sulle colline sopra Firenze a Fiesole, oppure la città cinta da mura ciclabili di Lucca.',
+          en: 'Fiesole or Lucca (20–75 min): a Roman hillside amphitheater just above Florence in Fiesole, or Lucca’s tree-lined, bikeable Renaissance walls.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Il centro storico è così compatto che non serve spendere quasi nulla in trasporti: cammina ovunque e goditi gratis Piazzale Michelangelo e il Giardino delle Rose.',
+          en: 'The historic core is so compact you barely need transit: walk everywhere and enjoy free panoramas from Piazzale Michelangelo and the Rose Garden.',
+        },
+        {
+          it: 'Pranza nei banchi del Mercato di Sant’Ambrogio (molto più locale ed economico rispetto ai locali affacciati su Piazza della Signoria).',
+          en: 'Eat lunch at Sant’Ambrogio Market’s neighborhood stalls—far more local and affordable than restaurants lining Piazza della Signoria.',
+        },
+        {
+          it: 'I musei statali come Uffizi e Accademia aprono gratuitamente la prima domenica del mese; in alternativa scegli i biglietti combinati ufficiali di 5 giorni.',
+          en: 'State museums including the Uffizi and Accademia open free on the first Sunday of the month, or save with the official 5-day PassePartout pass.',
+        },
+      ],
+      idealPaceNote: {
+        it: '3 giorni sono ideali per Firenze: una giornata per Duomo e Accademia, una per Uffizi, Piazza della Signoria e Ponte Vecchio, e la terza per Oltrarno, Palazzo Pitti e un tramonto lento a San Miniato.',
+        en: '3 days suit Florence beautifully: one day for the Duomo and Accademia, one for the Uffizi, Piazza della Signoria, and Ponte Vecchio, and a third for Oltrarno, Pitti Palace, and sunset at San Miniato.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip',
+        url: 'https://www.budgetyourtrip.com/italy/florence',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere viaggiatori: $81 budget, $192 comfort, $465 lusso USD/giorno (equivalenti a €76 / €180 / €436/giorno).',
+          en: 'Daily traveler benchmarks: $81 budget, $192 mid-range, $465 luxury USD/day (converted to €76 / €180 / €436/day).',
+        },
+      },
+      {
+        name: 'Numbeo',
+        url: 'https://www.numbeo.com/cost-of-living/in/Florence',
+        type: 'cost-of-living',
+        note: {
+          it: 'Prezzi medi locali per trattorie, caffetterie, trasporti urbani e spese quotidiane a Firenze.',
+          en: 'Local price benchmarks for trattorias, cafés, urban transit, and everyday expenses in Florence.',
+        },
+      },
+      {
+        name: 'Feel Florence',
+        url: 'https://www.feelflorence.it/en',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale di Firenze per musei, Firenze Card, itinerari ed eventi.',
+          en: 'Official Florence tourism portal covering museums, Firenze Card, itineraries, and events.',
+        },
+      },
+    ],
+  },
+  {
+    id: 'venice',
+    name: { it: 'Venezia', en: 'Venice' },
+    country: { it: 'Italia', en: 'Italy' },
+    countryIsoA3: 'ITA',
+    continent: 'europe',
+    zoneId: 'western-europe',
+    isCapital: false,
+    prominence: 'secondary',
+    coordinates: { lat: 45.4408, lng: 12.3155 },
+    idealDays: 3,
+    minDays: 2,
+    maxDays: 4,
+    bestMonths: [4, 5, 9, 10],
+    bestSeasonNote: {
+      it: 'Aprile, maggio, settembre e ottobre offrono luce cristallina sulla laguna, brezza piacevole e meno pressione turistica rispetto al pieno agosto o al Carnevale.',
+      en: 'April, May, September, and October deliver luminous lagoon light, pleasant breezes, and calmer calli than peak August or Carnival.',
+    },
+    vibes: ['architecture', 'culture', 'history', 'food'],
+    tagline: {
+      it: 'La Serenissima sospesa sull’acqua: palazzi gotici sul Canal Grande, calli silenziose all’alba e bacari tradizionali.',
+      en: 'La Serenissima floating on its lagoon: Gothic palazzi along the Grand Canal, hushed dawn alleys, and convivial bacari.',
+    },
+    overview: {
+      it: 'Costruita su oltre cento isole unite da quattrocento ponti e priva di automobili, Venezia regala un’esperienza urbana irripetibile. Oltre Piazza San Marco e Rialto, basta allontanarsi di due calli per scoprire sestieri autentici come Cannaregio, Dorsoduro e Castello.',
+      en: 'Built across more than a hundred car-free islands linked by four hundred bridges, Venice offers an urban atmosphere found nowhere else on Earth. Step two lanes away from St. Mark’s and Rialto to discover serene neighborhoods like Cannaregio, Dorsoduro, and Castello.',
+    },
+    accentColor: '#0284c7',
+    dailyCostsEur: {
+      budget: { accommodation: 50, food: 27, transport: 11, activities: 13, extras: 7 },
+      comfort: { accommodation: 148, food: 65, transport: 20, activities: 28, extras: 15 },
+      luxury: { accommodation: 435, food: 155, transport: 48, activities: 53, extras: 30 },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Piazza San Marco, Basilica e Palazzo Ducale', en: 'St. Mark’s Square, Basilica & Doge’s Palace' },
+        description: {
+          it: 'I mosaici dorati bizantini della Basilica di San Marco e le fastose sale del potere della Repubblica di Venezia, collegate al Ponte dei Sospiri.',
+          en: 'The shimmering Byzantine gold mosaics of St. Mark’s Basilica and the opulent Gothic halls of the Venetian Republic, linked to the Bridge of Sighs.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 33,
+        category: { it: 'Patrimonio UNESCO', en: 'UNESCO Heritage' },
+      },
+      {
+        name: { it: 'Canal Grande e Ponte di Rialto', en: 'Grand Canal & Rialto Bridge' },
+        description: {
+          it: 'La via d’acqua più spettacolare del mondo, fiancheggiata da cinque secoli di palazzi nobiliari, con lo storico mercato del pesce e della frutta a Rialto.',
+          en: 'The world’s most storied waterway lined with five centuries of noble palazzi, anchored by the lively morning produce and fish market at Rialto.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 10,
+        category: { it: 'Icona', en: 'Landmark' },
+      },
+      {
+        name: { it: 'Gallerie dell’Accademia o Collezione Peggy Guggenheim', en: 'Gallerie dell’Accademia & Peggy Guggenheim Collection' },
+        description: {
+          it: 'I grandi maestri veneti (Tiziano, Tintoretto, Veronese) oppure il palazzo incompiuto sul Canal Grande dedicato all’arte moderna del Novecento.',
+          en: 'Venetian Renaissance giants (Titian, Tintoretto, Veronese) alongside a canal-front palazzo filled with 20th-century modern masterpieces.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 16,
+        category: { it: 'Arte & Musei', en: 'Art & Museums' },
+      },
+      {
+        name: { it: 'Isole della Laguna: Murano e Burano', en: 'Lagoon Islands: Murano & Burano' },
+        description: {
+          it: 'Le fornaci secolari dei maestri vetrai di Murano e i canali dalle case dai colori accesi e merletti artigianali dell’isola di Burano.',
+          en: 'Centuries-old glassblowing workshops on Murano paired with Burano’s rainbow-painted fishermen’s houses and handmade lace.',
+        },
+        durationHours: 4.5,
+        estimatedCostEur: 25,
+        category: { it: 'Laguna & Artigianato', en: 'Lagoon & Crafts' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Cicchetti e Ombra di Vino nei Bacari', en: 'Cicchetti & Ombra Wine in Historic Bacari' },
+        description: {
+          it: 'Il vero rito gastronomico veneziano: crostini con baccalà mantecato, sarde in saor e polpette gustati al bancone con un bicchiere di vino o Spritz al Select.',
+          en: 'Venice’s signature social ritual: bite-sized crostini topped with whipped salt cod or sweet-and-sour sardines, paired with a glass of wine or Select Spritz.',
+        },
+        avgPriceEur: 12,
+        whereToTry: { it: 'Cantina Do Mori, All’Arco (Rialto) o Fondamenta della Misericordia', en: 'Cantina Do Mori, All’Arco (Rialto), or Fondamenta della Misericordia' },
+      },
+      {
+        dish: { it: 'Bigoli in Salsa o Risotto al Nero di Seppia', en: 'Bigoli in Salsa or Squid-Ink Risotto' },
+        description: {
+          it: 'Pasta spessa di grano tenero con cipolla stufata e acciughe salate, oppure risotto cremoso e intenso al nero di seppia pescata in laguna.',
+          en: 'Thick Venetian pasta tossed in sweet caramelized onions and salted anchovies, or rich jet-black risotto made with lagoon cuttlefish.',
+        },
+        avgPriceEur: 20,
+        whereToTry: { it: 'Osteria alle Testiere, Osteria Ca’ d’Oro alla Vedova o Dorsoduro', en: 'Osteria alle Testiere, Ca’ d’Oro alla Vedova, or Dorsoduro osterias' },
+      },
+      {
+        dish: { it: 'Tramezzino Veneziano & Buranelli', en: 'Venetian Tramezzino & Buranelli Biscuits' },
+        description: {
+          it: 'Soffice panino triangolare generosamente farcito di gamberetti, carciofi o tonno per una pausa veloce, e biscotti al burro a forma di S tipici di Burano.',
+          en: 'Plump, pillowy crustless sandwiches packed with shrimp, artichokes, or tuna for a quick break, plus buttery S-shaped cookies from Burano.',
+        },
+        avgPriceEur: 6,
+        whereToTry: { it: 'Bar alla Toletta (Dorsoduro), Pasticceria Tonolo o Rizzardini', en: 'Bar alla Toletta (Dorsoduro), Pasticceria Tonolo, or Rizzardini' },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'A Venezia il ritmo è dettato dall’acqua e dai passi: una città fragile e raffinata che rivela la sua anima più autentica al mattino presto e dopo il tramonto.',
+        en: 'Venice moves at the pace of footsteps and tides—a delicate, poetic city that reveals its truest soul at dawn and after evening ferries depart.',
+      },
+      customs: [
+        {
+          it: 'Verifica prima di partire se le tue date prevedono il contributo d’accesso giornaliero per i visitatori in giornata (chi pernotta in struttura paga la tassa di soggiorno ed è esente, ma deve registrarsi).',
+          en: 'Check before arrival whether your dates fall under Venice’s day-tripper access fee (overnight guests are exempt via hotel city tax, though registration still applies).',
+        },
+        {
+          it: 'Non tuffarti nei canali, non fare picnic sui ponti o gradini e porta valigie leggere con ruote silenziose: i ponti hanno centinaia di gradini.',
+          en: 'Never swim in canals or picnic on bridges and church steps, and pack light—crossing Venice’s stone bridges means plenty of stairs.',
+        },
+        {
+          it: 'Per attraversare il Canal Grande con 2 € come fanno i veneziani usa i traghetti in gondola (stazi di Santa Sofia, San Tomà, Dogana) stando in piedi o seduto.',
+          en: 'Cross the Grand Canal like a local for ~2 € aboard a standing-room traghetto ferry gondola at Santa Sofia, San Tomà, or Dogana.',
+        },
+      ],
+      phrase: {
+        local: 'Un’ombra de vin e do cicchetti, grassie!',
+        pronunciation: 'oon OHM-brah deh veen eh doh cheek-KEHT-tee, GRAHS-syeh',
+        meaning: { it: 'Un bicchiere di vino e due cicchetti, grazie! (in veneziano)', en: 'A small glass of wine and two cicchetti, thank you! (Venetian dialect)' },
+      },
+      localCurrency: 'EUR (€)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Ghetto Ebraico di Venezia (Cannaregio): il primo ghetto della storia (1516), con sinagoghe storiche, librerie e campi silenziosi affacciati sui canali.',
+          en: 'Venice’s Historic Jewish Ghetto (Cannaregio): the world’s first ghetto (1516), home to tucked-away synagogues, bakeries, and quiet canalside squares.',
+        },
+        {
+          it: 'Scala Contarini del Bovolo e Libreria Acqua Alta: una raffinata chiocciola tardo-gotica nascosta vicino a Campo Manin e una libreria stravagante con libri stipati in una gondola.',
+          en: 'Scala Contarini del Bovolo & Libreria Acqua Alta: a hidden spiral Renaissance staircase tucked off Campo Manin and an eccentric bookshop stacking volumes in a gondola.',
+        },
+        {
+          it: 'Isola di San Giorgio Maggiore e Castello (Via Garibaldi): sali sul campanile di fronte a San Marco senza folle per la vista più iconica sul Bacino.',
+          en: 'San Giorgio Maggiore & Castello (Via Garibaldi): ride the elevator up the bell tower across from St. Mark’s for crowd-free panoramic views.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Torcello e Mazzorbo (50 min in vaporetto): l’isola più antica della laguna, quasi disabitata, con i mosaici bizantini della Cattedrale di Santa Maria Assunta.',
+          en: 'Torcello & Mazzorbo (50 min by vaporetto): the lagoon’s tranquil, nearly deserted founding island with extraordinary 7th-century Byzantine mosaics.',
+        },
+        {
+          it: 'Padova o Verona (30–70 min in treno da Santa Lucia): la Cappella degli Scrovegni di Giotto a Padova, oppure l’Arena romana e i ponti sull’Adige a Verona.',
+          en: 'Padua or Verona (30–70 min by train from Santa Lucia): Giotto’s luminous Scrovegni Chapel in Padua, or Verona’s Roman amphitheater and riverside lanes.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Il singolo biglietto del vaporetto costa 9,50 €, quindi acquista il pass ACTV 24h/48h/72h se prevedi di visitare Murano, Burano e percorrere il Canal Grande (Linea 1).',
+          en: 'A single vaporetto ride costs 9.50 €, so buy a 24h/48h/72h ACTV pass whenever you plan to cruise the Grand Canal (Line 1) and visit Murano/Burano.',
+        },
+        {
+          it: 'Pranza facendo un giro di bacari tra Cannaregio e Rialto (cicchetti a 2–3 € l’uno) e bevi dalle fontanelle pubbliche di acqua fresca sparse nei campi.',
+          en: 'Turn lunch into a bacaro crawl in Cannaregio or Rialto (cicchetti run 2–3 € each) and refill bottles at free public drinking fountains in the squares.',
+        },
+        {
+          it: 'Dormire a Mestre o Marghera (10 min di treno da Venezia Santa Lucia) abbatte sensibilmente il costo dell’alloggio in alta stagione.',
+          en: 'Staying near Venice Mestre station (a 10-minute train ride into Santa Lucia) can cut accommodation costs sharply during peak months.',
+        },
+      ],
+      idealPaceNote: {
+        it: '3 giorni sono essenziali per andare oltre la Venezia “mordi e fuggi”: una giornata tra San Marco e Rialto, una tra Dorsoduro, Cannaregio e i musei, e una terza dedicata alla laguna tra Murano, Burano e Torcello.',
+        en: '3 days transform Venice from a rushed day-trip into pure magic: one day for St. Mark’s and Rialto, one for Dorsoduro, Cannaregio, and art museums, and a third gliding out to Murano, Burano, and Torcello.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip',
+        url: 'https://www.budgetyourtrip.com/italy/venice',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere viaggiatori: $118 budget, $302 comfort, $787 lusso USD/giorno (convertiti a ~1 EUR = 1,09 USD).',
+          en: 'Daily traveler benchmarks: $118 budget, $302 mid-range, $787 luxury USD/day (converted at ~1 EUR = 1.09 USD).',
+        },
+      },
+      {
+        name: 'Numbeo',
+        url: 'https://www.numbeo.com/cost-of-living/in/Venice',
+        type: 'cost-of-living',
+        note: {
+          it: 'Riferimenti locali sui prezzi di ristorazione, trasporti lagunari ACTV e spese quotidiane.',
+          en: 'Local cost-of-living data for Venetian dining, ACTV lagoon transit, and everyday expenses.',
+        },
+      },
+      {
+        name: 'Venezia Unica',
+        url: 'https://www.veneziaunica.it/en',
+        type: 'official',
+        note: {
+          it: 'Portale ufficiale della Città di Venezia per pass trasporti ACTV, musei civici e accessi.',
+          en: 'Official City of Venice portal for ACTV water-bus passes, civic museums, and visitor info.',
+        },
+      },
+    ],
+  },
+  {
+    id: 'vienna',
+    name: { it: 'Vienna', en: 'Vienna' },
+    country: { it: 'Austria', en: 'Austria' },
+    countryIsoA3: 'AUT',
+    continent: 'europe',
+    zoneId: 'western-europe',
+    isCapital: true,
+    prominence: 'secondary',
+    coordinates: { lat: 48.2082, lng: 16.3738 },
+    idealDays: 4,
+    minDays: 3,
+    maxDays: 5,
+    bestMonths: [4, 5, 6, 9, 10, 12],
+    bestSeasonNote: {
+      it: 'Primavera e inizio autunno esaltano i giardini imperiali e i vigneti sulle colline; dicembre trasforma le piazze in incantevoli mercatini di Natale.',
+      en: 'Spring and early autumn bring blooming imperial gardens and lively hillside wine taverns, while December fills the grand squares with Christmas markets.',
+    },
+    vibes: ['culture', 'architecture', 'history', 'food'],
+    tagline: {
+      it: 'Sfarzo asburgico, musica classica immortale, caffè letterari UNESCO e una qualità della vita tra le più alte al mondo.',
+      en: 'Habsburg imperial splendor, timeless classical music, UNESCO-listed coffeehouses, and one of the highest qualities of life on Earth.',
+    },
+    overview: {
+      it: 'Capitale della musica di Mozart, Beethoven e Mahler, Vienna unisce maestosi palazzi barocchi e collezioni d’arte enciclopediche lungo la Ringstraße a una città sorprendentemente verde, sicura, efficientissima nei trasporti e ricca di osterie vinicole (Heuriger) ai margini del Bosco Viennese.',
+      en: 'Musical home of Mozart, Beethoven, and Mahler, Vienna pairs opulent Baroque palaces and encyclopedic museums along the Ringstraße with spotless public transit, sprawling parks, and rustic vineyard taverns (Heuriger) right inside city limits.',
+    },
+    accentColor: '#eab308',
+    dailyCostsEur: {
+      budget: { accommodation: 30, food: 18, transport: 6, activities: 10, extras: 4 },
+      comfort: { accommodation: 94, food: 42, transport: 11, activities: 21, extras: 9 },
+      luxury: { accommodation: 284, food: 104, transport: 26, activities: 42, extras: 20 },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Castello di Schönbrunn e Giardini Imperiali', en: 'Schönbrunn Palace & Imperial Gardens' },
+        description: {
+          it: 'La residenza estiva rococò degli Asburgo con oltre 1.400 stanze, la spettacolare Gloriette panoramica e il parco labirintico patrimonio UNESCO.',
+          en: 'The Habsburgs’ Rococo summer palace boasting 1,441 rooms, formal terraced gardens, and the hilltop Gloriette overlooking Vienna.',
+        },
+        durationHours: 4,
+        estimatedCostEur: 32,
+        category: { it: 'Palazzo Imperiale', en: 'Imperial Palace' },
+      },
+      {
+        name: { it: 'Palazzo del Belvedere (Il Bacio di Klimt)', en: 'Belvedere Palace (Klimt’s The Kiss)' },
+        description: {
+          it: 'Due gioielli barocchi uniti da giardini a terrazze che custodiscono la più importante raccolta al mondo di Gustav Klimt insieme a Schiele e Kokoschka.',
+          en: 'Twin Baroque palaces joined by sculpted gardens, housing the world’s largest collection of Gustav Klimt alongside Egon Schiele.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 18,
+        category: { it: 'Arte & Architettura', en: 'Art & Architecture' },
+      },
+      {
+        name: { it: 'Kunsthistorisches Museum e Hofburg', en: 'Kunsthistorisches Museum & Hofburg Palace' },
+        description: {
+          it: 'Il palazzo invernale imperiale e il monumentale museo di belle arti con opere di Bruegel, Vermeer, Caravaggio e Raffaello sotto cupole affrescate.',
+          en: 'The sprawling imperial winter palace paired with Vienna’s grand Fine Arts Museum, starring Bruegel, Vermeer, Caravaggio, and Raphael.',
+        },
+        durationHours: 4,
+        estimatedCostEur: 21,
+        category: { it: 'Museo & Storia', en: 'Museum & History' },
+      },
+      {
+        name: { it: 'Duomo di Santo Stefano, Ringstraße e Staatsoper', en: 'St. Stephen’s Cathedral, Ringstraße & State Opera' },
+        description: {
+          it: 'Il tetto policromo a rombi di Stephansdom nel cuore pedonale, seguito dal viale monumentale e da un concerto o tour alla leggendaria Opera di Stato.',
+          en: 'The patterned tiled roof of St. Stephen’s Cathedral in the pedestrian core, followed by the grand Ringstraße boulevard and the Vienna State Opera.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 15,
+        category: { it: 'Musica & Centro', en: 'Music & Old Town' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Wiener Schnitzel & Erdäpfelsalat', en: 'Wiener Schnitzel & Austrian Potato Salad' },
+        description: {
+          it: 'Sottilissima cotoletta di vitello impanata e fritta fino a diventare dorata e croccante, accompagnata da insalata tiepida di patate all’aceto e limone.',
+          en: 'Paper-thin breaded veal cutlet fried to crisp golden perfection and served with tangy warm Austrian potato salad and lemon.',
+        },
+        avgPriceEur: 22,
+        whereToTry: { it: 'Figlmüller, Gasthaus Pöschl o Meissl & Schadn', en: 'Figlmüller, Gasthaus Pöschl, or Meissl & Schadn' },
+      },
+      {
+        dish: { it: 'Melange, Sachertorte o Apfelstrudel in Kaffeehaus', en: 'Melange Coffee, Sachertorte or Apfelstrudel' },
+        description: {
+          it: 'Il rito dei caffè storici viennesi: caffè cremoso servito su vassoio d’argento con bicchiere d’acqua e una fetta di torta al cioccolato o strudel caldo.',
+          en: 'Vienna’s cherished coffeehouse ritual: frothy Melange served on a silver tray with water alongside rich chocolate Sachertorte or warm apple strudel.',
+        },
+        avgPriceEur: 11,
+        whereToTry: { it: 'Café Sperl, Café Hawelka, Café Central o Demel', en: 'Café Sperl, Café Hawelka, Café Central, or Demel' },
+      },
+      {
+        dish: { it: 'Käsekrainer al Würstelstand & Vino in Heuriger', en: 'Käsekrainer Sausage Stand & Heuriger Wine' },
+        description: {
+          it: 'Lo street food più amato a ogni ora — salsiccia ripiena di formaggio fuso con senape e rafano — oppure tagliere rustico con vino bianco giovane tra i vigneti.',
+          en: 'Vienna’s iconic late-night snack—cheese-stuffed grilled sausage with mustard and horseradish—or rustic platters with crisp local white wine in a vineyard tavern.',
+        },
+        avgPriceEur: 9,
+        whereToTry: { it: 'Bitzinger (davanti all’Albertina) o gli Heuriger di Grinzing/Stammersdorf', en: 'Bitzinger (by the Albertina) or hillside Heuriger in Grinzing/Stammersdorf' },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Vienna coltiva un’eleganza rilassata: la cultura dei caffè è patrimonio immateriale UNESCO e la musica dal vivo è accessibile a tutte le tasche, dai grandi teatri ai piccoli circoli.',
+        en: 'Vienna balances imperial polish with cozy Gemütlichkeit: its coffeehouse culture is UNESCO-protected and world-class concerts remain accessible to everyone.',
+      },
+      customs: [
+        {
+          it: 'Nei caffè tradizionali puoi restare per ore a leggere un giornale o scrivere dopo aver ordinato un solo caffè: non verrai mai messo sotto pressione per liberare il tavolo.',
+          en: 'In traditional Viennese coffeehouses you are welcome to linger for hours over a single coffee and a newspaper without ever being rushed.',
+        },
+        {
+          it: 'Alla Staatsoper e al Musikverein esistono biglietti in piedi (“Stehplätze”) a 10–18 € venduti poco prima dello spettacolo: il segreto dei melomani viennesi.',
+          en: 'Both the State Opera and Musikverein sell standing-room tickets (“Stehplätze”) for ~10–18 € shortly before curtain—a beloved local tradition.',
+        },
+        {
+          it: 'I negozi al dettaglio (inclusi molti supermercati) sono chiusi la domenica: organizza gli acquisti entro sabato sera, tranne nelle stazioni ferroviarie principali.',
+          en: 'Most retail shops and supermarkets close on Sundays; plan grocery runs by Saturday evening (major train stations remain open).',
+        },
+      ],
+      phrase: {
+        local: 'Grüß Gott — Eine Melange, bitte!',
+        pronunciation: 'groos goht — EYE-nuh meh-LAHN-zhuh, BIH-tuh',
+        meaning: { it: 'Buongiorno (saluto austriaco) — Una Melange, per favore!', en: 'Good day (Austrian greeting) — One Melange coffee, please!' },
+      },
+      localCurrency: 'EUR (€)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'MuseumsQuartier e quartiere Neubau (7° distretto): cortili barocchi trasformati in salotto creativo all’aperto tra musei moderni, design e bistrot indipendenti.',
+          en: 'MuseumsQuartier & Neubau (7th District): former imperial stables reborn as Vienna’s open-air creative courtyard surrounded by indie boutiques and bistros.',
+        },
+        {
+          it: 'Passeggiata tra i vigneti del Kahlenberg fino a Grinzing o Nussdorf: sentieri panoramici sul Danubio raggiungibili direttamente in tram urbano.',
+          en: 'Kahlenberg vineyard walk down to Grinzing or Nussdorf: scenic trails overlooking the Danube and city skyline, easily reached by city tram.',
+        },
+        {
+          it: 'Hundertwasserhaus e Kunst Haus Wien: architetture visionarie, facciate colorate senza linee rette e alberi che crescono direttamente dalle finestre.',
+          en: 'Hundertwasserhaus & Kunst Haus Wien: whimsical, colorful organic architecture without straight lines, where trees sprout right out of balconies.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Bratislava (1 ora in treno o catamarano sul Danubio): la capitale slovacca con il centro storico compatto e il castello bianco sul fiume, perfetta per mezza giornata.',
+          en: 'Bratislava (1 hr by train or Danube hydrofoil): Slovakia’s compact, charming capital and hilltop castle make an effortless cross-border day trip.',
+        },
+        {
+          it: 'Valle della Wachau — Melk e Dürnstein (1h15 in treno): abbazia benedettina barocca affacciata sul Danubio, vigneti terrazzati e borghi medievali.',
+          en: 'Wachau Valley — Melk & Dürnstein (1h15 by train): a golden Baroque abbey perched above the Danube, terraced Riesling vineyards, and medieval towns.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Acquista un abbonamento Wiener Linien 48h o 72h (~14–17 €): metro, tram e bus funzionano con puntualità impeccabile fino a tarda notte.',
+          en: 'Grab a 48h or 72h Wiener Linien transit pass (~14–17 €): Vienna’s spotless U-Bahn, trams, and buses reach every corner smoothly.',
+        },
+        {
+          it: 'Sfrutta i biglietti in piedi alla Staatsoper, visita gratis il parco di Schönbrunn e la chiesa barocca di Karlskirche dall’esterno, e pranza al mercato Naschmarkt o con i menu feriali (“Mittagsmenü”).',
+          en: 'Use standing-room opera tickets, stroll Schönbrunn’s vast gardens for free, and eat affordable weekday “Mittagsmenü” lunches or Würstelstand bites.',
+        },
+        {
+          it: 'Molti musei (tra cui Wien Museum su Karlsplatz) offrono la collezione permanente gratuita o l’ingresso libero la prima domenica del mese.',
+          en: 'Several top museums—including the newly renovated Wien Museum on Karlsplatz—offer free permanent exhibitions or free first-Sunday admission.',
+        },
+      ],
+      idealPaceNote: {
+        it: '4 giorni offrono a Vienna il respiro che merita: una giornata per il centro storico e Hofburg, una per Schönbrunn, una tra Belvedere e Kunsthistorisches Museum e la quarta per il Danubio, i vigneti o una gita a Bratislava.',
+        en: '4 days give Vienna its ideal rhythm: one day for the historic core and Hofburg, one for Schönbrunn, one for the Belvedere and Kunsthistorisches Museum, and a fourth for hillside wine taverns or a quick Danube trip to Bratislava.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip',
+        url: 'https://www.budgetyourtrip.com/austria/vienna',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere viaggiatori: $72 budget, $189 comfort, $509 lusso USD/giorno (equivalenti a €68 / €177 / €476/giorno).',
+          en: 'Daily traveler benchmarks: $72 budget, $189 mid-range, $509 luxury USD/day (converted to €68 / €177 / €476/day).',
+        },
+      },
+      {
+        name: 'Numbeo',
+        url: 'https://www.numbeo.com/cost-of-living/in/Vienna',
+        type: 'cost-of-living',
+        note: {
+          it: 'Indice locale del costo della vita per ristorazione, Kaffeehaus e trasporti Wiener Linien.',
+          en: 'Local cost-of-living figures for dining, coffeehouses, and Wiener Linien public transit.',
+        },
+      },
+      {
+        name: 'Vienna Tourist Board',
+        url: 'https://www.wien.info/en',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale di Vienna per musei, concerti, Vienna City Card ed eventi.',
+          en: 'Official Vienna visitor portal covering museums, concerts, Vienna City Card, and seasonal events.',
+        },
+      },
+    ],
+  },
+  {
+    id: 'porto',
+    name: { it: 'Porto', en: 'Porto' },
+    country: { it: 'Portogallo', en: 'Portugal' },
+    countryIsoA3: 'PRT',
+    continent: 'europe',
+    zoneId: 'western-europe',
+    isCapital: false,
+    prominence: 'secondary',
+    coordinates: { lat: 41.1579, lng: -8.6291 },
+    idealDays: 3,
+    minDays: 2,
+    maxDays: 4,
+    bestMonths: [5, 6, 9, 10],
+    bestSeasonNote: {
+      it: 'Maggio, giugno, settembre e ottobre portano giornate soleggiate sul Douro, vendemmia in autunno e temperature miti per passeggiare su e giù tra i belvedere.',
+      en: 'May, June, September, and October bring bright Atlantic sun along the Douro, autumn harvest energy, and mild weather for climbing the city’s steep lanes.',
+    },
+    vibes: ['food', 'culture', 'architecture', 'history'],
+    tagline: {
+      it: 'Case colorate aggrappate sul Douro, azulejos blu cobalto, cantine di vino Porto e tramonti dal Ponte Dom Luís I.',
+      en: 'Pastel riverfront houses stacked above the Douro, cobalt-blue azulejos, historic port wine lodges, and golden sunsets from Dom Luís I Bridge.',
+    },
+    overview: {
+      it: 'Più raccolta, verace e granitica rispetto a Lisbona, Porto seduce con il suo centro storico UNESCO che precipita verso il fiume Douro. Tra chiese rivestite di piastrelle dipinte a mano, librerie neogotiche, cantine secolari a Vila Nova de Gaia e cucina sostanziosa del nord, è una delle fughe europee più appaganti.',
+      en: 'More intimate and granite-hewn than Lisbon, Porto enchants with a UNESCO-listed historic core tumbling down to the Douro River. Between hand-painted tile churches, ornate bookshops, historic port cellars in Vila Nova de Gaia, and hearty northern cooking, it is one of Europe’s most rewarding city breaks.',
+    },
+    accentColor: '#2563eb',
+    dailyCostsEur: {
+      budget: { accommodation: 30, food: 19, transport: 5, activities: 9, extras: 4 },
+      comfort: { accommodation: 84, food: 40, transport: 9, activities: 18, extras: 9 },
+      luxury: { accommodation: 228, food: 86, transport: 22, activities: 33, extras: 18 },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Quartiere Ribeira e Ponte Dom Luís I', en: 'Ribeira District & Dom Luís I Bridge' },
+        description: {
+          it: 'Il dedalo medievale di facciate ocra e rosse affacciato sul Douro, dominato dall’iconico ponte in ferro a due livelli progettato dalla scuola di Eiffel.',
+          en: 'The medieval waterfront tangle of ochre and terracotta facades crowned by the iconic double-deck iron arch bridge linking Porto to Gaia.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 0,
+        category: { it: 'Patrimonio UNESCO', en: 'UNESCO Heritage' },
+      },
+      {
+        name: { it: 'Stazione di São Bento e Torre dos Clérigos', en: 'São Bento Station & Clérigos Tower' },
+        description: {
+          it: 'Un atrio ferroviario rivestito da 20.000 azulejos bianchi e blu che narrano la storia del Portogallo, seguito dal campanile barocco con vista a 360°.',
+          en: 'A grand railway vestibule lined with 20,000 cobalt-blue azulejos depicting Portuguese history, paired with the Baroque bell tower’s panoramic views.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 8,
+        category: { it: 'Architettura', en: 'Architecture' },
+      },
+      {
+        name: { it: 'Cantine di Vino Porto a Vila Nova de Gaia', en: 'Port Wine Cellars in Vila Nova de Gaia' },
+        description: {
+          it: 'Attraversa il ponte per visitare le storiche cantine di invecchiamento (Taylor’s, Graham’s, Sandeman o Ferreira) e degustare Tawny e Ruby affacciati sullo skyline.',
+          en: 'Cross the river to tour centuries-old port aging lodges (Taylor’s, Graham’s, Ferreira) and taste vintage Ruby and Tawny facing Porto’s skyline.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 22,
+        category: { it: 'Enogastronomia', en: 'Wine & Culture' },
+      },
+      {
+        name: { it: 'Palácio da Bolsa, Chiesa di São Francisco e Livraria Lello', en: 'Palácio da Bolsa, São Francisco Church & Livraria Lello' },
+        description: {
+          it: 'Il sontuoso Salone Arabo neomoresco, gli stucchi dorati barocchi di São Francisco e una delle librerie neogotiche più scenografiche d’Europa.',
+          en: 'The glittering Moorish Revival Arab Room, gold-drenched Baroque carvings inside São Francisco, and one of Europe’s most theatrical historic bookshops.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 28,
+        category: { it: 'Storia & Arte', en: 'History & Art' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Francesinha & Bifana alla Portuense', en: 'Francesinha & Porto-Style Bifana' },
+        description: {
+          it: 'Il piatto più celebre e opulento di Porto: toast multistrato con bistecca, salsiccia, formaggio fuso e salsa calda alla birra e pomodoro, servito con patatine.',
+          en: 'Porto’s legendary indulgent comfort dish: a layered steak-and-sausage sandwich blanketed in melted cheese and warm beer-tomato sauce with fries.',
+        },
+        avgPriceEur: 13,
+        whereToTry: { it: 'Café Santiago, Brasão Aliados o Conga (per la bifana piccante)', en: 'Café Santiago, Brasão Aliados, or Conga (for spicy bifanas)' },
+      },
+      {
+        dish: { it: 'Polpo alla Lagareiro & Baccalà di Mercato', en: 'Polvo à Lagareiro & Traditional Bacalhau' },
+        description: {
+          it: 'Polpo tenerissimo arrostito con olio extravergine, aglio e patate schiacciate, affiancato dalle mille ricette del nord per il baccalà.',
+          en: 'Tender roasted octopus bathed in fragrant olive oil and garlic with crushed potatoes, alongside northern Portugal’s endless salt-cod classics.',
+        },
+        avgPriceEur: 17,
+        whereToTry: { it: 'Taberna dos Mercadores, Adega São Nicolau o Casa Guedes', en: 'Taberna dos Mercadores, Adega São Nicolau, or Casa Guedes' },
+      },
+      {
+        dish: { it: 'Pastel de Nata, Bolinho de Bacalhau & Porto Tonic', en: 'Pastel de Nata, Cod Fritters & White Port Tonic' },
+        description: {
+          it: 'Crocchette di baccalà appena fritte al Mercato do Bolhão, sfoglie alla crema calde e l’aperitivo locale a base di Porto bianco secco, tonica e menta.',
+          en: 'Piping-hot salt-cod fritters at Bolhão Market, flaky custard tarts, and Porto’s refreshing signature aperitif of dry white port with tonic and mint.',
+        },
+        avgPriceEur: 6,
+        whereToTry: { it: 'Mercado do Bolhão, Fábrica da Nata o Manteigaria (Rua Alexandre Braga)', en: 'Mercado do Bolhão, Fábrica da Nata, or Manteigaria' },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Gli abitanti di Porto (“tripeiros”) sono schietti, generosi e fieri della propria identità operosa, delle cantine storiche e del legame con l’Atlantico.',
+        en: 'Locals (“tripeiros”) are warm, down-to-earth, and fiercely proud of their mercantile heritage, wine lodges, and wild Atlantic coastline.',
+      },
+      customs: [
+        {
+          it: 'A Porto il tramonto migliore si guarda dal Jardim do Morro o dal piazzale del Mosteiro da Serra do Pilar sul lato di Gaia, raggiungibili a piedi sul piano superiore del ponte.',
+          en: 'The city’s favorite sunset gathering happens at Jardim do Morro and Serra do Pilar Monastery on the Gaia side—walk across the bridge’s upper deck.',
+        },
+        {
+          it: 'Come nel resto del Portogallo, il couvert (pane, olive, formaggio) portato al tavolo si paga solo se lo consumi.',
+          en: 'As across Portugal, table appetizers (couvert) brought before ordering are optional—you only pay for items you touch.',
+        },
+        {
+          it: 'Per visitare Livraria Lello è necessario prenotare online un voucher d’ingresso a fascia oraria (il costo viene scalato se acquisti un libro).',
+          en: 'Entering Livraria Lello requires an online timed voucher in advance, whose cost is credited toward any book purchase inside.',
+        },
+      ],
+      phrase: {
+        local: 'Bom dia, um Porto tónico, por favor',
+        pronunciation: 'bohm DEE-ah, oom POHR-too TOH-nee-koo, pohr fah-VOHR',
+        meaning: { it: 'Buongiorno, un Porto tonic per favore', en: 'Good day, one white Port and tonic, please' },
+      },
+      localCurrency: 'EUR (€)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Foz do Douro e Tram 1 lungo il fiume fino all’oceano: passeggiate sul lungomare tra fari battuti dalle onde, caffè sul mare e spiagge atlantiche.',
+          en: 'Foz do Douro via historic Tram 1: follow the river mouth out to ocean lighthouses, breezy coastal cafés, and crashing Atlantic waves.',
+        },
+        {
+          it: 'Quartiere di Cedofeita e Rua Miguel Bombarda: gallerie d’arte contemporanea, cortili nascosti, vinili e caffè specialty lontano dai percorsi più turistici.',
+          en: 'Cedofeita & Rua Miguel Bombarda: contemporary art galleries, hidden garden cafés, vinyl shops, and indie eateries away from the riverfront crowds.',
+        },
+        {
+          it: 'Jardins do Palácio de Cristal: parco romantico a terrazze con pavoni liberi e scorci spettacolari sulle anse del fiume Douro verso l’Atlantico.',
+          en: 'Crystal Palace Gardens (Jardins do Palácio de Cristal): romantic terraced parkland with roaming peacocks and sweeping vistas down the Douro toward the sea.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Valle del Douro — Peso da Régua e Pinhão (2 ore in treno panoramico lungo il fiume): vigneti terrazzati UNESCO, quintas storiche e gite in barca.',
+          en: 'Douro Valley — Peso da Régua & Pinhão (2 hrs via scenic riverfront train): UNESCO terraced vineyards, hillside wine estates, and river cruises.',
+        },
+        {
+          it: 'Guimarães o Braga (1 ora in treno suburbano): il centro medievale dove nacque il Portogallo a Guimarães, o la scenografica scalinata barocca del Bom Jesus a Braga.',
+          en: 'Guimarães or Braga (1 hr by commuter train): Portugal’s medieval birthplace in Guimarães, or Braga’s dramatic Baroque sanctuary staircase at Bom Jesus.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Esplora la città a piedi (il centro è compatto) e usa la tessera Andante per la metro verso l’aeroporto o Matosinhos; evita la funicolare se hai gambe allenate.',
+          en: 'Walk the compact historic center and load an Andante card for metro rides from the airport or out to Matosinhos beach.',
+        },
+        {
+          it: 'Molti dei luoghi più iconici (Stazione di São Bento, Capela das Almas, Igreja do Carmo, Ponte Dom Luís I, Mercado do Bolhão) sono completamente gratuiti.',
+          en: 'Many of Porto’s signature sights—São Bento Station, tiled Capela das Almas, Dom Luís I Bridge, and Bolhão Market—are completely free.',
+        },
+        {
+          it: 'Per mangiare pesce alla brace di altissima qualità a prezzi locali, prendi la metro fino a Matosinhos dove i ristoranti cuociono direttamente sul marciapiede.',
+          en: 'For top-notch charcoal-grilled seafood at neighborhood prices, hop the metro to Matosinhos where restaurants grill fresh catch right on the street.',
+        },
+      ],
+      idealPaceNote: {
+        it: '3 giorni sono perfetti per Porto: due giornate piene tra Ribeira, Baixa, azulejos, cantine di Gaia e Foz do Douro, più un terzo giorno interamente dedicato ai vigneti della Valle del Douro o a Guimarães.',
+        en: '3 days fit Porto seamlessly: two unhurried days for Ribeira, Baixa’s tiled churches, Gaia’s port cellars, and Foz do Douro, plus a third day for a scenic Douro Valley or Guimarães excursion.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip',
+        url: 'https://www.budgetyourtrip.com/portugal/porto',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere viaggiatori: $72 budget, $171 comfort, $413 lusso USD/giorno (equivalenti a €67 / €160 / €387/giorno).',
+          en: 'Daily traveler benchmarks: $72 budget, $171 mid-range, $413 luxury USD/day (converted to €67 / €160 / €387/day).',
+        },
+      },
+      {
+        name: 'Numbeo',
+        url: 'https://www.numbeo.com/cost-of-living/in/Porto',
+        type: 'cost-of-living',
+        note: {
+          it: 'Riferimenti locali sui prezzi di tascas, trasporti Andante e costo della vita a Porto.',
+          en: 'Local price benchmarks for tascas, Andante transit fares, and daily expenses in Porto.',
+        },
+      },
+      {
+        name: 'Visit Porto',
+        url: 'https://visitporto.travel/en-GB',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale di Porto per Porto.Card, itinerari culturali e cantine.',
+          en: 'Official Porto tourism portal covering Porto.Card, cultural routes, and wine lodges.',
+        },
+      },
+    ],
+  },
+  {
+    id: 'seville',
+    name: { it: 'Siviglia', en: 'Seville' },
+    country: { it: 'Spagna', en: 'Spain' },
+    countryIsoA3: 'ESP',
+    continent: 'europe',
+    zoneId: 'western-europe',
+    isCapital: false,
+    prominence: 'secondary',
+    coordinates: { lat: 37.3891, lng: -5.9845 },
+    idealDays: 3,
+    minDays: 2,
+    maxDays: 4,
+    bestMonths: [3, 4, 5, 10, 11],
+    bestSeasonNote: {
+      it: 'La primavera (marzo-maggio) profuma di zagara d’arancio con giornate soleggiate perfette; l’autunno è mite e luminoso, mentre luglio-agosto superano spesso i 40 °C.',
+      en: 'Spring (March–May) fills the air with orange blossom and warm sunshine, and autumn stays balmy—avoid July–August when temperatures regularly top 40 °C.',
+    },
+    vibes: ['culture', 'history', 'food', 'architecture', 'nightlife'],
+    tagline: {
+      it: 'Cuore vibrante dell’Andalusia: palazzi mudéjar, cortili profumati d’arancio, flamenco appassionato e tapas a ogni angolo.',
+      en: 'Andalusia’s sun-drenched heart: Mudéjar palaces, orange-scented courtyards, soul-stirring flamenco, and endless tapas bars.',
+    },
+    overview: {
+      it: 'Città solare e teatrale attraversata dal Guadalquivir, Siviglia fonde l’eredità islamica e cristiana in capolavori come il Real Alcázar e la Giralda. La vita scorre all’aperto tra i vicoli bianchi di Santa Cruz, i bar di tapas di Triana e il ritmo magnetico delle chitarre flamenche.',
+      en: 'Sunlit and deeply theatrical along the Guadalquivir River, Seville fuses Moorish and Christian heritage in wonders like the Real Alcázar and La Giralda. Daily life unfolds outdoors across Santa Cruz’s whitewashed lanes, Triana’s tile-clad tapas bars, and intimate flamenco rooms.',
+    },
+    accentColor: '#d97706',
+    dailyCostsEur: {
+      budget: { accommodation: 24, food: 16, transport: 4, activities: 8, extras: 4 },
+      comfort: { accommodation: 80, food: 37, transport: 8, activities: 18, extras: 8 },
+      luxury: { accommodation: 278, food: 96, transport: 24, activities: 37, extras: 20 },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Real Alcázar di Siviglia', en: 'Real Alcázar of Seville' },
+        description: {
+          it: 'Il palazzo reale ancora in uso più antico d’Europa: un trionfo di archi mudéjar, azulejos scintillanti, cortili d’acqua e giardini esotici pieni di pavoni.',
+          en: 'Europe’s oldest royal palace still in use—an intoxicating symphony of Mudéjar arches, shimmering tilework, reflecting pools, and lush palace gardens.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 15,
+        category: { it: 'Patrimonio UNESCO', en: 'UNESCO Heritage' },
+      },
+      {
+        name: { it: 'Cattedrale di Siviglia e Torre della Giralda', en: 'Seville Cathedral & La Giralda' },
+        description: {
+          it: 'La più grande cattedrale gotica del mondo, con la tomba di Cristoforo Colombo e l’ex minareto almohade salibile tramite 35 rampe panoramiche.',
+          en: 'The world’s largest Gothic cathedral, housing Christopher Columbus’s tomb and the former Almohad minaret climbed via 35 sweeping ramps.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 13,
+        category: { it: 'Architettura & Storia', en: 'Architecture & History' },
+      },
+      {
+        name: { it: 'Plaza de España e Parco di María Luisa', en: 'Plaza de España & María Luisa Park' },
+        description: {
+          it: 'La grandiosa piazza semicircolare del 1929 con canali, ponti in ceramica e 48 alcove dedicate alle province spagnole, immersa in un parco ombreggiato.',
+          en: 'The sweeping 1929 semicircular plaza of ceramic bridges, rowing canals, and 48 tiled provincial alcoves set inside lush María Luisa Park.',
+        },
+        durationHours: 2,
+        estimatedCostEur: 0,
+        category: { it: 'Icona', en: 'Landmark' },
+      },
+      {
+        name: { it: 'Barrio de Santa Cruz, Triana e Spettacolo di Flamenco', en: 'Santa Cruz, Triana & Authentic Flamenco' },
+        description: {
+          it: 'L’antico quartiere ebraico di vicoli ombreggiati, il quartiere gitano e ceramista di Triana oltre il fiume e una serata intima in un tablao tradizionale.',
+          en: 'The jasmine-scented medieval lanes of Santa Cruz, Triana’s proud riverside pottery district, and an intimate live flamenco performance.',
+        },
+        durationHours: 4,
+        estimatedCostEur: 25,
+        category: { it: 'Cultura & Tradizione', en: 'Culture & Tradition' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Tapas Sivigliane: Salmorejo, Espinacas con Garbanzos & Carrillada', en: 'Sevillian Tapas: Salmorejo, Spinach & Chickpeas & Braised Pork Cheeks' },
+        description: {
+          it: 'Crema fredda di pomodoro con prosciutto iberico, spinaci speziati con ceci di origine moresca e guancia di maiale iberico cotta lentamente nel vino Pedro Ximénez.',
+          en: 'Velvety chilled tomato salmorejo topped with Jamón Ibérico, Moorish-spiced spinach with chickpeas, and melt-in-the-mouth pork cheeks in sherry sauce.',
+        },
+        avgPriceEur: 14,
+        whereToTry: { it: 'El Rinconcillo (1670), Bodega Santa Cruz o Bar Las Golondrinas (Triana)', en: 'El Rinconcillo (est. 1670), Bodega Santa Cruz, or Las Golondrinas (Triana)' },
+      },
+      {
+        dish: { it: 'Jamón Ibérico de Bellota & Pescaito Frito', en: 'Jamón Ibérico de Bellota & Crispy Fried Fish' },
+        description: {
+          it: 'Prosciutto iberico tagliato a coltello al momento e cartocci leggeri di pesce azzurro e calamari fritti, serviti con birra ghiacciata o vino bianco Manzanilla.',
+          en: 'Hand-carved acorn-fed Iberian ham and feather-light paper cones of crispy fried anchovies and squid paired with ice-cold Manzanilla sherry.',
+        },
+        avgPriceEur: 15,
+        whereToTry: { it: 'Freiduría Puerta de la Carne, Casa Morales o Mercado de Triana', en: 'Freiduría Puerta de la Carne, Casa Morales, or Triana Market' },
+      },
+      {
+        dish: { it: 'Tostada con Tomate e Aceite o Churros con Chocolate', en: 'Andalusian Tostada or Morning Churros' },
+        description: {
+          it: 'La colazione classica andalusa su pane tostato caldo con olio extravergine e pomodoro grattugiato, oppure churros sottili e croccanti appena fritti.',
+          en: 'Andalusia’s beloved breakfast of warm toasted bread drizzled with olive oil and crushed tomato, or crisp freshly fried churros.',
+        },
+        avgPriceEur: 5,
+        whereToTry: { it: 'Bar El Comercio (churros) o caffetterie di Alameda de Hércules', en: 'Bar El Comercio (churros) or cafés around Alameda de Hércules' },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Siviglia celebra l’arte di vivere in strada (“ir de tapas”): si salta di bar in bar ordinando due piattini in piedi al bancone, tra conversazioni animate fino a mezzanotte.',
+        en: 'Seville perfected the art of street-level sociability (“ir de tapas”)—hopping between lively taverns for two small plates at a time well past midnight.',
+      },
+      customs: [
+        {
+          it: 'Gli orari seguono il sole del sud: pranzo tra le 14:00 e le 16:00, riposo pomeridiano nei piccoli negozi (14:30–17:30) e tapas serali dalle 20:30 in poi.',
+          en: 'Daily schedules follow the southern sun: lunch runs 2:00–4:00 PM, many small shops close for mid-afternoon siesta, and dinner kicks off after 8:30 PM.',
+        },
+        {
+          it: 'Prenota il Real Alcázar sul sito ufficiale con largo anticipo: i biglietti giornalieri sono contingentati e spesso esauriti già giorni prima.',
+          en: 'Reserve Real Alcázar tickets well ahead on the official website—daily entry slots are strictly capped and frequently sell out days in advance.',
+        },
+        {
+          it: 'Le arance che vedi sugli oltre 40.000 alberi lungo le strade sono arance amare ornamentali (usate per marmellate), non da mangiare direttamente dall’albero.',
+          en: 'The bright oranges hanging from Seville’s 40,000 street trees are bitter Seville oranges used for marmalade—never bite straight into one.',
+        },
+      ],
+      phrase: {
+        local: 'Una caña y dos tapas, por favor',
+        pronunciation: 'OO-nah KAH-nyah ee dohs TAH-pahs, pohr fah-BOHR',
+        meaning: { it: 'Una birra piccola alla spina e due tapas, per favore', en: 'A small draft beer and two tapas, please' },
+      },
+      localCurrency: 'EUR (€)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Casa de Pilatos e Palacio de las Dueñas: dimore nobiliari rinascimentali-mudéjar ricche di giardini silenziosi, azulejos e cortili fioriti senza le folle dell’Alcázar.',
+          en: 'Casa de Pilatos & Palacio de las Dueñas: enchanting Mudéjar-Renaissance noble mansions filled with tranquil tilework and courtyards without the Alcázar crowds.',
+        },
+        {
+          it: 'Setas de Sevilla (Metropol Parasol) al tramonto: la più grande struttura in legno al mondo con passerella ondulata sopra i tetti del centro storico.',
+          en: 'Setas de Sevilla (Metropol Parasol) at dusk: the world’s largest wooden structure offering a sinuous rooftop walkway glowing over the old town.',
+        },
+        {
+          it: 'Alameda de Hércules e Barrio de la Macarena: viale alberato bohémien punteggiato di caffè indipendenti, mercatini vintage e taverne contemporanee.',
+          en: 'Alameda de Hércules & Macarena district: a leafy, bohemian promenade packed with indie cafés, terrace bars, and contemporary tapas spots.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Córdoba (45 min in treno veloce AVE): la straordinaria Mezquita-Cattedrale con la sua foresta di archi bicolori e i patios fioriti della Judería.',
+          en: 'Córdoba (45 min via AVE high-speed train): the breathtaking Mezquita-Cathedral with its forest of striped arches and flower-filled Jewish Quarter patios.',
+        },
+        {
+          it: 'Cadice o Ronda (1h40–2h): l’antica città atlantica circondata dall’oceano a Cadice, oppure il vertiginoso ponte sul canyon di Ronda tra i pueblos blancos.',
+          en: 'Cádiz or Ronda (1h40–2h): Atlantic ocean breezes and golden light in ancient Cádiz, or Ronda’s dramatic stone bridge spanning a sheer gorge.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Ordina “tapas” (3–4,50 €) invece di “raciones” complete per assaggiare molti piatti spendendo poco; il lunedì pomeriggio il Real Alcázar offre ingressi gratuiti prenotabili online.',
+          en: 'Order individual “tapas” (3–4.50 €) rather than full “raciones” to sample widely on a budget, and watch for free Monday afternoon Alcázar slots online.',
+        },
+        {
+          it: 'Il centro di Siviglia è pianeggiante e compatto: muoviti a piedi o con le bici pubbliche Sevici risparmiando quasi interamente sui trasporti.',
+          en: 'Seville’s historic core is flat and wonderfully compact—walk everywhere or hop on Sevici city bikes to keep transit costs minimal.',
+        },
+        {
+          it: 'Plaza de España, Parco di María Luisa, il lungo Guadalquivir e le botteghe ceramiche di Triana sono completamente gratuiti e spettacolari.',
+          en: 'Plaza de España, María Luisa Park, riverside promenades, and Triana’s historic ceramic workshops cost nothing to enjoy.',
+        },
+      ],
+      idealPaceNote: {
+        it: '3 giorni sono la misura perfetta per Siviglia: una giornata per Alcázar, Cattedrale e Santa Cruz, una per Plaza de España, Triana e flamenco, e una terza per palazzi nascosti o una rapidissima gita in treno a Córdoba.',
+        en: '3 days are ideal for Seville: one day for the Alcázar, Cathedral, and Santa Cruz, one for Plaza de España, Triana, and live flamenco, and a third for hidden noble palaces or an easy 45-minute train trip to Córdoba.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip',
+        url: 'https://www.budgetyourtrip.com/spain/seville',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere viaggiatori: $59 budget, $162 comfort, $486 lusso USD/giorno (equivalenti a €56 / €151 / €455/giorno).',
+          en: 'Daily traveler benchmarks: $59 budget, $162 mid-range, $486 luxury USD/day (converted to €56 / €151 / €455/day).',
+        },
+      },
+      {
+        name: 'Numbeo',
+        url: 'https://www.numbeo.com/cost-of-living/in/Seville',
+        type: 'cost-of-living',
+        note: {
+          it: 'Prezzi medi locali per bar di tapas, ristorazione e trasporti urbani TUSSAM a Siviglia.',
+          en: 'Local cost-of-living benchmarks for tapas bars, dining, and TUSSAM transit in Seville.',
+        },
+      },
+      {
+        name: 'Visit Sevilla',
+        url: 'https://www.visitasevilla.es/en',
+        type: 'official',
+        note: {
+          it: 'Ente turistico ufficiale di Siviglia per monumenti, calendario flamenco e itinerari.',
+          en: 'Official Seville tourism board covering monuments, flamenco calendars, and visitor routes.',
+        },
+      },
+    ],
+  },
+  {
+    id: 'edinburgh',
+    name: { it: 'Edimburgo', en: 'Edinburgh' },
+    country: { it: 'Regno Unito', en: 'United Kingdom' },
+    countryIsoA3: 'GBR',
+    continent: 'europe',
+    zoneId: 'western-europe',
+    isCapital: false,
+    prominence: 'secondary',
+    coordinates: { lat: 55.9533, lng: -3.1883 },
+    idealDays: 3,
+    minDays: 2,
+    maxDays: 5,
+    bestMonths: [5, 6, 7, 8, 9],
+    bestSeasonNote: {
+      it: 'Da maggio a settembre le giornate scozzesi sono lunghissime e i parchi verdissimi; agosto ospita il celebre Fringe Festival (prenota con mesi di anticipo).',
+      en: 'May through September brings long Scottish daylight and lush green hills; August bursts with the world-famous Fringe Festival (book accommodation far ahead).',
+    },
+    vibes: ['history', 'architecture', 'culture', 'nature', 'nightlife'],
+    tagline: {
+      it: 'Un castello su una rupe vulcanica, vicoli medievali avvolti nella storia, pub con musica folk e sentieri panoramici nel cuore urbano.',
+      en: 'A fortress perched on volcanic rock, atmospheric medieval closes, candlelit folk-music pubs, and wild hilltop trails right in the city center.',
+    },
+    overview: {
+      it: 'Capitale della Scozia e patrimonio UNESCO, Edimburgo affascina per il contrasto scenografico tra la Old Town medievale verticale e la simmetria neoclassica georgiana della New Town. Circondata da colline verdi come Arthur’s Seat, unisce storia letteraria, musei gratuiti e calore nei pub storici.',
+      en: 'Scotland’s dramatic UNESCO-listed capital pairs the vertical medieval labyrinth of the Old Town with the crisp Georgian elegance of the New Town. Framed by wild hills like Arthur’s Seat, it blends deep literary lore, free national museums, and warm hearthside pub culture.',
+    },
+    accentColor: '#7c3aed',
+    dailyCostsEur: {
+      budget: { accommodation: 42, food: 23, transport: 7, activities: 11, extras: 6 },
+      comfort: { accommodation: 110, food: 50, transport: 12, activities: 24, extras: 11 },
+      luxury: { accommodation: 315, food: 116, transport: 30, activities: 44, extras: 22 },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Castello di Edimburgo e Royal Mile', en: 'Edinburgh Castle & The Royal Mile' },
+        description: {
+          it: 'La possente fortezza su Castle Rock che custodisce i Gioielli della Corona scozzese, collegata al Palazzo di Holyroodhouse dalla storica spina dorsale medievale.',
+          en: 'The iconic fortress atop volcanic Castle Rock guarding Scotland’s Crown Jewels, linked to Holyrood Palace by the storied medieval Royal Mile.',
+        },
+        durationHours: 4,
+        estimatedCostEur: 24,
+        category: { it: 'Storia Reale', en: 'Royal Heritage' },
+      },
+      {
+        name: { it: 'Arthur’s Seat e Calton Hill', en: 'Arthur’s Seat & Calton Hill' },
+        description: {
+          it: 'Due rilievi vulcanici spettacolari nel cuore della città: un’escursione accessibile di 45 minuti fino alla vetta di Arthur’s Seat e i monumenti neoclassici su Calton Hill.',
+          en: 'Two dramatic volcanic vantage points right inside the city: an invigorating 45-minute hike up Arthur’s Seat and sunset panoramas from Calton Hill.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 0,
+        category: { it: 'Natura & Panorami', en: 'Nature & Views' },
+      },
+      {
+        name: { it: 'National Museum of Scotland e Victoria Street', en: 'National Museum of Scotland & Victoria Street' },
+        description: {
+          it: 'Una luminosa galleria vittoriana gratuita dedicata a storia, scienza e cultura scozzese, a pochi passi dalla celebre via curva dalle facciate colorate.',
+          en: 'A soaring, free Victorian gallery celebrating Scottish history, design, and science, steps from the famously curved, rainbow-fronted Victoria Street.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 0,
+        category: { it: 'Museo Gratuito', en: 'Free Museum' },
+      },
+      {
+        name: { it: 'Dean Village, Water of Leith e New Town Georgiana', en: 'Dean Village, Water of Leith & Georgian New Town' },
+        description: {
+          it: 'Un antico borgo di mulini in pietra immerso nel verde lungo il fiume, collegato alle eleganti piazze e ai negozi indipendenti di Stockbridge.',
+          en: 'A storybook 19th-century stone milling village tucked into a wooded river gorge, linking effortlessly to Stockbridge’s Sunday market and Georgian crescents.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 0,
+        category: { it: 'Quartieri & Architettura', en: 'Districts & Architecture' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Haggis, Neeps & Tatties (anche in versione vegetariana)', en: 'Haggis, Neeps & Tatties (Traditional or Veggie)' },
+        description: {
+          it: 'Il piatto nazionale scozzese speziato servito con purè di rapa gialla, patate e salsa cremosa al whisky: sorprendentemente gustoso e disponibile anche vegetariano.',
+          en: 'Scotland’s warmly spiced national dish stacked with mashed turnip, buttery potatoes, and whisky-peppercorn sauce—with superb vegetarian versions everywhere.',
+        },
+        avgPriceEur: 18,
+        whereToTry: { it: 'Makars Mash Bar, Arcade Bar o The Scran & Scallie (Stockbridge)', en: 'Makars Mash Bar, Arcade Bar, or The Scran & Scallie (Stockbridge)' },
+      },
+      {
+        dish: { it: 'Cullen Skink & Frutti di Mare Scozzesi', en: 'Cullen Skink & Scottish Seafood' },
+        description: {
+          it: 'Vellutata calda e affumicata di eglefino, patate e porri, accompagnata da salmone selvatico, ostriche o cozze delle coste scozzesi.',
+          en: 'Smoky, comforting haddock, leek, and potato chowder paired with fresh Scottish salmon, langoustines, or mussels from northern waters.',
+        },
+        avgPriceEur: 22,
+        whereToTry: { it: 'Mussel Inn, Ondine o i bistrot del porto di Leith', en: 'Mussel Inn, Ondine, or waterfront bistros in Leith' },
+      },
+      {
+        dish: { it: 'Single Malt Whisky & Full Scottish Breakfast', en: 'Single Malt Whisky & Full Scottish Breakfast' },
+        description: {
+          it: 'Degustazione guidata tra le regioni del whisky (Islay, Speyside, Highlands) in un pub storico, e colazione scozzese con tattie scones e pane caldo.',
+          en: 'A dram tasting across Scotland’s whisky regions (Islay, Speyside, Highlands) in a timber-lined pub, plus hearty breakfasts with potato tattie scones.',
+        },
+        avgPriceEur: 14,
+        whereToTry: { it: 'The Bow Bar, Sandy Bell’s (folk dal vivo) o The Pantry (Stockbridge)', en: 'The Bow Bar, Sandy Bell’s (live folk music), or The Pantry (Stockbridge)' },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Edimburgo respira letteratura (da Walter Scott a Robert Louis Stevenson), umorismo asciutto e serate accoglienti animate da sessioni gratuite di musica folk scozzese nei pub.',
+        en: 'Edinburgh breathes literary history, dry Scottish wit, and welcoming evenings filled with free live fiddle-and-guitar folk sessions in neighborhood pubs.',
+      },
+      customs: [
+        {
+          it: 'Il meteo cambia rapidamente anche in estate (“quattro stagioni in un giorno”): porta sempre strati leggeri e una giacca antipioggia con cappuccio.',
+          en: 'Scottish weather shifts rapidly even in July (“four seasons in a day”)—always layer up and carry a compact waterproof jacket.',
+        },
+        {
+          it: 'La Scozia stampa le proprie banconote in sterline (valide in tutto il Regno Unito), ma quasi ogni esercizio, pub e bus Lothian accetta pagamenti contactless.',
+          en: 'Scotland issues its own sterling banknotes (legal across the UK), though nearly every café, pub, and Lothian bus accepts contactless tap-to-pay.',
+        },
+        {
+          it: 'Prenota il Castello di Edimburgo online prima di arrivare: i biglietti sul posto costano di più e spesso si esauriscono in giornata.',
+          en: 'Book Edinburgh Castle tickets online ahead of time—walk-up tickets cost more and frequently sell out by midday.',
+        },
+      ],
+      phrase: {
+        local: 'Slàinte mhath! — Cheers, pal',
+        pronunciation: 'SLAHN-juh vah',
+        meaning: { it: 'Alla salute! (in gaelico scozzese) — Grazie amico', en: 'Good health / Cheers! (Scottish Gaelic)' },
+      },
+      localCurrency: 'GBP (£)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Cimitero di Greyfriars e i “closes” nascosti lungo il Royal Mile (come Advocate’s Close e Dunbar’s Close): vicoli stretti e giardini segreti del XVII secolo.',
+          en: 'Greyfriars Kirkyard & hidden Royal Mile closes (Advocate’s Close, Dunbar’s Close): atmospheric 17th-century alleyways and tucked-away walled gardens.',
+        },
+        {
+          it: 'Quartiere portuale di Leith (The Shore): ex porto mercantile riconvertito in polo gastronomico vivace lungo il canale, raggiungibile in tram dal centro.',
+          en: 'Leith & The Shore: Edinburgh’s revitalized historic docklands lined with indie bakeries, seafood pubs, and waterfront walks reached easily by tram.',
+        },
+        {
+          it: 'Cramond Island e spiaggia di Portobello: un isolotto tidale raggiungibile a piedi con la bassa marea lungo una passerella storica sul Firth of Forth.',
+          en: 'Cramond Island & Portobello Beach: a dramatic tidal island reachable on foot at low tide via a causeway across the Firth of Forth.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Highlands Scozzesi — Loch Lomond, Glencoe o Stirling (1h–giornata intera): il castello medievale di Stirling a 50 min di treno, o le valli drammatiche di Glencoe.',
+          en: 'Scottish Highlands — Stirling Castle or Glencoe (50 min to full day): historic Stirling Castle by direct train, or the sweeping glens and lochs of Glencoe.',
+        },
+        {
+          it: 'St Andrews o North Berwick (45–75 min): rovine della cattedrale sul mare e antica università a St Andrews, o scogliere e colonie di pulcinelle di mare a North Berwick.',
+          en: 'St Andrews or North Berwick (45–75 min): cliffside cathedral ruins and historic university lanes in St Andrews, or coastal wildlife and beaches in North Berwick.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Le attrazioni nazionali più belle sono gratuite: National Museum of Scotland, Scottish National Gallery, Portrait Gallery, Royal Botanic Garden, Arthur’s Seat e Calton Hill.',
+          en: 'Edinburgh’s biggest cultural treasures are free: National Museum of Scotland, Scottish National Gallery, Portrait Gallery, Botanic Garden, Arthur’s Seat, and Calton Hill.',
+        },
+        {
+          it: 'Usa la stessa carta contactless sugli autobus Lothian Buses per attivare automaticamente il tetto giornaliero (“TapTapCap”) senza comprare biglietti cartacei.',
+          en: 'Tap the same contactless card on Lothian Buses to trigger automatic daily fare capping (“TapTapCap”) without buying separate passes.',
+        },
+        {
+          it: 'Ascolta musica tradizionale scozzese dal vivo gratis ogni sera in pub storici come Sandy Bell’s o The Royal Oak invece di pagare cene-spettacolo turistiche.',
+          en: 'Enjoy authentic live Scottish folk sessions for the price of a pint at pubs like Sandy Bell’s or The Royal Oak rather than tourist dinner shows.',
+        },
+      ],
+      idealPaceNote: {
+        it: '3 giorni sono perfetti per Edimburgo: un giorno tra Castello, Royal Mile e Old Town, uno tra Arthur’s Seat, New Town, Dean Village e Stockbridge, e il terzo per Leith o una gita verso Stirling e le porte delle Highlands.',
+        en: '3 days suit Edinburgh wonderfully: one day for the Castle, Royal Mile, and Old Town, one for Arthur’s Seat, Georgian New Town, and Dean Village, and a third for Leith or a scenic excursion to Stirling and the Highland foothills.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip',
+        url: 'https://www.budgetyourtrip.com/united-kingdom/edinburgh',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere viaggiatori: $97 budget, $226 comfort, $574 lusso USD/giorno (convertiti a ~1 EUR = 1,09 USD).',
+          en: 'Daily traveler benchmarks: $97 budget, $226 mid-range, $574 luxury USD/day (converted at ~1 EUR = 1.09 USD).',
+        },
+      },
+      {
+        name: 'Numbeo',
+        url: 'https://www.numbeo.com/cost-of-living/in/Edinburgh',
+        type: 'cost-of-living',
+        note: {
+          it: 'Prezzi medi locali per ristorazione, pub e trasporti Lothian Buses a Edimburgo.',
+          en: 'Local cost-of-living figures for Edinburgh dining, pubs, and Lothian Buses transit.',
+        },
+      },
+      {
+        name: 'Forever Edinburgh',
+        url: 'https://edinburgh.org/',
+        type: 'official',
+        note: {
+          it: 'Guida ufficiale di Edimburgo per castello, festival, musei gratuiti ed escursioni.',
+          en: 'Official Edinburgh visitor guide covering the Castle, festivals, free museums, and day trips.',
+        },
+      },
+    ],
+  },
+  {
+    id: 'copenhagen',
+    name: { it: 'Copenaghen', en: 'Copenhagen' },
+    country: { it: 'Danimarca', en: 'Denmark' },
+    countryIsoA3: 'DNK',
+    continent: 'europe',
+    zoneId: 'western-europe',
+    isCapital: true,
+    prominence: 'secondary',
+    coordinates: { lat: 55.6761, lng: 12.5683 },
+    idealDays: 3,
+    minDays: 2,
+    maxDays: 5,
+    bestMonths: [5, 6, 7, 8, 9],
+    bestSeasonNote: {
+      it: 'Da maggio a settembre le giornate nordiche sono lunghissime, i bagni nel porto aperti e le banchine piene di biciclette e locali all’aperto.',
+      en: 'May through September brings long Nordic daylight, swimmable harbor baths, and lively waterfront dining packed with cyclists.',
+    },
+    vibes: ['architecture', 'food', 'culture', 'nightlife'],
+    tagline: {
+      it: 'Capitale mondiale del design, della bicicletta e della cucina neo-nordica, tra canali colorati e spirito hygge.',
+      en: 'World capital of cycling, Nordic design, and New Nordic baking—framed by colorful canals and effortless hygge.',
+    },
+    overview: {
+      it: 'Raffinata, sostenibile e straordinariamente vivibile, Copenaghen unisce i palazzi reali seicenteschi e le facciate variopinte di Nyhavn ad architetture contemporanee sull’acqua, panifici artigianali celebri in tutto il mondo e bagni pubblici direttamente nelle acque pulite del porto.',
+      en: 'Refined, green, and effortlessly livable, Copenhagen pairs 17th-century royal palaces and pastel-painted Nyhavn townhouses with bold waterfront architecture, globally acclaimed bakeries, and clean harbor pools where locals swim right downtown.',
+    },
+    accentColor: '#06b6d4',
+    dailyCostsEur: {
+      budget: { accommodation: 45, food: 26, transport: 9, activities: 11, extras: 6 },
+      comfort: { accommodation: 126, food: 60, transport: 15, activities: 26, extras: 12 },
+      luxury: { accommodation: 365, food: 142, transport: 34, activities: 48, extras: 25 },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Nyhavn, Palazzo di Amalienborg e Giro in Battello', en: 'Nyhavn, Amalienborg Palace & Harbor Cruise' },
+        description: {
+          it: 'Lo storico canale di case colorate e velieri in legno, la residenza reale danese e una navigazione tra ponti moderni, l’Opera e i quartieri sull’acqua.',
+          en: 'The iconic colorful harborfront lined with wooden sailing ships, the royal residence, and a canal tour gliding past cutting-edge waterfront landmarks.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 18,
+        category: { it: 'Icona & Porto', en: 'Landmark & Harbor' },
+      },
+      {
+        name: { it: 'Giardini di Tivoli', en: 'Tivoli Gardens' },
+        description: {
+          it: 'Uno dei parchi di divertimento più antichi al mondo (1843), un giardino incantato nel centro città fatto di padiglioni luminosi, concerti e montagne russe storiche.',
+          en: 'One of the world’s oldest amusement gardens (1843)—a magical downtown wonderland of glowing lanterns, concerts, and vintage wooden roller coasters.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 24,
+        category: { it: 'Esperienza', en: 'Experience' },
+      },
+      {
+        name: { it: 'Castello di Rosenborg e Designmuseum Danmark', en: 'Rosenborg Castle & Designmuseum Danmark' },
+        description: {
+          it: 'Il castello rinascimentale olandese immerso nei Giardini del Re con i Gioielli della Corona, abbinato al tempio del design scandinavo del Novecento.',
+          en: 'A fairy-tale Renaissance castle housing Denmark’s Crown Jewels in the King’s Garden, paired with the landmark museum of iconic Danish design.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 36,
+        category: { it: 'Storia & Design', en: 'History & Design' },
+      },
+      {
+        name: { it: 'Christianshavn, Torre del Salvatore e Freetown Christiania', en: 'Christianshavn, Church of Our Saviour & Christiania' },
+        description: {
+          it: 'Canali tranquilli ispirati ad Amsterdam, la vertiginosa scala esterna a spirale dorata e la storica comunità autonoma ricca di murales e spazi verdi.',
+          en: 'Peaceful Dutch-style canals, the corkscrew outdoor golden spire offering dramatic views, and the eclectic car-free enclave of Freetown Christiania.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 9,
+        category: { it: 'Quartieri & Panorami', en: 'Districts & Views' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Smørrebrød Tradizionale (Pane di Segale Farcito)', en: 'Traditional Danish Smørrebrød' },
+        description: {
+          it: 'Il pranzo danese d’autore: fette di pane di segale scuro imburrato guarnite con aringa marinata, gamberetti, roast beef o pesce impanato con remoulade.',
+          en: 'Denmark’s quintessential open-faced lunch on dense dark rye bread, artfully topped with pickled herring, hand-peeled shrimp, or crisp plaice.',
+        },
+        avgPriceEur: 18,
+        whereToTry: { it: 'Torvehallerne Market (Hallernes Smørrebrød), Aamanns o Schønnemann', en: 'Torvehallerne Market (Hallernes Smørrebrød), Aamanns, or Schønnemann' },
+      },
+      {
+        dish: { it: 'Kardemommesnurrer & Pasticceria Nordica', en: 'Cardamom Buns & New Nordic Bakery Pastries' },
+        description: {
+          it: 'Copenaghen è oggi una capitale mondiale della panificazione: nodi al cardamomo, sfoglie al burro fuso (spandauer) e pane a lievitazione naturale con formaggio Comté.',
+          en: 'Copenhagen leads Europe’s modern bakery movement—don’t miss fragrant cardamom knots, flaky butter pastries, and sourdough with whipped butter and aged cheese.',
+        },
+        avgPriceEur: 7,
+        whereToTry: { it: 'Juno the Bakery, Hart Bageri, Lille Bakery o Andersen & Maillard', en: 'Juno the Bakery, Hart Bageri, Lille Bakery, or Andersen & Maillard' },
+      },
+      {
+        dish: { it: 'Street Food a Reffen & Hot Dog Danese (Pølsevogn)', en: 'Reffen Street Food & Classic Danish Hot Dog' },
+        description: {
+          it: 'Un immenso mercato gastronomico sostenibile sul porto ex industriale con cucine da tutto il mondo, o il classico panino croccante con cetriolini e cipolla fritta.',
+          en: 'An expansive waterfront street-food hub in a former shipyard serving global bites, or a classic pølsevogn stand hot dog with crispy onions and pickles.',
+        },
+        avgPriceEur: 15,
+        whereToTry: { it: 'Reffen (Refshaleøen), Broens Gadekøkken o DØP (hot dog bio)', en: 'Reffen (Refshaleøen), Broens Gadekøkken, or DØP organic hot dog stands' },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'La vita a Copenaghen ruota attorno a biciclette, luce di candela (“hygge”), design funzionale e un forte senso di fiducia e spazio pubblico condiviso.',
+        en: 'Copenhagen revolves around bicycles, candlelit coziness (“hygge”), democratic design, and a deep culture of social trust and shared waterfront space.',
+      },
+      customs: [
+        {
+          it: 'Le piste ciclabili sono vere autostrade urbane: prima di attraversarle guarda sempre da entrambi i lati e, se pedali, segnala chiaramente svolte e fermate con la mano.',
+          en: 'Bike lanes operate like urban highways: look carefully before stepping across, and if cycling, always use hand signals before turning or stopping.',
+        },
+        {
+          it: 'La Danimarca usa la Corona Danese (DKK) ed è quasi interamente cashless: paga tranquillamente con carta contactless anche un singolo caffè o panino.',
+          en: 'Denmark uses the Danish Krone (DKK) and is virtually cashless—tap a card or phone smoothly even for a single pastry or coffee.',
+        },
+        {
+          it: 'In estate porta il costume da bagno: le piscine del porto come Islands Brygge e Kalvebod Bølge sono gratuite e amatissime dai residenti.',
+          en: 'Pack a swimsuit in warm months: clean downtown harbor baths like Islands Brygge and Kalvebod Bølge are free and central to summer life.',
+        },
+      ],
+      phrase: {
+        local: 'Hej — Tusind tak!',
+        pronunciation: 'hai — TOO-sehn tahk',
+        meaning: { it: 'Ciao — Mille grazie!', en: 'Hello — A thousand thanks!' },
+      },
+      localCurrency: 'DKK (kr)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Quartieri di Nørrebro e Vesterbro (Kødbyen): il parco multiculturale Superkilen, il cimitero-parco di Assistens (dove riposa Hans Christian Andersen) e l’ex Meatpacking District.',
+          en: 'Nørrebro & Vesterbro (Meatpacking District): colorful Superkilen park, Assistens Cemetery park (resting place of H.C. Andersen), and Kødbyen’s buzzing food halls.',
+        },
+        {
+          it: 'CopenHill (Amager Bakke) e Refshaleøen: una pista da sci e sentiero panoramico sopra un termovalorizzatore a zero emissioni, accanto a gallerie e panifici sul porto.',
+          en: 'CopenHill & Refshaleøen: a rooftop hiking and dry-ski slope built atop a clean waste-to-energy plant, right beside harbor art spaces and bakeries.',
+        },
+        {
+          it: 'Biblioteca Reale “The Black Diamond” e Giardino della Biblioteca: architettura in granito nero affacciata sull’acqua con un cortile silenzioso nascosto alle spalle.',
+          en: 'The Black Diamond Royal Library & Library Garden: striking waterfront black-granite architecture hiding a tranquil rose-filled courtyard behind it.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Louisiana Museum of Modern Art (40 min in treno verso nord): uno dei musei d’arte contemporanea più belli del mondo, affacciato sullo stretto di Øresund verso la Svezia.',
+          en: 'Louisiana Museum of Modern Art (40 min coastal train): one of the world’s finest modern art museums, set in a sculpture park overlooking Sweden.',
+        },
+        {
+          it: 'Castello di Kronborg (Helsingør) o Malmö in Svezia (40–45 min): la fortezza di Amleto sul mare a Helsingør, oppure un rapido salto oltre il ponte di Øresund fino a Malmö.',
+          en: 'Kronborg Castle (Elsinore) or Malmö, Sweden (40–45 min): Hamlet’s sea-facing Renaissance fortress, or an effortless cross-border train hop over the Øresund Bridge to Malmö.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Usa i battelli pubblici gialli Harbour Bus (linee 991/992): inclusi nel normale biglietto metro/bus, offrono un giro panoramico sul porto a una frazione delle crociere private.',
+          en: 'Ride the bright yellow Harbour Bus ferries (Lines 991/992): covered by standard transit tickets, they deliver scenic harbor views for a fraction of tourist cruises.',
+        },
+        {
+          it: 'La Copenhagen Card (48h/72h) conviene molto se visiti Tivoli, Rosenborg, crociera sui canali e un’escursione a Louisiana o Kronborg (include tutti i trasporti e aeroporto).',
+          en: 'The Copenhagen Card (48h/72h) pays off quickly if you combine Tivoli, Rosenborg, a canal cruise, and a train trip to Louisiana or Kronborg (all transit included).',
+        },
+        {
+          it: 'Sfrutta i mercati street food come Reffen e Broens Gadekøkken, la terrazza gratuita di Christiansborg Tower (la più alta in città) e l’acqua di rubinetto gratuita ovunque.',
+          en: 'Dine at street-food markets like Reffen and Broens Gadekøkken, climb Christiansborg Palace Tower for free views, and drink tap water everywhere.',
+        },
+      ],
+      idealPaceNote: {
+        it: '3 giorni sono perfetti per Copenaghen: un giorno tra centro storico, Nyhavn, Rosenborg e Tivoli, uno in bici tra Christianshavn, Refshaleøen e Nørrebro, e il terzo per il museo Louisiana o una gita sulla costa nord.',
+        en: '3 days match Copenhagen’s effortless scale: one day for the old core, Nyhavn, Rosenborg, and Tivoli, one cycling Christianshavn, Refshaleøen, and Nørrebro, and a third for Louisiana Museum or Kronborg Castle.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip',
+        url: 'https://www.budgetyourtrip.com/denmark/copenhagen',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere viaggiatori: $106 budget, $261 comfort, $669 lusso USD/giorno (convertiti a ~1 EUR = 1,09 USD).',
+          en: 'Daily traveler benchmarks: $106 budget, $261 mid-range, $669 luxury USD/day (converted at ~1 EUR = 1.09 USD).',
+        },
+      },
+      {
+        name: 'Numbeo',
+        url: 'https://www.numbeo.com/cost-of-living/in/Copenhagen',
+        type: 'cost-of-living',
+        note: {
+          it: 'Prezzi medi locali per ristoranti, caffetterie e trasporti DOT/Metro a Copenaghen.',
+          en: 'Local cost-of-living benchmarks for Copenhagen dining, bakeries, and DOT/Metro transit.',
+        },
+      },
+      {
+        name: 'VisitCopenhagen',
+        url: 'https://www.visitcopenhagen.com/',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale di Copenaghen per Copenhagen Card, musei e quartieri.',
+          en: 'Official Copenhagen visitor portal covering Copenhagen Card, museums, and city neighborhoods.',
+        },
+      },
+    ],
+  },
+  {
+    id: 'budapest',
+    name: { it: 'Budapest', en: 'Budapest' },
+    country: { it: 'Ungheria', en: 'Hungary' },
+    countryIsoA3: 'HUN',
+    continent: 'europe',
+    zoneId: 'eastern-med-europe',
+    isCapital: true,
+    prominence: 'secondary',
+    coordinates: { lat: 47.4979, lng: 19.0402 },
+    idealDays: 4,
+    minDays: 3,
+    maxDays: 5,
+    bestMonths: [4, 5, 6, 9, 10],
+    bestSeasonNote: {
+      it: 'Primavera e inizio autunno offrono tramonti spettacolari sul Danubio e serate piacevoli nei ruin bar; anche l’inverno ha un fascino unico immersi nelle piscine termali fumanti all’aperto.',
+      en: 'Spring and early autumn bring glowing Danube sunsets and lively outdoor ruin bars, while crisp winter days make soaking in steaming open-air thermal baths unforgettable.',
+    },
+    vibes: ['architecture', 'culture', 'nightlife', 'history', 'food'],
+    tagline: {
+      it: 'La Perla del Danubio: terme monumentali fumanti, un Parlamento neogotico da fiaba e ruin bar creativi a prezzi leggeri.',
+      en: 'The Pearl of the Danube: steaming imperial thermal baths, a fairytale riverfront Parliament, and eclectic ruin bars at superb value.',
+    },
+    overview: {
+      it: 'Nata dall’unione delle colline reali di Buda e della vivace pianura borghese di Pest lungo il grande Danubio, Budapest stupisce per la sua scala monumentale. Tra bagni termali turchi e neobarocchi, grandi caffè ottocenteschi, sinagoghe storiche e una scena notturna unica in Europa, offre un rapporto qualità-prezzo straordinario.',
+      en: 'Formed by uniting hilly royal Buda with bustling, boulevard-lined Pest across the wide Danube, Budapest dazzles with grand scale. Pairing Ottoman and Neo-Baroque thermal baths, gilded coffeehouses, rich Jewish heritage, and Europe’s most imaginative nightlife, it delivers exceptional value.',
+    },
+    accentColor: '#e11d48',
+    dailyCostsEur: {
+      budget: { accommodation: 17, food: 12, transport: 4, activities: 6, extras: 3 },
+      comfort: { accommodation: 58, food: 28, transport: 7, activities: 14, extras: 6 },
+      luxury: { accommodation: 186, food: 72, transport: 18, activities: 29, extras: 14 },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Parlamento Ungherese e Lungodanubio', en: 'Hungarian Parliament & Danube Embankment' },
+        description: {
+          it: 'Uno degli edifici legislativi più maestosi al mondo, spettacolare sia all’interno (con la Corona di Santo Stefano) sia illuminato d’oro di notte dal fiume.',
+          en: 'One of the world’s grandest Gothic Revival buildings, dazzling both inside (housing Hungary’s Holy Crown) and glowing gold along the river after dark.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 18,
+        category: { it: 'Icona & Architettura', en: 'Landmark & Architecture' },
+      },
+      {
+        name: { it: 'Collina del Castello di Buda e Bastione dei Pescatori', en: 'Buda Castle Hill & Fisherman’s Bastion' },
+        description: {
+          it: 'Le torrette bianche neoromaniche con vista da cartolina sul Parlamento, la chiesa di Mattia dal tetto in maiolica e i vicoli acciottolati di Buda.',
+          en: 'Whitewashed fairytale turrets framing postcard views of Parliament, the colorful ceramic-tiled Matthias Church, and cobbled hilltop lanes.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 10,
+        category: { it: 'Storia & Panorami', en: 'History & Views' },
+      },
+      {
+        name: { it: 'Terme Széchenyi, Gellért o Bagni Turchi Rudas', en: 'Széchenyi, Gellért or Ottoman Rudas Thermal Baths' },
+        description: {
+          it: 'Budapest è la capitale mondiale delle acque termali: scegli i grandi palazzi gialli di Széchenyi nel parco o le cupole ottomane cinquecentesche di Rudas.',
+          en: 'The world’s premier thermal spa capital: soak in Széchenyi’s grand yellow outdoor pools or beneath the 16th-century Ottoman dome of Rudas Baths.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 30,
+        category: { it: 'Benessere & Cultura', en: 'Thermal Spa' },
+      },
+      {
+        name: { it: 'Quartiere Ebraico, Grande Sinagoga e Ruin Bar', en: 'Jewish Quarter, Great Synagogue & Ruin Bars' },
+        description: {
+          it: 'La più grande sinagoga d’Europa in stile moresco e i leggendari bar ricavati in edifici abbandonati pieni di arte e luci come Szimpla Kert.',
+          en: 'Europe’s largest Moorish Revival synagogue and the atmospheric courtyard bars built inside weathered historic tenements, led by iconic Szimpla Kert.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 24,
+        category: { it: 'Patrimonio & Vita Notturna', en: 'Heritage & Nightlife' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Gulyás (Zuppa di Gulasch) & Chicken Paprikash', en: 'Hungarian Goulash Soup & Chicken Paprikash' },
+        description: {
+          it: 'Zuppa fumante e profumata di paprika dolce ungherese con manzo e verdure, o pollo in salsa cremosa di paprika servito con gnocchetti nokedli.',
+          en: 'Aromatic Hungarian soup rich with sweet paprika, tender beef, and root vegetables, or velvety chicken paprikash over handmade nokedli dumplings.',
+        },
+        avgPriceEur: 12,
+        whereToTry: { it: 'Gettó Gulyás, Hungarikum Bisztró o Menza', en: 'Gettó Gulyás, Hungarikum Bisztró, or Menza' },
+      },
+      {
+        dish: { it: 'Lángos & Kürtőskalács (Chimney Cake)', en: 'Lángos Flatbread & Kürtőskalács Chimney Cake' },
+        description: {
+          it: 'Pasta fritta croccante e soffice guarnita con panna acida e formaggio grattugiato, e il dolce cilindrico caramellato alla cannella o noci cotto sulla brace.',
+          en: 'Crisp-yet-pillowy fried dough slathered in garlic, sour cream, and grated cheese, plus warm spit-roasted pastry spirals dusted with cinnamon or walnut.',
+        },
+        avgPriceEur: 5,
+        whereToTry: { it: 'Retro Lángos (vicino a Basilica di S. Stefano) o Mercato Centrale', en: 'Retro Lángos (near St. Stephen’s Basilica) or Central Market Hall' },
+      },
+      {
+        dish: { it: 'Torta Dobos, Strudel & Vini Tokaji/Egri Bikavér', en: 'Dobos Torte, Rétes & Hungarian Wines' },
+        description: {
+          it: 'Pasticceria imperiale a strati di cioccolato e caramello croccante nei caffè storici, accompagnata dai grandi vini ungheresi come il Tokaji dolce o il rosso di Eger.',
+          en: 'Imperial sponge cake layered with chocolate buttercream and crisp caramel in gilded cafés, paired with celebrated Tokaji or Eger wines.',
+        },
+        avgPriceEur: 9,
+        whereToTry: { it: 'Café Gerbeaud, Ruszwurm (Buda) o enoteche di Pest come Doblo', en: 'Café Gerbeaud, Ruszwurm (Buda), or wine bars like Doblo' },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Budapest combina la nostalgia elegante dell’Impero austro-ungarico con una creatività giovane, termale e notturna che anima ogni cortile di Pest.',
+        en: 'Budapest blends graceful Austro-Hungarian grandeur with youthful thermal-bath rituals and an inventive courtyard nightlife across Pest.',
+      },
+      customs: [
+        {
+          it: 'La valuta è il Fiorino Ungherese (HUF): paga quasi ovunque con carta selezionando sempre l’addebito in HUF (mai in EUR per evitare tassi sfavorevoli).',
+          en: 'Hungary uses the Hungarian Forint (HUF): pay by card almost everywhere and always choose to be charged in HUF rather than EUR.',
+        },
+        {
+          it: 'Per visitare le terme porta con te ciabatte antiscivolo e asciugamano (e cuffia se vuoi nuotare nella vasca olimpionica di Széchenyi) per evitare costi di noleggio.',
+          en: 'Bring flip-flops and a towel to the thermal baths (plus a swim cap for Széchenyi’s lap pool) to avoid hefty rental fees.',
+        },
+        {
+          it: 'Convalida subito i biglietti dei trasporti BKK (o usa l’app BudapestGO) e prendi il Tram 2 lungo il Danubio: è una delle linee panoramiche più belle d’Europa.',
+          en: 'Validate BKK transit tickets immediately (or use the BudapestGO app) and ride Tram 2 along the Danube—one of Europe’s most scenic transit lines.',
+        },
+      ],
+      phrase: {
+        local: 'Jó napot — Köszönöm szépen!',
+        pronunciation: 'yoh NAH-poht — KUH-suh-nuhm SEH-pehn',
+        meaning: { it: 'Buongiorno — Grazie mille!', en: 'Good day — Thank you very much!' },
+      },
+      localCurrency: 'HUF (Ft)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Isola Margherita (Margitsziget) in mezzo al Danubio: parco pedonale verdissimo con rovine medievali, giardino giapponese e fontana musicale, perfetto in bici o di corsa.',
+          en: 'Margaret Island (Margitsziget) mid-Danube: a car-free green sanctuary of medieval ruins, Japanese gardens, and a musical fountain.',
+        },
+        {
+          it: 'Viale Andrássy, Metropolitana storica M1 (1896) e Piazza degli Eroi: la linea metro più antica dell’Europa continentale con stazioni rivestite in piastrelle ottocentesche.',
+          en: 'Andrássy Avenue & Historic Metro Line M1 (1896): mainland Europe’s oldest subway with jewel-like tiled stations leading up to Heroes’ Square.',
+        },
+        {
+          it: 'Memoriale delle Scarpe sul Danubio e Terrazza panoramica di Rudas: un tributo silenzioso e toccante lungo la riva di Pest, seguito da una vasca termale sul tetto vista ponti.',
+          en: 'Shoes on the Danube Bank & Rudas Rooftop Pool: a deeply moving riverside memorial in Pest, and a steaming hilltop thermal tub overlooking the bridges.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Szentendre (40 min con treno suburbano H5): delizioso borgo barocco di artisti sul Danubio dalle case colorate, gallerie e pasticcerie lungo il fiume.',
+          en: 'Szentendre (40 min via H5 suburban rail): a colorful Baroque riverside artists’ town lined with galleries, cobbled alleys, and Danube cafés.',
+        },
+        {
+          it: 'Ansa del Danubio — Visegrád ed Esztergom (1h15–1h30): la maestosa Basilica neoclassica di Esztergom e la fortezza medievale di Visegrád sopra le curve del fiume.',
+          en: 'Danube Bend — Visegrád & Esztergom (1h15–1h30): Hungary’s monumental hilltop basilica at Esztergom and Visegrád’s medieval citadel overlooking the river bend.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Acquista il pass BKK 72 ore (~14 €): copre metro, bus, tram panoramico n. 2 e funivia urbana, rendendo facilissimo spostarsi tra Buda e Pest.',
+          en: 'Buy a 72-hour BKK transit pass (~14 €): it covers metro, buses, and scenic Tram 2, keeping getting between Buda and Pest effortless and cheap.',
+        },
+        {
+          it: 'Le terrazze inferiori del Bastione dei Pescatori (con le stesse viste splendide sul Parlamento) e la salita alla Collina Gellért sono gratuite, e il Parlamento si visita a tariffa molto ridotta per i cittadini UE.',
+          en: 'Fisherman’s Bastion’s lower terraces (same jaw-dropping Parliament views) and Gellért Hill are free, and EU citizens get steep discounts on Parliament tours.',
+        },
+        {
+          it: 'Pranza nei bistrot di quartiere o al Mercato Centrale con il menu fisso feriale (“napi menü” a 7–10 €) e scegli una crociera serale sul Danubio di 1 ora senza cena inclusa (~12 €).',
+          en: 'Eat weekday “napi menü” lunch specials (7–10 €) and book a simple 1-hour evening Danube sightseeing boat (~12 €) rather than overpriced dinner cruises.',
+        },
+      ],
+      idealPaceNote: {
+        it: '4 giorni sono ideali per assaporare entrambe le sponde senza fretta: una giornata per Buda e Bastione dei Pescatori, una per Parlamento, Basilica e Viale Andrássy, una per terme e Quartiere Ebraico, e la quarta per Isola Margherita o Szentendre.',
+        en: '4 days let you savor both banks at ease: one day for Buda Hill and Fisherman’s Bastion, one for Parliament, St. Stephen’s, and Andrássy Avenue, one for thermal baths and the Jewish Quarter, and a fourth for Margaret Island or Szentendre.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip',
+        url: 'https://www.budgetyourtrip.com/hungary/budapest',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere viaggiatori: $46 budget, $123 comfort, $348 lusso USD/giorno (convertiti a ~1 EUR = 1,09 USD).',
+          en: 'Daily traveler benchmarks: $46 budget, $123 mid-range, $348 luxury USD/day (converted at ~1 EUR = 1.09 USD).',
+        },
+      },
+      {
+        name: 'Numbeo',
+        url: 'https://www.numbeo.com/cost-of-living/in/Budapest',
+        type: 'cost-of-living',
+        note: {
+          it: 'Prezzi medi locali per ristoranti ungheresi, caffetterie e trasporti BKK a Budapest.',
+          en: 'Local cost-of-living data for Hungarian dining, cafés, and BKK urban transit in Budapest.',
+        },
+      },
+      {
+        name: 'BudapestInfo',
+        url: 'https://www.budapestinfo.hu/en',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale di Budapest per Budapest Card, terme, musei ed eventi.',
+          en: 'Official Budapest visitor portal covering the Budapest Card, thermal baths, and cultural events.',
+        },
+      },
+    ],
+  },
+  {
+    id: 'dubrovnik',
+    name: { it: 'Dubrovnik', en: 'Dubrovnik' },
+    country: { it: 'Croazia', en: 'Croatia' },
+    countryIsoA3: 'HRV',
+    continent: 'europe',
+    zoneId: 'eastern-med-europe',
+    isCapital: false,
+    prominence: 'secondary',
+    coordinates: { lat: 42.6507, lng: 18.0944 },
+    idealDays: 3,
+    minDays: 2,
+    maxDays: 4,
+    bestMonths: [5, 6, 9, 10],
+    bestSeasonNote: {
+      it: 'Maggio, giugno, settembre e ottobre uniscono mare cristallino balneabile, sole caldo e vicoli molto più respirabili rispetto ai picchi di luglio-agosto.',
+      en: 'May, June, September, and October deliver warm swimmable Adriatic water and clear skies with far lighter crowds than peak July–August.',
+    },
+    vibes: ['history', 'beach', 'architecture', 'nature'],
+    tagline: {
+      it: 'La Perla dell’Adriatico: possenti mura medievali a picco sul mare turchese, tetti in terracotta e isole verdi a pochi minuti di barca.',
+      en: 'The Pearl of the Adriatic: towering limestone ramparts above turquoise coves, terracotta rooftops, and pine-clad islands minutes offshore.',
+    },
+    overview: {
+      it: 'Antica Repubblica marinara di Ragusa, Dubrovnik racchiude dietro le sue intatte fortificazioni UNESCO un centro in pietra calcarea lucida che risplende sul mare Adriatico. Tra camminamenti sulle mura, bar scavati negli scogli, kayak sotto le fortezze e isole boscose come Lokrum, fonde storia e mare in modo spettacolare.',
+      en: 'Once the maritime Republic of Ragusa, Dubrovnik shields a gleaming limestone Old Town behind intact UNESCO-listed stone walls plunging into the Adriatic. Between rampart walks, cliffside sea bars, sea kayaking beneath fortresses, and forested Lokrum Island, history and Mediterranean beauty merge seamlessly.',
+    },
+    accentColor: '#0ea5e9',
+    dailyCostsEur: {
+      budget: { accommodation: 28, food: 17, transport: 4, activities: 10, extras: 4 },
+      comfort: { accommodation: 82, food: 38, transport: 8, activities: 21, extras: 9 },
+      luxury: { accommodation: 230, food: 84, transport: 22, activities: 35, extras: 18 },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Mura di Dubrovnik e Forte Lovrijenac', en: 'Dubrovnik City Walls & Fort Lovrijenac' },
+        description: {
+          it: 'Un percorso panoramico di 2 km lungo bastioni e torri medievali sospesi tra i tetti rossi della Città Vecchia e le acque blu cobalto dell’Adriatico.',
+          en: 'A breathtaking 2 km circuit atop medieval bastions and watchtowers suspended between terracotta rooftops and cobalt Adriatic water.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 35,
+        category: { it: 'Patrimonio UNESCO', en: 'UNESCO Heritage' },
+      },
+      {
+        name: { it: 'Stradun, Palazzo del Rettore e Monastero Francescano', en: 'Stradun, Rector’s Palace & Franciscan Monastery' },
+        description: {
+          it: 'Il viale principale in pietra levigata, il chiostro gotico-rinascimentale con una delle farmacie più antiche d’Europa (1317) e il palazzo del governo raguseo.',
+          en: 'The gleaming limestone promenade linking the Gothic-Renaissance Rector’s Palace with a tranquil cloister housing one of Europe’s oldest pharmacies (1317).',
+        },
+        durationHours: 3,
+        estimatedCostEur: 20,
+        category: { it: 'Storia & Architettura', en: 'History & Architecture' },
+      },
+      {
+        name: { it: 'Isola di Lokrum', en: 'Lokrum Island' },
+        description: {
+          it: 'Riserva naturale a 15 minuti di traghetto dal Porto Vecchio: pinete profumate, giardini botanici, pavoni liberi, calette rocciose e un piccolo lago salato.',
+          en: 'A lush car-free nature reserve 15 minutes by boat from the Old Port, filled with botanical gardens, roaming peacocks, rocky swim coves, and a saltwater lake.',
+        },
+        durationHours: 4,
+        estimatedCostEur: 27,
+        category: { it: 'Natura & Mare', en: 'Nature & Sea' },
+      },
+      {
+        name: { it: 'Monte Srđ (Funivia o Sentiero) e Kayak al Tramonto', en: 'Mount Srđ Panorama & Sunset Sea Kayaking' },
+        description: {
+          it: 'La vista vertiginosa sull’intera città murata e sulle isole Elafiti dall’alto dei 412 metri del Monte Srđ, o una pagaiata sotto le scogliere al calar del sole.',
+          en: 'Sweeping aerial views over the walled city and Elaphiti Islands from 412 m Mount Srđ, or paddling sea kayaks beneath the sunlit fortress cliffs.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 30,
+        category: { it: 'Avventura & Panorami', en: 'Adventure & Views' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Crni Rižot (Risotto Nero) & Pesce Adriatico alla Griglia', en: 'Crni Rižot (Black Risotto) & Grilled Adriatic Catch' },
+        description: {
+          it: 'Risotto dalmata al nero di seppia profumato d’aglio, vino bianco e olio locale, oppure orata, branzino e calamari freschissimi cotti sulla brace.',
+          en: 'Dalmatian squid-ink risotto perfumed with garlic, local olive oil, and white wine, alongside freshly caught Adriatic sea bream or grilled calamari.',
+        },
+        avgPriceEur: 21,
+        whereToTry: { it: 'Konoba Dubrava, Barba (street food di mare) o Lokanda Peskarija', en: 'Konoba Dubrava, Barba (seafood street food), or Lokanda Peskarija' },
+      },
+      {
+        dish: { it: 'Peka Dalmata & Ostriche di Ston', en: 'Traditional Dalmatian Peka & Ston Oysters' },
+        description: {
+          it: 'Polpo o agnello cotti lentamente sotto una campana di ferro ricoperta di braci con patate ed erbe, e le celebri ostriche della penisola di Pelješac.',
+          en: 'Octopus or lamb slow-roasted under an ember-covered iron bell with herbs and potatoes, plus briny oysters harvested nearby in Ston.',
+        },
+        avgPriceEur: 24,
+        whereToTry: { it: 'Konoba Veranda (Štikovica) o Bota Šare Oyster Bar', en: 'Konoba Veranda (Štikovica) or Bota Šare Oyster Bar' },
+      },
+      {
+        dish: { it: 'Burek caldo & Rozata di Dubrovnik', en: 'Warm Bakery Burek & Dubrovnik Rozata' },
+        description: {
+          it: 'Sfoglia croccante ripiena di formaggio o carne per un pranzo rapido ed economico, e il tradizionale budino al caramello profumato al liquore di rosa.',
+          en: 'Flaky pastry filled with savory cheese or spinach for an easy budget lunch, followed by Dubrovnik’s silky rose-liqueur caramel custard.',
+        },
+        avgPriceEur: 6,
+        whereToTry: { it: 'Pekara (forni locali fuori Porta Pile) e Konoba Jezuite', en: 'Local bakeries (pekara) outside Pile Gate and Konoba Jezuite' },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Dubrovnik custodisce con fierezza il proprio passato diplomatico (“Libertas”) e un ritmo mediterraneo che unisce passeggiate serali sul marmo lucido e tuffi dagli scogli.',
+        en: 'Dubrovnik cherishes its historic motto of independence (“Libertas”) and a coastal rhythm uniting evening Stradun strolls with cliffside swims.',
+      },
+      customs: [
+        {
+          it: 'La Croazia adotta l’Euro (€): paga tranquillamente in euro ovunque, ma tieni qualche contante per piccoli chioschi, panetterie e i celebri Buža Bar sugli scogli.',
+          en: 'Croatia uses the Euro (€): cards work widely, though carrying a little cash helps for bakeries and the iconic cliffside Buža bars.',
+        },
+        {
+          it: 'Nella Città Vecchia è vietato girare in costume da bagno o a torso nudo (copriti sempre salendo dalle spiagge) e conviene evitare le ore centrali nei giorni di grandi navi da crociera.',
+          en: 'Wear proper cover-ups when walking back from the beach into the Old Town (swimwear in town is fined), and visit main sights early or late to dodge cruise-ship peaks.',
+        },
+        {
+          it: 'Sali sulle Mura all’apertura (ore 8:00) o due ore prima della chiusura per goderti luce dorata, meno caldo e foto senza folle.',
+          en: 'Climb the City Walls right at opening (8:00 AM) or two hours before closing for cooler temperatures, golden light, and quieter walkways.',
+        },
+      ],
+      phrase: {
+        local: 'Dobar dan — Hvala lijepa!',
+        pronunciation: 'DOH-bahr dahn — HVAH-lah LYEH-pah',
+        meaning: { it: 'Buongiorno — Grazie mille!', en: 'Good day — Thank you very much!' },
+      },
+      localCurrency: 'EUR (€)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Buža Bar (I e II) scavati nella scogliera esterna alle mura: un varco nella pietra apre su terrazze a picco sul mare per un drink e un tuffo vista Lokrum.',
+          en: 'Buža Bars carved into the outer sea cliffs: step through a literal hole in the city wall onto rocky sea ledges for a cold drink and a swim facing Lokrum.',
+        },
+        {
+          it: 'Spiaggia nascosta di Sveti Jakov e Parco Gradac: una baia di ciottoli bianchi a 20 minuti a piedi a sud-est con la vista più scenografica sulla Città Vecchia.',
+          en: 'Sveti Jakov Beach & Gradac Park: a quieter white-pebble cove 20 minutes southeast with postcard views back toward the walled old town.',
+        },
+        {
+          it: 'Quartiere di Lapad e Gruž: il mercato mattutino di Gruž, birrifici artigianali (Dubrovnik Beer Company) e lungomari ombreggiati molto amati dai residenti.',
+          en: 'Lapad & Gruž districts: Gruž’s authentic morning farmers’ market, local craft breweries, and shaded coastal promenades favored by residents.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Isole Elafiti — Lopud, Šipan e Koločep (45 min in traghetto Jadrolinija): isole tranquille e senza auto (Lopud) con la baia sabbiosa di Šunj.',
+          en: 'Elaphiti Islands — Lopud, Šipan & Koločep (45 min via Jadrolinija ferry): serene pine-shaded islands with car-free lanes and Lopud’s sandy Šunj Bay.',
+        },
+        {
+          it: 'Baia di Kotor in Montenegro o Cavtat (35 min–2h): il fiordo adriatico e il borgo fortificato di Kotor oltre confine, oppure la rilassata penisola di Cavtat.',
+          en: 'Bay of Kotor, Montenegro or Cavtat (35 min–2h): dramatic fjord-like cliffs and medieval Kotor across the border, or peaceful waterfront Cavtat nearby.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Il Dubrovnik Pass 24h costa esattamente quanto il solo biglietto delle Mura (~35 €), ma include anche Palazzo del Rettore, Monastero Francescano, musei e bus urbani Libertas!',
+          en: 'The 24-hour Dubrovnik Pass costs the exact same as a single City Walls ticket (~35 €) yet adds Rector’s Palace, museums, and Libertas city buses for free.',
+        },
+        {
+          it: 'Sali a piedi sul sentiero a zig-zag del Monte Srđ (circa 1 ora, gratis) invece di pagare la costosa funivia, oppure scendi a piedi dopo aver preso solo l’andata.',
+          en: 'Hike the scenic zigzag trail up Mount Srđ (~1 hr, free) instead of paying for the pricey round-trip cable car, and carry water from the free Onofrio Fountain.',
+        },
+        {
+          it: 'Alloggia nei quartieri di Lapad o Gruž (10–15 min di bus) e mangia nei vicoli laterali o nelle konobe fuori dalle mura per risparmiare sensibilmente rispetto allo Stradun.',
+          en: 'Stay in Lapad or Gruž (10–15 min by bus) and dine in side alleys or outside the walls rather than right on Stradun to save substantially.',
+        },
+      ],
+      idealPaceNote: {
+        it: '3 giorni sono ideali per Dubrovnik: una giornata dedicata alle Mura, Stradun, musei e Monte Srđ, una all’isola di Lokrum e al kayak sotto le fortezze, e una terza per le Isole Elafiti o Cavtat.',
+        en: '3 days are the ideal span for Dubrovnik: one day for the City Walls, Stradun, museums, and Mount Srđ, one for Lokrum Island and sea kayaking, and a third cruising to the Elaphiti Islands or Cavtat.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip',
+        url: 'https://www.budgetyourtrip.com/croatia/dubrovnik',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere viaggiatori: $69 budget, $172 comfort, $425 lusso USD/giorno (convertiti a ~1 EUR = 1,09 USD).',
+          en: 'Daily traveler benchmarks: $69 budget, $172 mid-range, $425 luxury USD/day (converted at ~1 EUR = 1.09 USD).',
+        },
+      },
+      {
+        name: 'Numbeo',
+        url: 'https://www.numbeo.com/cost-of-living/in/Dubrovnik',
+        type: 'cost-of-living',
+        note: {
+          it: 'Prezzi medi locali per konobe, ristoranti e trasporti urbani Libertas a Dubrovnik.',
+          en: 'Local cost-of-living benchmarks for konobas, dining, and Libertas transit in Dubrovnik.',
+        },
+      },
+      {
+        name: 'Dubrovnik Tourist Board',
+        url: 'https://tzdubrovnik.hr/lang/en/',
+        type: 'official',
+        note: {
+          it: 'Ente turistico ufficiale di Dubrovnik per Dubrovnik Pass, orari Mura e collegamenti isole.',
+          en: 'Official Dubrovnik tourism board covering the Dubrovnik Pass, City Walls hours, and island ferries.',
+        },
+      },
+    ],
+  },
+  {
+    id: 'krakow',
+    name: { it: 'Cracovia', en: 'Krakow' },
+    country: { it: 'Polonia', en: 'Poland' },
+    countryIsoA3: 'POL',
+    continent: 'europe',
+    zoneId: 'eastern-med-europe',
+    isCapital: false,
+    prominence: 'secondary',
+    coordinates: { lat: 50.0647, lng: 19.9450 },
+    idealDays: 3,
+    minDays: 2,
+    maxDays: 4,
+    bestMonths: [4, 5, 6, 9, 10],
+    bestSeasonNote: {
+      it: 'Primavera e inizio autunno portano parchi verdi lungo il Planty, caffè all’aperto su Rynek Główny e temperature ideali per visitare centro e dintorni.',
+      en: 'Spring and early autumn fill the leafy Planty ring park and Rynek Główny’s outdoor cafés with mild sunshine and relaxed crowds.',
+    },
+    vibes: ['history', 'culture', 'food', 'architecture', 'nightlife'],
+    tagline: {
+      it: 'L’antica capitale reale polacca: una piazza medievale monumentale, il vivace quartiere di Kazimierz e prezzi imbattibili in Europa.',
+      en: 'Poland’s former royal capital: a vast medieval market square, soulful Kazimierz cafés, and Europe’s best big-city value.',
+    },
+    overview: {
+      it: 'Risparmiata dalle distruzioni della Seconda Guerra Mondiale, Cracovia custodisce uno dei centri storici medievali più intatti d’Europa, abbracciato da un anello verde e dominato dal Castello reale del Wawel. Giovane, colta e accogliente, unisce profonda memoria storica, vita universitaria vivacissima a Kazimierz e costi tra i più accessibili del continente.',
+      en: 'Spared World War II devastation, Krakow preserves one of Europe’s most intact medieval old towns, ringed by parkland and crowned by royal Wawel Castle. Youthful, cultured, and deeply moving, it pairs poignant 20th-century history with Kazimierz’s buzzing cafés and some of Europe’s most budget-friendly prices.',
+    },
+    accentColor: '#10b981',
+    dailyCostsEur: {
+      budget: { accommodation: 11, food: 9, transport: 2, activities: 4, extras: 2 },
+      comfort: { accommodation: 34, food: 19, transport: 4, activities: 9, extras: 4 },
+      luxury: { accommodation: 98, food: 42, transport: 11, activities: 15, extras: 8 },
+    },
+    mustVisit: [
+      {
+        name: { it: 'Rynek Główny, Basilica di Santa Maria e Palazzo del Tessuto', en: 'Main Market Square, St. Mary’s Basilica & Cloth Hall' },
+        description: {
+          it: 'Una delle piazze medievali più grandi d’Europa, con la pala gotica in legno di Veit Stoss, il richiamo orario del trombettiere (Hejnał) e le botteghe di ambra.',
+          en: 'One of Europe’s grandest medieval squares, anchored by Veit Stoss’s carved altarpiece, the hourly bugle call (Hejnał), and the Renaissance Cloth Hall.',
+        },
+        durationHours: 2.5,
+        estimatedCostEur: 8,
+        category: { it: 'Patrimonio UNESCO', en: 'UNESCO Heritage' },
+      },
+      {
+        name: { it: 'Castello Reale e Cattedrale del Wawel', en: 'Wawel Royal Castle & Cathedral' },
+        description: {
+          it: 'La collina simbolo della nazione polacca affacciata sulla Vistola, tra cortili rinascimentali, arazzi fiamminghi e le tombe dei sovrani polacchi.',
+          en: 'Poland’s symbolic hilltop citadel overlooking the Vistula River, uniting Renaissance arcades, royal chambers, and the coronation cathedral.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 14,
+        category: { it: 'Storia Reale', en: 'Royal Heritage' },
+      },
+      {
+        name: { it: 'Quartiere Ebraico di Kazimierz', en: 'Kazimierz Jewish Quarter' },
+        description: {
+          it: 'Sinagoghe storiche, cortili evocativi, gallerie d’arte e una scena straordinaria di caffè bohémien, librerie e ristoranti attorno a Plac Nowy.',
+          en: 'Centuries-old synagogues, atmospheric courtyards, indie galleries, and Krakow’s liveliest cluster of vintage cafés and bars around Plac Nowy.',
+        },
+        durationHours: 3.5,
+        estimatedCostEur: 6,
+        category: { it: 'Quartieri & Cultura', en: 'Districts & Culture' },
+      },
+      {
+        name: { it: 'Fabbrica di Oskar Schindler e Quartiere Podgórze', en: 'Oskar Schindler’s Enamel Factory & Podgórze' },
+        description: {
+          it: 'Un museo immersivo e toccante dedicato a Cracovia durante l’occupazione nazista, affacciato sul ponte pedonale Bernatka e sulle piazze della memoria di Podgórze.',
+          en: 'A powerful, deeply researched museum chronicling Krakow under Nazi occupation, set across the river in historic Podgórze.',
+        },
+        durationHours: 3,
+        estimatedCostEur: 10,
+        category: { it: 'Memoria & Storia', en: 'History & Memory' },
+      },
+    ],
+    foodGuide: [
+      {
+        dish: { it: 'Pierogi Artigianali & Żurek in Pagnotta', en: 'Handmade Pierogi & Żurek Sour Rye Soup' },
+        description: {
+          it: 'Ravioli ripieni di patate e formaggio (ruskie), carne o funghi di bosco, affiancati dalla zuppa fermentata di segale servita calda con salsiccia e uovo.',
+          en: 'Plump handmade dumplings stuffed with potato and farmer’s cheese (ruskie), braised meat, or wild mushrooms, paired with tangy rye-flour żurek soup.',
+        },
+        avgPriceEur: 8,
+        whereToTry: { it: 'Przystanek Pierogarnia, Kuchnia u Doroty o Starka (Kazimierz)', en: 'Przystanek Pierogarnia, Kuchnia u Doroty, or Starka (Kazimierz)' },
+      },
+      {
+        dish: { it: 'Bar Mleczny (Milk Bar Tradizionale Polacco)', en: 'Traditional Polish Bar Mleczny (Milk Bar)' },
+        description: {
+          it: 'Storiche tavole calde popolari dove gustare zuppa di barbabietole (barszcz), cotoletta schabowy e frittelle di patate a prezzi incredibilmente bassi.',
+          en: 'Historic, no-frills Polish cafeterias serving comforting beetroot barszcz, crispy pork cutlets, and potato pancakes for just a few euros.',
+        },
+        avgPriceEur: 5,
+        whereToTry: { it: 'Bar Mleczny Pod Temidą, Milkbar Tomasza o Bar Górnik', en: 'Bar Mleczny Pod Temidą, Milkbar Tomasza, or Bar Górnik' },
+      },
+      {
+        dish: { it: 'Zapiekanka di Plac Nowy & Obwarzanek', en: 'Plac Nowy Zapiekanka & Obwarzanek Pretzel' },
+        description: {
+          it: 'Mezza baguette croccante gratinata con funghi, formaggio fuso e salse nei chioschi di Kazimierz, e la ciambella intrecciata al sesamo o semi di papavero tipica di Cracovia.',
+          en: 'Half-baguette toasted with sautéed mushrooms and melted cheese at Kazimierz’s circular kiosk, plus Krakow’s signature braided street-cart bagel.',
+        },
+        avgPriceEur: 4,
+        whereToTry: { it: 'Endzior su Plac Nowy (Kazimierz) e carrettini blu in centro', en: 'Endzior at Plac Nowy (Kazimierz) and blue street carts downtown' },
+      },
+    ],
+    culture: {
+      summary: {
+        it: 'Cracovia unisce un’anima accademica secolare (l’Università Jagellonica del 1364) a una forte cultura della memoria, jazz club sotterranei e calorosa convivialità.',
+        en: 'Krakow blends centuries of academic life (Jagiellonian University, founded 1364) with profound historical awareness, cellar jazz clubs, and hearty hospitality.',
+      },
+      customs: [
+        {
+          it: 'La valuta è lo Złoty polacco (PLN): le carte contactless sono accettate quasi ovunque; scegli sempre l’addebito in PLN ed evita i cambiavalute (Kantor) nelle vie turistiche con spread alti.',
+          en: 'Poland uses the Polish Złoty (PLN): contactless cards are accepted nearly everywhere—always pay in PLN and avoid tourist-strip currency booths with wide spreads.',
+        },
+        {
+          it: 'Prenota con settimane di anticipo i biglietti ufficiali per la Fabbrica di Schindler, Auschwitz-Birkenau e la Miniera di Sale di Wieliczka: gli ingressi sono contingentati.',
+          en: 'Book official tickets weeks ahead for Schindler’s Factory, Auschwitz-Birkenau, and Wieliczka Salt Mine, as daily entries are strictly capped.',
+        },
+        {
+          it: 'Allo scoccare di ogni ora ascolta l’Hejnał dalla torre di Santa Maria: la melodia si interrompe bruscamente in ricordo del leggendario trombettiere medievale.',
+          en: 'Listen at the top of the hour for the Hejnał bugle call from St. Mary’s tower—it stops abruptly mid-note honoring a legendary medieval watchman.',
+        },
+      ],
+      phrase: {
+        local: 'Dzień dobry — Dziękuję bardzo!',
+        pronunciation: 'jehn DOH-brih — jehn-KOO-yeh BAHR-dzoh',
+        meaning: { it: 'Buongiorno — Grazie mille!', en: 'Good day — Thank you very much!' },
+      },
+      localCurrency: 'PLN (zł)',
+    },
+    ideas: {
+      hiddenGems: [
+        {
+          it: 'Parco Planty e Collegium Maius: il cortile gotico quattrocentesco dell’Università dove studiò Copernico, immerso nell’anello verde che sostituì le antiche mura.',
+          en: 'Planty Park & Collegium Maius: the 15th-century Gothic courtyard where Copernicus studied, framed by the leafy ring park tracing Krakow’s vanished walls.',
+        },
+        {
+          it: 'Tumulo di Krakus (Kopiec Krakusa) al tramonto: una misteriosa collina erbosa preistorica a Podgórze con vista panoramica gratuita su tutta Cracovia.',
+          en: 'Krakus Mound (Kopiec Krakusa) at sunset: a mysterious prehistoric grassy hilltop in Podgórze offering sweeping, free panoramic views over the whole city.',
+        },
+        {
+          it: 'Nowa Huta: il quartiere modello realista-socialista anni ’50 progettato come città ideale operaia, oggi affascinante testimonianza architettonica raggiungibile in tram.',
+          en: 'Nowa Huta: a striking 1950s Socialist Realist planned town turned quiet leafy district—a fascinating architectural contrast reached easily by tram.',
+        },
+      ],
+      dayTrips: [
+        {
+          it: 'Miniera di Sale di Wieliczka (30 min in treno o bus): un labirinto UNESCO sotterraneo di cappelle, laghi salati e lampadari interamente scolpiti nel salgemma.',
+          en: 'Wieliczka Salt Mine (30 min by train or bus): an extraordinary UNESCO underground world of chapels, statues, and chandeliers carved entirely from rock salt.',
+        },
+        {
+          it: 'Memoriale e Museo di Auschwitz-Birkenau (1h15) o Zakopane nei Monti Tatra (2h): un sito fondamentale della memoria europea, oppure chalet in legno e vette alpine a Zakopane.',
+          en: 'Auschwitz-Birkenau Memorial (1h15) or Zakopane in the Tatra Mountains (2h): a profoundly important memorial site, or alpine timber villages and trails in the Tatras.',
+        },
+      ],
+      savingTips: [
+        {
+          it: 'Pranza nei tradizionali Bar Mleczny (5–6 € per un pasto completo) e visita il centro interamente a piedi: Stare Miasto, Wawel, Kazimierz e Podgórze sono tutti collegati.',
+          en: 'Eat hearty full lunches at traditional Bar Mleczny cafeterias (5–6 €) and walk everywhere—Old Town, Wawel, Kazimierz, and Podgórze link seamlessly on foot.',
+        },
+        {
+          it: 'Diversi musei statali offrono ingresso gratuito in giorni specifici della settimana (es. lunedì per la Fabbrica di Schindler con biglietto ritirato in giornata o cortili del Wawel sempre liberi).',
+          en: 'Several major museums offer free weekly entry days (including Mondays at Schindler’s Factory with same-day tickets), and Wawel Castle’s courtyards are always free.',
+        },
+        {
+          it: 'Raggiungi la Miniera di Sale di Wieliczka autonomamente con il treno urbano SKA1 da Kraków Główny (~2 €) invece di pagare tour privati costosi.',
+          en: 'Reach Wieliczka Salt Mine independently on the SKA1 commuter train from Kraków Główny (~2 €) rather than booking pricey private transfers.',
+        },
+      ],
+      idealPaceNote: {
+        it: '3 giorni sono ideali per Cracovia: una giornata tra Città Vecchia e Castello del Wawel, una tra Kazimierz, Podgórze e la Fabbrica di Schindler, e la terza per Wieliczka o il Memoriale di Auschwitz-Birkenau.',
+        en: '3 days match Krakow’s rhythm well: one day for Old Town and Wawel Castle, one for Kazimierz, Podgórze, and Schindler’s Factory, and a third for Wieliczka Salt Mine or Auschwitz-Birkenau.',
+      },
+    },
+    dataUpdated: '2026',
+    sources: [
+      {
+        name: 'Budget Your Trip',
+        url: 'https://www.budgetyourtrip.com/poland/krakow',
+        type: 'budget',
+        note: {
+          it: 'Medie giornaliere viaggiatori: $30 budget, $76 comfort, $190 lusso USD/giorno (convertiti a ~1 EUR = 1,09 USD).',
+          en: 'Daily traveler benchmarks: $30 budget, $76 mid-range, $190 luxury USD/day (converted at ~1 EUR = 1.09 USD).',
+        },
+      },
+      {
+        name: 'Numbeo',
+        url: 'https://www.numbeo.com/cost-of-living/in/Krakow-Cracow',
+        type: 'cost-of-living',
+        note: {
+          it: 'Prezzi medi locali per pierogarnie, milk bar e trasporti urbani MPK a Cracovia.',
+          en: 'Local cost-of-living figures for pierogi spots, milk bars, and MPK transit in Krakow.',
+        },
+      },
+      {
+        name: 'VisitKrakow',
+        url: 'https://visitkrakow.com/',
+        type: 'official',
+        note: {
+          it: 'Portale turistico ufficiale di Cracovia per musei, Krakow Card, trasporti ed eventi.',
+          en: 'Official Krakow visitor portal covering museums, Krakow Card, transit, and cultural events.',
         },
       },
     ],
