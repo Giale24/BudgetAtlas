@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Camera, Compass } from 'lucide-react';
 import { CITY_PHOTOS } from '../data/cityImages';
 import type { City, Language } from '../types/atlas';
@@ -19,15 +19,23 @@ export function CityPhoto({
   showCredit = false,
 }: CityPhotoProps) {
   const photo = CITY_PHOTOS[city.id];
+  const src = photo ? (variant === 'thumb' ? photo.thumbUrl : photo.url) : '';
+  const imgRef = useRef<HTMLImageElement | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
-    setLoaded(false);
     setFailed(false);
-  }, [city.id]);
+    // Handle instant cache hit where onLoad may already have fired before effect
+    const el = imgRef.current;
+    if (el && el.complete && el.naturalWidth > 0) {
+      setLoaded(true);
+    } else {
+      setLoaded(false);
+    }
+  }, [src]);
 
-  const showImage = Boolean(photo?.url) && !failed;
+  const showImage = Boolean(src) && !failed;
 
   return (
     <div
@@ -43,15 +51,15 @@ export function CityPhoto({
 
       {showImage ? (
         <img
-          src={photo.url}
+          ref={imgRef}
+          src={src}
           alt={`${city.name[lang]}, ${city.country[lang]}`}
-          loading={variant === 'hero' ? 'eager' : 'lazy'}
+          loading={variant === 'thumb' ? 'lazy' : 'eager'}
           decoding="async"
-          referrerPolicy="no-referrer"
           onLoad={() => setLoaded(true)}
           onError={() => setFailed(true)}
-          className={`h-full w-full object-cover transition-all duration-500 ease-out ${
-            loaded ? 'scale-100 opacity-100' : 'scale-105 opacity-0'
+          className={`h-full w-full object-cover transition-opacity duration-300 ease-out ${
+            loaded ? 'opacity-100' : 'opacity-0'
           }`}
         />
       ) : (
@@ -62,21 +70,21 @@ export function CityPhoto({
         </div>
       )}
 
-      {/* Subtle gradient scrim for hero/card variants */}
+      {/* Stronger gradient scrim for crisp white text contrast over bright landmarks */}
       {variant !== 'thumb' && (
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#070d1e] via-[#070d1e]/35 to-transparent" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#050814]/95 via-[#050814]/55 to-transparent" />
       )}
 
-      {/* Optional subtle Wikimedia photo attribution link */}
-      {showCredit && showImage && photo.creditUrl && (
+      {/* Wikimedia photo attribution link */}
+      {showCredit && showImage && photo?.creditUrl && (
         <a
           href={photo.creditUrl}
           target="_blank"
           rel="noopener noreferrer"
           title="Wikimedia Commons / Wikipedia"
-          className="absolute right-2 bottom-2 z-10 inline-flex items-center gap-1 rounded-full bg-slate-950/65 px-2 py-0.5 text-[9px] font-medium text-slate-300 backdrop-blur-md ring-1 ring-white/12 transition hover:bg-slate-900/90 hover:text-white"
+          className="absolute right-2 bottom-2 z-10 inline-flex min-h-11 md:min-h-8 items-center gap-1 rounded-full bg-slate-950/90 px-3 md:px-2.5 py-1 text-xs font-medium text-slate-200 ring-1 ring-white/20 transition hover:bg-slate-900 hover:text-white"
         >
-          <Camera className="h-2.5 w-2.5 text-cyan-300" />
+          <Camera className="h-3 w-3 text-cyan-300" />
           <span>Wikimedia</span>
         </a>
       )}

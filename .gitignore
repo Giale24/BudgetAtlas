@@ -23,3 +23,9 @@ npm-debug.log*
 
 # Local Impeccable overrides
 .impeccable/config.local.json
+
+# Local AI agent tooling
+.agent/
+.agents/
+.gemini/
+.opencode/

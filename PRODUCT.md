@@ -48,7 +48,7 @@ Unlike static cost-of-living tables or text-heavy travel blogs, BudgetAtlas ties
 
 - **Verified 2026 cost benchmarks (60/60 cities):** Grounded in Budget Your Trip daily traveler averages, cross-checked against Numbeo restaurant/transit prices, and linked to official tourism/museum portals (`src/data/regions/europe.ts`, `asia.ts`, `americas.ts`, `africaMiddleEast.ts`, `oceania.ts`; global methodology in `src/data/sources.ts`).
 - **Verified city photography (60/60 cities):** HTTP-200 checked Wikimedia Commons thumbnails with attribution links (`src/data/cityImages.ts`).
-- **Local 3D cartography assets:** `public/textures/earth-blue-marble.jpg`, `public/textures/earth-topology.png`, `public/textures/earth-water.png`, and `world-atlas/countries-50m.json`.
+- **Local 3D cartography assets:** `public/textures/earth-blue-marble.jpg`, `public/textures/earth-blue-marble-mobile.jpg`, `public/textures/earth-topology.jpg`, `public/textures/earth-water.jpg`, and `world-atlas/countries-110m.json`.
 - **Absences not to fabricate:** No live flight fares, no real-time FX API, no user testimonials, no press quotes, and no multi-user backend persistence.
 
 ## Product Principles

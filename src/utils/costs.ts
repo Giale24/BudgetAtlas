@@ -4,6 +4,7 @@ import type {
   CostBreakdown,
   CurrencyCode,
   FilterState,
+  Language,
   TravelTier,
   ZoneId,
 } from '../types/atlas';
@@ -42,14 +43,117 @@ export function getScaledBreakdownEur(
   };
 }
 
+/**
+ * Largest-remainder rounding so the 5 category percentages ALWAYS sum cleanly to 100%.
+ */
+export function computeExactPercentages(
+  breakdown: CostBreakdown
+): Record<keyof CostBreakdown, number> {
+  const keys: Array<keyof CostBreakdown> = [
+    'accommodation',
+    'food',
+    'transport',
+    'activities',
+    'extras',
+  ];
+  const total = sumDailyBreakdown(breakdown);
+  if (total <= 0) {
+    return { accommodation: 0, food: 0, transport: 0, activities: 0, extras: 0 };
+  }
+
+  const exact = keys.map((key) => {
+    const raw = (breakdown[key] / total) * 100;
+    const floor = Math.floor(raw);
+    return { key, floor, remainder: raw - floor };
+  });
+
+  let remaining = 100 - exact.reduce((sum, item) => sum + item.floor, 0);
+  const byRemainder = [...exact].sort((a, b) => b.remainder - a.remainder);
+  for (let i = 0; i < remaining; i++) {
+    byRemainder[i % byRemainder.length].floor += 1;
+  }
+
+  return exact.reduce(
+    (acc, item) => {
+      acc[item.key] = item.floor;
+      return acc;
+    },
+    {} as Record<keyof CostBreakdown, number>
+  );
+}
+
 export function convertFromEur(amountEur: number, currency: CurrencyCode): number {
   return Math.round(amountEur * CURRENCY_RATES[currency].rateFromEur);
 }
 
-export function formatMoney(amountEur: number, currency: CurrencyCode): string {
+export function formatMoney(
+  amountEur: number,
+  currency: CurrencyCode,
+  lang: Language = 'it'
+): string {
   const converted = convertFromEur(amountEur, currency);
   const symbol = CURRENCY_RATES[currency].symbol;
-  return `${symbol}${converted.toLocaleString('en-US')}`;
+  // Always group thousands (it-IT drops the separator on 4-digit numbers by default)
+  const separator = lang === 'it' ? '.' : ',';
+  const sign = converted < 0 ? '-' : '';
+  const grouped = String(Math.abs(converted)).replace(/\B(?=(\d{3})+(?!\d))/g, separator);
+  return `${sign}${symbol}${grouped}`;
+}
+
+/** Budget slider expressed in the active display currency with round steps. */
+export interface BudgetSliderConfig {
+  min: number;
+  max: number;
+  step: number;
+  ticks: [number, number];
+}
+
+export const BUDGET_UNLIMITED_EUR = 5000;
+
+const BUDGET_SLIDER_BY_CURRENCY: Record<CurrencyCode, BudgetSliderConfig> = {
+  EUR: { min: 200, max: 5000, step: 50, ticks: [1800, 3400] },
+  USD: { min: 200, max: 5500, step: 50, ticks: [2000, 3700] },
+  GBP: { min: 150, max: 4250, step: 50, ticks: [1500, 2900] },
+};
+
+export function getBudgetSliderConfig(currency: CurrencyCode): BudgetSliderConfig {
+  return BUDGET_SLIDER_BY_CURRENCY[currency];
+}
+
+/** Converts a stored EUR cap into the slider's display-currency value. */
+export function budgetEurToSlider(eur: number, currency: CurrencyCode): number {
+  const cfg = getBudgetSliderConfig(currency);
+  if (eur >= BUDGET_UNLIMITED_EUR) return cfg.max;
+  const raw = eur * CURRENCY_RATES[currency].rateFromEur;
+  const stepped = Math.round(raw / cfg.step) * cfg.step;
+  return Math.max(cfg.min, Math.min(cfg.max - cfg.step, stepped));
+}
+
+/** Strips diacritics and lowercases text for accent-insensitive search (e.g. `citta` -> `Città`). */
+export function normalizeQuery(text: string): string {
+  return text
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+}
+
+/** Converts a display-currency slider value back to the EUR cap used by filters. */
+export function sliderToBudgetEur(value: number, currency: CurrencyCode): number {
+  const cfg = getBudgetSliderConfig(currency);
+  if (value >= cfg.max) return BUDGET_UNLIMITED_EUR;
+  return value / CURRENCY_RATES[currency].rateFromEur;
+}
+
+/** Snaps a stored EUR cap onto the active currency's exact round slider step so display & filter never drift. */
+export function snapBudgetEurToCurrency(eur: number, currency: CurrencyCode): number {
+  if (eur >= BUDGET_UNLIMITED_EUR) return BUDGET_UNLIMITED_EUR;
+  return sliderToBudgetEur(budgetEurToSlider(eur, currency), currency);
+}
+
+/** Formats an amount that is already expressed in the display currency. */
+export function formatDisplayAmount(amount: number, currency: CurrencyCode, lang: Language): string {
+  return formatMoney(amount / CURRENCY_RATES[currency].rateFromEur, currency, lang);
 }
 
 export function matchesFilters(
@@ -69,7 +173,7 @@ export function matchesFilters(
   }
 
   const idealTripCost = getCityTripCostEur(city, tier, city.idealDays);
-  if (filters.maxTripBudgetEur < 5000 && idealTripCost > filters.maxTripBudgetEur) {
+  if (filters.maxTripBudgetEur < BUDGET_UNLIMITED_EUR && idealTripCost > filters.maxTripBudgetEur + 0.5) {
     return false;
   }
 
@@ -83,9 +187,10 @@ export function matchesFilters(
     return false;
   }
 
+  // OR matching for vibes: selecting Beach + Food surfaces destinations with either vibe
   if (filters.vibes.length > 0) {
-    const hasAllSelectedVibes = filters.vibes.every((v) => city.vibes.includes(v));
-    if (!hasAllSelectedVibes) return false;
+    const hasAnySelectedVibe = filters.vibes.some((v) => city.vibes.includes(v));
+    if (!hasAnySelectedVibe) return false;
   }
 
   return true;
@@ -95,14 +200,14 @@ export function hasActiveFilters(filters: FilterState): boolean {
   return (
     filters.zoneId !== 'all' ||
     filters.typeFilter !== 'all' ||
-    filters.maxTripBudgetEur < 5000 ||
+    filters.maxTripBudgetEur < BUDGET_UNLIMITED_EUR ||
     filters.durationPreset !== 'all' ||
     filters.vibes.length > 0
   );
 }
 
 /**
- * Maps a city/country ideal trip cost (EUR) to a crisp heatmap hex color
+ * Maps a city/country ideal trip cost (EUR) to a crisp heatmap color
  * from emerald (affordable) -> amber (moderate) -> coral/rose (premium).
  */
 export function getCostHeatmapColor(
@@ -118,7 +223,6 @@ export function getCostHeatmapColor(
   const { low, high } = ranges[tier];
   const t = Math.max(0, Math.min(1, (tripCostEur - low) / (high - low)));
 
-  // 0.0 -> #10b981 (emerald), 0.5 -> #f59e0b (amber), 1.0 -> #f43f5e (rose)
   let r: number;
   let g: number;
   let b: number;

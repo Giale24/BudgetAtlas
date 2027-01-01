@@ -18,9 +18,13 @@ export function AnimatedNumber({
   const rafRef = useRef<number | null>(null);
 
   useEffect(() => {
+    const prefersReduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
     const startVal = fromRef.current;
     const delta = value - startVal;
-    if (Math.abs(delta) < 0.01) {
+    if (prefersReduced || Math.abs(delta) < 0.01) {
       setDisplay(value);
       fromRef.current = value;
       return;
@@ -30,7 +34,6 @@ export function AnimatedNumber({
     const tick = (now: number) => {
       const elapsed = now - startTime;
       const progress = Math.min(1, elapsed / durationMs);
-      // Cubic ease-out
       const eased = 1 - Math.pow(1 - progress, 3);
       const current = startVal + delta * eased;
       setDisplay(current);

@@ -146,7 +146,6 @@ export interface ZoneMeta {
 }
 
 export interface FilterState {
-  searchQuery: string;
   zoneId: ZoneId | 'all';
   typeFilter: 'all' | 'capital' | 'iconic';
   maxTripBudgetEur: number;

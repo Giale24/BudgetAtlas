@@ -45,8 +45,8 @@ export const PRIMARY_SOURCES: PrimarySourceMeta[] = [
     url: 'https://visibleearth.nasa.gov/collection/1484/blue-marble',
     category: { it: 'Cartografia 3D & Foto', en: '3D Cartography & Photos' },
     description: {
-      it: 'Confini vettoriali Natural Earth 50m (world-atlas), texture fisica NASA Blue Marble con batimetria, rilievo topografico 3D, maschera speculare degli oceani e foto città da Wikimedia Commons.',
-      en: 'Natural Earth 50m country polygons (world-atlas), NASA Blue Marble physical terrain & bathymetry, 3D elevation relief, specular ocean water mask, and Wikimedia Commons city photos.',
+      it: 'Confini vettoriali Natural Earth 110m (world-atlas, ottimizzati per fluidità 3D su PC e mobile), texture fisica NASA Blue Marble con batimetria, rilievo topografico 3D, maschera speculare degli oceani e foto città da Wikimedia Commons.',
+      en: 'Natural Earth 110m country polygons (world-atlas, optimized for smooth 3D rendering on desktop and mobile), NASA Blue Marble physical terrain & bathymetry, 3D elevation relief, specular ocean water mask, and Wikimedia Commons city photos.',
     },
   },
 ];

@@ -2,6 +2,12 @@
 
 All notable changes to **BudgetAtlas** are documented in this file.
 
+## [1.4.0] — 2027-01-01
+### Changed
+- **Performance & Thermal Overhaul:** Added demand-driven WebGL idle pause/resume, capped device pixel ratio (`1.15` mobile / `1.5` desktop), disabled mobile `backdrop-filter`, compressed Earth textures (`earth-blue-marble-mobile.jpg`, JPEG bump/water maps), switched country borders to `world-atlas/countries-110m.json`, and lazy-loaded secondary drawers/modals.
+- **Self-Hosted City Photography (60/60):** Bundled optimized local hero & thumbnail images under `public/cities/` to eliminate external rate limits and broken thumbnails.
+- **UX, Layout & Accessibility Polish:** Added LIFO `Escape` dialog stacking, keyboard-accessible Browse List drawer, shared `TierSwitcher`, accent-insensitive search, unified proportional comparison bars, Undo toasts for itinerary edits, `localStorage` sanitization, zero-overlap responsive HUD (`360px`–`1440px`), and Netlify badge clearance on both desktop camera controls and mobile dock.
+
 ## [1.3.0] — 2026-12-31
 ### Changed
 - **Physical HD 3D Atlas:** Upgraded the 3D globe from dark night lights to high-definition **NASA Blue Marble** terrain & ocean bathymetry (`earth-blue-marble.jpg`), real specular ocean water reflection (`earth-water.png`), sculpted 3D mountain relief (`earth-topology.png`, `bumpScale: 16`), camera-tracking oblique directional sunlight, and sharper **Natural Earth 50m** country coastlines (`world-atlas/countries-50m.json`).
